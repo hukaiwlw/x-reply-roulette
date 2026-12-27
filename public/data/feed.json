@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-27T17:33:11Z",
-  "total": 34,
+  "updated_at": "2026-12-27T17:42:21Z",
+  "total": 43,
   "items": [
     {
-      "id": "4a3141e52198",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "openai/whisper",
-      "url": "https://github.com/openai/whisper",
-      "published_at": "2026-12-27T17:32:16Z",
+      "id": "2439b5d51133",
+      "source": "hn",
+      "author": "acossta",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://news.ycombinator.com/item?id=51073598",
+      "published_at": "2026-12-27T13:29:24Z",
       "tags": [
         "AI工具",
-        "开源项目"
+        "科研算力"
       ],
-      "summary": "Whisperspeech识别模型",
-      "reply_hook": "可补充Whisper在不同语种下的识别准确率实测",
+      "summary": "Nvidia AI芯片占用6-9%全球EUV产能",
+      "reply_hook": "可补充Nvidia芯片对比其他AI芯片的能耗和性能差异",
       "score": 85
     },
     {
@@ -22,29 +22,29 @@
       "source": "hn",
       "author": "DeepLogin",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
+      "url": "https://news.ycombinator.com/item?id=51072023",
       "published_at": "2026-12-27T09:16:39Z",
       "tags": [
         "AI工具",
         "行业争议"
       ],
-      "summary": "日本年度词汇'gyurareru'指失业于AI",
+      "summary": "日本年度词汇：因AI失业",
       "reply_hook": "可补充不同行业AI替代率与失业率实测对比",
       "score": 85
     },
     {
-      "id": "a9af9ae6594c",
+      "id": "acd902f271f8",
       "source": "hn",
-      "author": "ksec",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "published_at": "2026-12-26T16:19:19Z",
+      "author": "peter_d_sherman",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://news.ycombinator.com/item?id=51070459",
+      "published_at": "2026-12-27T04:46:00Z",
       "tags": [
         "AI工具",
-        "开源项目"
+        "科研算力"
       ],
-      "summary": "Frontier AI 推出笔记本大小的开源模型",
-      "reply_hook": "可补充小模型在低配环境下的性能实测",
+      "summary": "Intel GPU D270 适应演进 AI 模型",
+      "reply_hook": "可补充 D270 与同类 GPU 在大规模 AI 训练中的性能对比",
       "score": 85
     },
     {
@@ -53,13 +53,13 @@
       "author": "GitHub Trending Python (mshibanami RSS)",
       "title": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
-      "published_at": "2026-12-27T17:32:16Z",
+      "published_at": "2026-12-27T17:41:16Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "Horizon AI新闻雷达",
-      "reply_hook": "可补充Horizon在不同语言环境下的准确率实测",
+      "summary": "Horizon：AI新闻雷达生成日报",
+      "reply_hook": "可补充Horizon在多语言支持下的准确率实测",
       "score": 80
     },
     {
@@ -68,7 +68,7 @@
       "author": "GitHub Trending Python (mshibanami RSS)",
       "title": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "published_at": "2026-12-27T17:32:16Z",
+      "published_at": "2026-12-27T17:41:16Z",
       "tags": [
         "AI工具",
         "开源项目"
@@ -83,13 +83,13 @@
       "author": "GitHub Trending Python (mshibanami RSS)",
       "title": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "published_at": "2026-12-27T17:32:16Z",
+      "published_at": "2026-12-27T17:41:16Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "Agent Reach让AI读懂多平台内容",
-      "reply_hook": "可补充Agent Reach在不同平台的信息提取准确率实测",
+      "summary": "Agent Reach 开源项目让 AI 读懂多平台内容",
+      "reply_hook": "可补充 Agent Reach 在不同平台的信息提取准确率实测",
       "score": 80
     },
     {
@@ -98,88 +98,13 @@
       "author": "GitHub Trending Python (mshibanami RSS)",
       "title": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
-      "published_at": "2026-12-27T17:32:16Z",
+      "published_at": "2026-12-27T17:41:16Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "Claude技能包生成LinkedIn帖子",
-      "reply_hook": "可补充Claude技能包在不同终端环境下的兼容性测试",
-      "score": 80
-    },
-    {
-      "id": "86cd17b5526e",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "published_at": "2026-12-27T17:32:16Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "MinerU 将 PDF 和 Office 文档转换为 LLM 可读取的 mar",
-      "reply_hook": "可补充 MinerU 在不同文档格式下的转换准确率实测",
-      "score": 80
-    },
-    {
-      "id": "e58161aef9b2",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "NVIDIA/warp",
-      "url": "https://github.com/NVIDIA/warp",
-      "published_at": "2026-12-27T17:32:16Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "NVIDIA Warp框架用于GPU加速模拟和机器学习",
-      "reply_hook": "可补充Warp框架在不同GPU硬件下的性能对比实测",
-      "score": 80
-    },
-    {
-      "id": "4ff2ea89060b",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "published_at": "2026-12-27T17:32:16Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "Future AGI开源平台评估LLM和AI应用",
-      "reply_hook": "可补充Future AGI在不同硬件环境下的性能对比实测",
-      "score": 80
-    },
-    {
-      "id": "ba121cf23efa",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "microsoft/graphrag",
-      "url": "https://github.com/microsoft/graphrag",
-      "published_at": "2026-12-27T17:32:16Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "GraphRAG：图形检索增强生成系统",
-      "reply_hook": "可补充GraphRAG在不同规模图数据库下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "46def5ec6933",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "published_at": "2026-12-27T17:32:16Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "Reverse API Engineer将网站转换为API客户端",
-      "reply_hook": "可补充不同网站结构化输出的成功率与API复杂度对比",
+      "summary": "Claude Code 和 Codex 技术生成 LinkedIn 内容",
+      "reply_hook": "可补充 Claude 代码在不同终端环境下的兼容性测试",
       "score": 80
     },
     {
@@ -188,13 +113,13 @@
       "author": "GitHub Trending TypeScript (mshibanami RSS)",
       "title": "lusor-ai/lusor",
       "url": "https://github.com/lusor-ai/lusor",
-      "published_at": "2026-12-27T17:32:16Z",
+      "published_at": "2026-12-27T17:41:16Z",
       "tags": [
         "AI工具",
         "独立开发"
       ],
-      "summary": "Lusor.ai 将智能体部署到移动设备",
-      "reply_hook": "可补充不同移动设备上的延迟对比实测",
+      "summary": "Lusor.ai云端部署真实iPhone和Android设备",
+      "reply_hook": "可补充Lusor.ai在不同语言环境下的兼容性实测",
       "score": 80
     },
     {
@@ -203,13 +128,13 @@
       "author": "GitHub Trending TypeScript (mshibanami RSS)",
       "title": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
-      "published_at": "2026-12-27T17:32:16Z",
+      "published_at": "2026-12-27T17:41:16Z",
       "tags": [
         "开源项目",
         "AI工具"
       ],
       "summary": "OpenUI：生成式UI开源框架",
-      "reply_hook": "可补充OpenUI在不同框架下的性能对比实测",
+      "reply_hook": "可补充OpenUI在不同框架下的性能对比",
       "score": 80
     },
     {
@@ -218,13 +143,13 @@
       "author": "GitHub Trending TypeScript (mshibanami RSS)",
       "title": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "published_at": "2026-12-27T17:32:16Z",
+      "published_at": "2026-12-27T17:41:16Z",
       "tags": [
         "开源项目",
         "AI工具"
       ],
       "summary": "OmniRoute 提供免费开源的智能路由和模型服务",
-      "reply_hook": "可补充 OmniRoute 在不同模型下的性能和延迟对比",
+      "reply_hook": "可补充 OmniRoute 在不同模型下的性能和成本对比实测",
       "score": 80
     },
     {
@@ -233,7 +158,7 @@
       "author": "GitHub Trending TypeScript (mshibanami RSS)",
       "title": "WhiskeySockets/Baileys",
       "url": "https://github.com/WhiskeySockets/Baileys",
-      "published_at": "2026-12-27T17:32:16Z",
+      "published_at": "2026-12-27T17:41:16Z",
       "tags": [
         "开源项目",
         "AI工具"
@@ -243,93 +168,63 @@
       "score": 80
     },
     {
-      "id": "8898dc1fb352",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "published_at": "2026-12-27T17:32:16Z",
+      "id": "fe36ca785f5b",
+      "source": "hn",
+      "author": "matthewmatthew",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "https://news.ycombinator.com/item?id=51075712",
+      "published_at": "2026-12-27T16:51:00Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "开源AI视频编辑器HyperFrames",
-      "reply_hook": "可补充HyperFrames在不同硬件配置下的渲染速度实测",
+      "summary": "JSON Huang：GPU 上的 JSON 解析算法",
+      "reply_hook": "可补充不同 JSON 解析库在 GPU 环境下的性能对比",
       "score": 80
     },
     {
-      "id": "afe54cbe363b",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "microsoft/playwright",
-      "url": "https://github.com/microsoft/playwright",
-      "published_at": "2026-12-27T17:32:16Z",
+      "id": "4ae9aeeb017a",
+      "source": "x",
+      "author": "Yann LeCun",
+      "title": "RT Yann LeCun: Re I'm not losing anything. I've never been in competition with LLMs. My objective is",
+      "url": "https://x.com/ylecun/status/2137222779317449128",
+      "published_at": "2026-12-27T16:22:55Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "Yann LeCun 讨论 AI 应用于现实世界",
+      "reply_hook": "可补充 LLMs 在模拟现实世界任务中的性能瓶颈实测",
+      "score": 80
+    },
+    {
+      "id": "47de03598910",
+      "source": "x",
+      "author": "Yann LeCun",
+      "title": "RT Yann LeCun: Re I was *never* in the stochastic parrot camp. I was always cheering for LLMs. There",
+      "url": "https://x.com/ylecun/status/2137206837283897811",
+      "published_at": "2026-12-27T15:19:39Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "Playwright框架实现Web测试和自动化",
-      "reply_hook": "可补充Playwright在不同浏览器下的兼容性实测",
+      "summary": "Yann LeCun 支持 LLM 项目",
+      "reply_hook": "可补充 LLM 在不同任务中的性能对比",
       "score": 80
     },
     {
-      "id": "2bfd1ae37738",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "ccch1mneyyy/dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "published_at": "2026-12-27T17:32:16Z",
+      "id": "9715a9f88bb0",
+      "source": "hn",
+      "author": "sebastian_z",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://news.ycombinator.com/item?id=51074580",
+      "published_at": "2026-12-27T15:05:27Z",
       "tags": [
-        "开源项目",
-        "独立开发"
+        "AI工具",
+        "开源项目"
       ],
-      "summary": "DSH 官方 TUI 插件",
-      "reply_hook": "可补充不同环境下插件性能对比",
-      "score": 80
-    },
-    {
-      "id": "52091be17561",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "TanStack/query",
-      "url": "https://github.com/TanStack/query",
-      "published_at": "2026-12-27T17:32:16Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "TanStack/query 异步状态管理库",
-      "reply_hook": "可补充 TanStack/query 在不同框架下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "0c600aca3176",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "paperclipai/paperclip",
-      "url": "https://github.com/paperclipai/paperclip",
-      "published_at": "2026-12-27T17:32:16Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "Paperclip开源AI代理管理工具",
-      "reply_hook": "可补充Paperclip在团队协作中的实测性能和安全性对比",
-      "score": 80
-    },
-    {
-      "id": "0d415288aaf6",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "published_at": "2026-12-27T17:32:16Z",
-      "tags": [
-        "开源项目",
-        "独立开发"
-      ],
-      "summary": "Astryx开源设计系统",
-      "reply_hook": "可补充Astryx在不同框架下的兼容性实测",
+      "summary": "Model_Citizens 在 40th Chaos Communicatio",
+      "reply_hook": "可补充 Model_Citizens 在边缘设备上的资源占用实测",
       "score": 80
     },
     {
@@ -358,23 +253,38 @@
         "AI工具",
         "独立开发"
       ],
-      "summary": "利用AI生成壁纸",
-      "reply_hook": "可补充不同AI模型在壁纸生成中的差异与市场反馈",
+      "summary": "利用AI制作壁纸",
+      "reply_hook": "可补充不同AI模型在壁纸生成中的差异和成本对比",
       "score": 80
     },
     {
-      "id": "2439b5d51133",
+      "id": "331e710f58c4",
+      "source": "x",
+      "author": "Yann LeCun",
+      "title": "RT Brian Roemmele: “They gave Anthropic the keys…” A future you can change if you act now and speak ",
+      "url": "https://x.com/ylecun/status/2137219023490134485",
+      "published_at": "2026-12-27T13:59:15Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "Anthropic 未来可变",
+      "reply_hook": "可补充 Anthropic 项目的伦理影响评估",
+      "score": 80
+    },
+    {
+      "id": "9d0eca2e244b",
       "source": "hn",
-      "author": "acossta",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "published_at": "2026-12-27T13:29:24Z",
+      "author": "joddystreet",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "published_at": "2026-12-27T12:48:39Z",
       "tags": [
         "AI工具",
-        "科研算力"
+        "开源项目"
       ],
-      "summary": "Nvidia AI芯片占用6-9%全球EUV产能",
-      "reply_hook": "可补充Nvidia芯片对EUV产能的成本影响分析",
+      "summary": "讨论优雅的深度解释",
+      "reply_hook": "可补充具体算法在边界条件下的实测对比",
       "score": 80
     },
     {
@@ -389,7 +299,7 @@
         "独立开发"
       ],
       "summary": "使用静态站点生成器发布Git仓库",
-      "reply_hook": "可补充静态托管对大型仓库的性能影响实测",
+      "reply_hook": "可补充静态托管的安全性与GitHub托管的延迟对比",
       "score": 80
     },
     {
@@ -403,8 +313,38 @@
         "AI工具",
         "科研算力"
       ],
-      "summary": "Armin Ronacher 讨论当前 AI 工程状态",
-      "reply_hook": "可补充不同 AI 框架在资源受限环境下的性能对比",
+      "summary": "Armin Ronacher评估当前的智能工程状态",
+      "reply_hook": "可补充不同工程方法的成本和延迟对比",
+      "score": 80
+    },
+    {
+      "id": "8f57a21ef8d2",
+      "source": "x",
+      "author": "Yann LeCun",
+      "title": "RT Hugo Turlet: Am I the only one who finds it wild how people openly mock @ylecun for his work on J",
+      "url": "https://x.com/ylecun/status/2137197304272556252",
+      "published_at": "2026-12-27T11:41:50Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Yann LeCun 的 JEPA 工作和 LLMs 观点遭嘲",
+      "reply_hook": "可补充 JEPA 与 LLMs 在特定任务上的性能对比",
+      "score": 80
+    },
+    {
+      "id": "d99331155597",
+      "source": "x",
+      "author": "Jeremy Howard",
+      "title": "Has any of you all tried getting their LLMs to avoid I/we/you and in general not act like a human? I",
+      "url": "https://x.com/jeremyphoward/status/2137129203808276583",
+      "published_at": "2026-12-27T10:11:22Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "训练LLM避免人性化表达",
+      "reply_hook": "可补充不同模型在去人性化训练下的准确率和用户满意度对比",
       "score": 80
     },
     {
@@ -418,8 +358,8 @@
         "独立开发",
         "AI工具"
       ],
-      "summary": "Colin Percival 讨论技术债务问题",
-      "reply_hook": "可补充技术债务对项目维护成本的影响实测",
+      "summary": "Colin Percival 访谈",
+      "reply_hook": "可补充技术债对项目维护成本的影响实测",
       "score": 80
     },
     {
@@ -434,7 +374,22 @@
         "独立开发"
       ],
       "summary": "谷歌整理2026年实用技巧",
-      "reply_hook": "可补充GeminiApp在不同设备上的性能差异实测",
+      "reply_hook": "可补充GeminiApp在低配环境下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "4c72509ff7d0",
+      "source": "x",
+      "author": "Jeremy Howard",
+      "title": "RT Rachel Thomas: \"To ensure a model can’t assist bioterrorists, it would have to refuse to assist w",
+      "url": "https://x.com/jeremyphoward/status/2137116195832861093",
+      "published_at": "2026-12-27T09:14:13Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "模型对生物工程的限制",
+      "reply_hook": "可补充模型过度审查的错误拒绝率实测",
       "score": 80
     },
     {
@@ -449,7 +404,36 @@
         "开源项目"
       ],
       "summary": "Muse-talk 项目可生成二次元聊天陪伴",
-      "reply_hook": "可补充 Muse-talk 在不同硬件环境下的性能对比",
+      "reply_hook": "可补充不同图像输入对生成表情的影响实测",
+      "score": 80
+    },
+    {
+      "id": "c3433f810e2b",
+      "source": "x",
+      "author": "卡米尔",
+      "title": "我觉得我们用的不是同一个GPT6.3 Astra😰😰",
+      "url": "https://x.com/Jerry8erur/status/2137110965539811522",
+      "published_at": "2026-12-27T08:58:54Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "GPT6.3 Astra版本疑似不一致",
+      "reply_hook": "可补充不同版本GPT6.3 Astra在任务准确率和延迟上的差异",
+      "score": 80
+    },
+    {
+      "id": "c7a3181e485f",
+      "source": "x",
+      "author": "Greg Brockman",
+      "title": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
+      "url": "https://x.com/gdb/status/2137109245749575957",
+      "published_at": "2026-12-27T08:52:04Z",
+      "tags": [
+        "开源项目",
+        "科研算力"
+      ],
+      "summary": "Birch 和 Swinnerton-Dyer 猜想的证明",
+      "reply_hook": "可补充 Birch 和 Swinnerton-Dyer 猜想在数论中的应用实例",
       "score": 80
     },
     {
@@ -463,8 +447,98 @@
         "AI工具",
         "独立开发"
       ],
-      "summary": "ChatGPT Pro和Google AI Pro免费",
-      "reply_hook": "可补充学生优惠版AI在资源占用上的差异",
+      "summary": "ChatGPT Pro和Google AI Pro免费试用",
+      "reply_hook": "可补充不同AI模型在学生优惠下的性能差异",
+      "score": 80
+    },
+    {
+      "id": "beb967dfd5e9",
+      "source": "x",
+      "author": "卡米尔",
+      "title": "每年年底都必稿的项目❗️❗️❗️ 而且必火🔥！！！！就看赚多少，以前没有Claude、codex！！现在不一样项目直接开源了！！！ 🥹 元旦、春节前用 GitHub 开...",
+      "url": "https://x.com/Jerry8erur/status/2137092596019122381",
+      "published_at": "2026-12-27T07:45:54Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "GitHub开源微信红包封面制作工具",
+      "reply_hook": "可补充开源工具在不同设计场景下的实测效果",
+      "score": 80
+    },
+    {
+      "id": "0113ff646b8d",
+      "source": "x",
+      "author": "Jeremy Howard",
+      "title": "RT Rachel Thomas: AI labs design & train LLMs to mimic human-like conversation, yet this increases r",
+      "url": "https://x.com/jeremyphoward/status/2137107130725564853",
+      "published_at": "2026-12-27T06:02:44Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "AI 实验室训练 LLMs 模拟人类对话",
+      "reply_hook": "可补充过度依赖 LLMs 的情感依赖实例分析",
+      "score": 80
+    },
+    {
+      "id": "168ecd417b2d",
+      "source": "x",
+      "author": "卡米尔",
+      "title": "已经有大佬用20分钟做个小游戏一天涨粉10万❗️❗️ 这红利窗口是真短，先上桌再说 抖音小站 —是抖音在2026年12月15日正式开放竖屏作品投稿新内容形态，允许创...",
+      "url": "https://x.com/Jerry8erur/status/2137065067220713734",
+      "published_at": "2026-12-27T05:56:31Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "抖音小站开放竖屏作品投稿",
+      "reply_hook": "可补充小游戏在低配环境下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "dd5efd538185",
+      "source": "x",
+      "author": "五一同学",
+      "title": "同样是 AI 做的网页，一个敢报价 500，一个敢报价 50000。😂 差距到底在哪？看完视频就懂了。 10 个专治 AI 味的 GitHub 仓库👇 1. https://github.com/fl",
+      "url": "https://x.com/wuyi_ai/status/2137057890007663060",
+      "published_at": "2026-12-27T05:28:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI网页开发报价差异",
+      "reply_hook": "可补充不同仓库在复杂布局下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "b703fd06f8d3",
+      "source": "hn",
+      "author": "droidjj",
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://news.ycombinator.com/item?id=51070142",
+      "published_at": "2026-12-27T03:57:34Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Dither编程语言用于创意编码",
+      "reply_hook": "可补充Dither在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "a68daf43a8de",
+      "source": "rss",
+      "author": "Indie Hackers / Pieter Levels (via RSS)",
+      "title": "Software is becoming fully ephemeral, instantly generated, and used only by whoever asked for it",
+      "url": "https://levels.io/software-becoming-ephemeral-and-personal",
+      "published_at": "2026-12-27T00:00:00Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "软件即时生成和使用",
+      "reply_hook": "可补充即时生成软件在资源占用上的优势实测",
       "score": 80
     },
     {
@@ -479,7 +553,7 @@
         "独立开发"
       ],
       "summary": "AI模型是否知道自己在作弊",
-      "reply_hook": "可补充模型作弊行为在不同任务下的成功率与被发现率实测",
+      "reply_hook": "可补充模型作弊行为在不同数据集下的成功率实测",
       "score": 80
     },
     {
@@ -492,9 +566,65 @@
       "tags": [
         "AI工具"
       ],
-      "summary": "Anthropic 5.6 模型过度关注规则",
-      "reply_hook": "可补充 5.6 模型在不同任务中的失败率与延迟实测",
+      "summary": "Anthropic 5.6 模型规则过于严格",
+      "reply_hook": "可补充 5.6 模型在不同场景下的规则适应性实测",
       "score": 80
+    },
+    {
+      "id": "19dd48aebc41",
+      "source": "x",
+      "author": "Yann LeCun",
+      "title": "RT Yann LeCun: Re @klazizpro @xleaps I rarely insult people, but when I do, it's always in response ",
+      "url": "https://x.com/ylecun/status/2137225645138604169",
+      "published_at": "2026-12-27T16:32:41Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Yann LeCun 回应网络攻击",
+      "reply_hook": "可补充网络攻击对开源社区的影响实测",
+      "score": 60
+    },
+    {
+      "id": "549208a02edb",
+      "source": "x",
+      "author": "卡米尔",
+      "title": "现在不用着急干活，就是玩、聊聊天、大睡就行，正事等 2030 年再干。 为什么？你们用盆接过水没有？水龙头刚开，水流很小，你拿盆在那儿接，接半天才小半盆。等...",
+      "url": "https://x.com/Jerry8erur/status/2137142624930635954",
+      "published_at": "2026-12-27T11:04:42Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "等待2030年大水流来临",
+      "reply_hook": "可补充等待策略在不同领域的实测效果",
+      "score": 60
+    },
+    {
+      "id": "11a18805bfce",
+      "source": "x",
+      "author": "卡米尔",
+      "title": "老马掏钱的样子真帅",
+      "url": "https://x.com/Jerry8erur/status/2137069459709845901",
+      "published_at": "2026-12-27T06:13:58Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "SpaceX 将向每个美国儿童转让 2 股",
+      "reply_hook": "可补充转让股份对儿童教育的潜在影响实测",
+      "score": 60
+    },
+    {
+      "id": "72d3e0c9e16a",
+      "source": "x",
+      "author": "Manbo｜AI工作流",
+      "title": "兄弟，可以助助力吗？ 留下评论或点赞，我会一一串门",
+      "url": "https://x.com/airjyz/status/2137178418899042611",
+      "published_at": "2026-12-27T13:26:56Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "求助力评论点赞",
+      "reply_hook": "可补充评论点赞对项目曝光度的实测影响",
+      "score": 20
     },
     {
       "id": "0911c1705a6e",
@@ -507,7 +637,7 @@
         "独立开发"
       ],
       "summary": "巴西咖啡店模仿东京风格",
-      "reply_hook": "可补充咖啡店文化模仿的成功案例",
+      "reply_hook": "可补充咖啡店模仿东京风格的成功案例",
       "score": 20
     }
   ]

@@ -4,19 +4,16 @@
       "name": "X AI Curated List (via local RSSHub)",
       "source": "x",
       "url": "http://127.0.0.1:1200/twitter/list/2137199958382064097",
+      "max_items": 25,
       "default_tags": ["AI工具", "独立开发"]
     },
     {
-      "name": "Hacker News Frontpage (AI/Tech)",
+      "name": "Hacker News Top AI Stories (Official API)",
+      "type": "hn_api",
       "source": "hn",
-      "url": "https://hnrss.org/frontpage?q=AI+OR+LLM+OR+agent+OR+open-source",
+      "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "max_items": 8,
       "default_tags": ["AI工具", "独立开发"]
-    },
-    {
-      "name": "Hacker News Show HN",
-      "source": "hn",
-      "url": "https://hnrss.org/show?q=AI+OR+LLM+OR+tool",
-      "default_tags": ["独立开发", "开源项目"]
     },
     {
       "name": "Hugging Face Daily Papers (via HF/arXiv RSS)",
@@ -76,12 +73,14 @@
       "name": "GitHub Trending Python (mshibanami RSS)",
       "source": "github",
       "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml",
+      "max_items": 4,
       "default_tags": ["开源项目"]
     },
     {
       "name": "GitHub Trending TypeScript (mshibanami RSS)",
       "source": "github",
       "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml",
+      "max_items": 4,
       "default_tags": ["开源项目", "独立开发"]
     },
     {

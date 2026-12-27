@@ -97,6 +97,57 @@ def fetch_url_bytes(url: str, timeout: int = 15, retries: int = 2) -> bytes:
     raise RuntimeError(f"Failed to fetch {url}: {last_err}")
 
 
+def fetch_hn_official(src_cfg: dict[str, Any], max_items: int, timeout: int = 15) -> list[dict[str, Any]]:
+    """Fetch top AI-relevant stories from the official Hacker News Firebase API."""
+    top_url = src_cfg.get("url") or "https://hacker-news.firebaseio.com/v0/topstories.json"
+    ids = json.loads(fetch_url_bytes(top_url, timeout=timeout, retries=1).decode("utf-8"))[:45]
+    ai_kws = (
+        "ai", "llm", "gpt", "claude", "gemini", "agent", "model", "open source",
+        "open-source", "inference", "training", "gpu", "cuda", "rag", "mcp",
+        "coding", "dev", "indie", "show hn", "ask hn", "local", "quantiz",
+    )
+    default_tags = [t for t in src_cfg.get("default_tags", []) if t in ALLOWED_TAGS] or ["AI工具"]
+    items: list[dict[str, Any]] = []
+
+    for story_id in ids:
+        if len(items) >= max_items:
+            break
+        try:
+            raw_bytes = fetch_url_bytes(
+                f"https://hacker-news.firebaseio.com/v0/item/{story_id}.json",
+                timeout=min(timeout, 8),
+                retries=0,
+            )
+            story = json.loads(raw_bytes.decode("utf-8"))
+        except Exception:  # noqa: BLE001
+            continue
+        if not story or story.get("type") != "story" or story.get("dead") or story.get("deleted"):
+            continue
+        title = strip_html(story.get("title") or "")
+        if not title:
+            continue
+        title_lower = title.lower()
+        if not any(kw in title_lower for kw in ai_kws):
+            continue
+        hn_discussion = f"https://news.ycombinator.com/item?id={story_id}"
+        url = story.get("url") or hn_discussion
+        ts = story.get("time")
+        pub_dt = datetime.fromtimestamp(ts, tz=timezone.utc) if isinstance(ts, (int, float)) else datetime.now(timezone.utc)
+        items.append(
+            {
+                "id": make_id(url, title),
+                "source": "hn",
+                "author": strip_html(story.get("by") or "hn_user")[:48],
+                "title": title[:160],
+                "excerpt": f"HN score: {story.get('score', 0)}, comments: {story.get('descendants', 0)}. Discussion: {hn_discussion}",
+                "url": hn_discussion if not story.get("url") else hn_discussion,
+                "published_at": iso_z(pub_dt),
+                "default_tags": default_tags,
+            }
+        )
+    return items
+
+
 def parse_feed_xml(xml_bytes: bytes, source_cfg: dict[str, Any], max_items: int) -> list[dict[str, Any]]:
     """Parse RSS 2.0 or Atom XML into normalized raw item dicts."""
     root = ET.fromstring(xml_bytes)
@@ -506,9 +557,13 @@ def main() -> int:
         src_url = src.get("url", "").strip()
         if not src_url:
             continue
+        src_limit = int(src.get("max_items") or max_per_source)
         try:
-            xml_bytes = fetch_url_bytes(src_url, timeout=req_timeout, retries=2)
-            parsed = parse_feed_xml(xml_bytes, src, max_items=max_per_source)
+            if src.get("type") == "hn_api":
+                parsed = fetch_hn_official(src, max_items=src_limit, timeout=req_timeout)
+            else:
+                xml_bytes = fetch_url_bytes(src_url, timeout=req_timeout, retries=2)
+                parsed = parse_feed_xml(xml_bytes, src, max_items=src_limit)
             recent = [it for it in parsed if parse_datetime(it["published_at"]) >= cutoff_new]
             raw_candidates.extend(recent)
             print(f"[OK] {src.get('name', src_url)}: {len(recent)} recent items")

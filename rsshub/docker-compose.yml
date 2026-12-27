@@ -12,7 +12,7 @@ services:
       NODE_ENV: production
       CACHE_TYPE: memory
       REQUEST_TIMEOUT: 15000
-      CACHE_EXPIRE: 3600
+      CACHE_EXPIRE: 1800
     logging:
       driver: "json-file"
       options:
