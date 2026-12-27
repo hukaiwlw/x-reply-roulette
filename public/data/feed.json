@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:51:20Z",
+  "updated_at": "2026-12-27T18:01:12Z",
   "total": 53,
   "items": [
     {
@@ -408,6 +408,21 @@
       "score": 80
     },
     {
+      "id": "62c75ff55508",
+      "source": "x",
+      "author": "Susan STEM",
+      "title": "现在中式产业链的造物三巨头是：乐鑫，拓竹，嘉立创。",
+      "url": "https://x.com/feltanimalworld/status/2137227191985254526",
+      "published_at": "2026-12-27T16:40:44Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "中式产业链三巨头：乐鑫、拓竹、嘉立创",
+      "reply_hook": "可补充三巨头在开源硬件支持上的差异",
+      "score": 80
+    },
+    {
       "id": "7a2222e01021",
       "source": "x",
       "author": "黄赟",
@@ -734,21 +749,6 @@
       ],
       "summary": "讨论优雅的深度解释",
       "reply_hook": "可补充具体算法在边界条件下的实测对比",
-      "score": 80
-    },
-    {
-      "id": "f3df2abbd988",
-      "source": "rss",
-      "author": "Simon Willison's Weblog",
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "published_at": "2026-12-27T12:25:25Z",
-      "tags": [
-        "开源项目",
-        "独立开发"
-      ],
-      "summary": "使用静态站点生成器发布Git仓库",
-      "reply_hook": "可补充静态托管的安全性与GitHub托管的延迟对比",
       "score": 80
     },
     {
