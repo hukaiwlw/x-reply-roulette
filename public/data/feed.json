@@ -1,7 +1,112 @@
 {
-  "updated_at": "2026-12-27T18:01:12Z",
-  "total": 53,
+  "updated_at": "2026-12-27T18:26:29Z",
+  "total": 132,
   "items": [
+    {
+      "id": "01a3364f7118",
+      "source": "x",
+      "author": "陈发财",
+      "title": "🚨 现在 Plus 订阅用户同样能让 GPT 直接动手改本地代码了！ 有个开源项目叫 Coding Tools MCP，它借助 MCP 桥接机制，把本地开发环境接到 AI 上 🔥读取并修...",
+      "url": "https://x.com/Chenfacai0/status/2137252421902422288",
+      "published_at": "2026-12-27T18:21:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Coding Tools MCP 项目让 GPT 修改本地代码",
+      "reply_hook": "可补充 Coding Tools MCP 在不同开发环境下的兼容性测试",
+      "score": 85
+    },
+    {
+      "id": "238c835eaf8c",
+      "source": "x",
+      "author": "AYi",
+      "title": "天呐，说实话，这真的太少见了，作为这轮算力军备竞赛砸钱最猛的巨头掌门人， 微软 CEO 纳德拉居然亲自发长文给全行业的“跑分狂欢”踩急刹车了。 懂点科技圈的...",
+      "url": "https://x.com/AYi_AInotes/status/2137252170621735273",
+      "published_at": "2026-12-27T18:20:00Z",
+      "tags": [
+        "行业争议",
+        "科研算力"
+      ],
+      "summary": "微软CEO纳德拉发文质疑算力竞赛",
+      "reply_hook": "可补充纳德拉此举对微软AI战略的影响分析",
+      "score": 85
+    },
+    {
+      "id": "e658df6cf59a",
+      "source": "x",
+      "author": "SuSu_酥酥👅",
+      "title": "🚨重要预告！Google AI Studio 高管 Logan 透露：即将支持从任意编程 Agent 直接部署到 Google AI Studio，完全免费！ 对你意味着： 🔹想用哪个 AI 编程工具",
+      "url": "https://x.com/NFT_Chen/status/2137251174428647739",
+      "published_at": "2026-12-27T18:16:02Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Google AI Studio 即将支持免费部署",
+      "reply_hook": "可补充不同编程工具在 Google AI Studio 上的性能差异",
+      "score": 85
+    },
+    {
+      "id": "d72852370bf7",
+      "source": "x",
+      "author": "Fellix 玩转AI",
+      "title": "讓 Claude、ChatGPT、Cursor、Codex、Grok、Hermes、Pi 直接操控真 iPhone 與 Android App：lusor-ai/lusor 衝上 GitHub 日榜第",
+      "url": "https://x.com/xxxdemo9/status/2137250943779381506",
+      "published_at": "2026-12-27T18:15:07Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "lusor-ai/lusor 项目让 AI 模型操控真实 iPhone 和 An",
+      "reply_hook": "可补充不同 AI 模型在 lusor-ai/lusor 中的性能差异实测",
+      "score": 85
+    },
+    {
+      "id": "6071784ea562",
+      "source": "x",
+      "author": "奇数 Odd",
+      "title": "剪一条口播视频还要在时间轴里拖半天？这玩意儿直接把剪辑变成改文字了 😳 HyperFrames，HeyGen 开源的 AI 视频编辑器，GitHub 已经 11.4 万 Star。 最离谱的...",
+      "url": "https://x.com/Jskw3fi/status/2137250319121932643",
+      "published_at": "2026-12-27T18:12:38Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "HyperFrames AI 视频编辑器",
+      "reply_hook": "可补充 HyperFrames 在不同硬件配置下的渲染速度实测",
+      "score": 85
+    },
+    {
+      "id": "41aad2d10a59",
+      "source": "x",
+      "author": "陈跑跑",
+      "title": "让 AI 上手你电脑里的软件，还在靠截屏和模拟鼠标乱点？又慢又烧 token，这条路早该换了。 港大 HKUDS 把 CLI-Anything 开了源，GitHub 上已经攒下 7.6 万 Star.",
+      "url": "https://x.com/hgg1668/status/2137250157846528434",
+      "published_at": "2026-12-27T18:12:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "CLI-Anything 开源项目",
+      "reply_hook": "可补充 CLI-Anything 在不同软件下的兼容性实测",
+      "score": 85
+    },
+    {
+      "id": "3012f8dfaf9a",
+      "source": "x",
+      "author": "Volyar",
+      "title": "用 Claude Code 和 Codex 最怕两件事： 烧钱太快，以及中转站偷偷给你降智 刚看到一个 451 星的开源项目 直接把主流中转站拉出来测了个底朝天 内置 23 期可用率...",
+      "url": "https://x.com/Volyra1101/status/2137249401911562249",
+      "published_at": "2026-12-27T18:09:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "开源项目评测中转站",
+      "reply_hook": "可补充不同模型在低配环境下的失败率与延迟实测",
+      "score": 85
+    },
     {
       "id": "81f7fa64cad8",
       "source": "x",
@@ -15,6 +120,21 @@
       ],
       "summary": "Agent-Reach开源CLI工具，让AI读取社交媒体内容",
       "reply_hook": "可补充Agent-Reach在不同平台的准确率与延迟对比实测",
+      "score": 85
+    },
+    {
+      "id": "eab16be8e8f4",
+      "source": "x",
+      "author": "搬砖阿灿",
+      "title": "卧槽！！GitHub 上有个将近 5 万 Star 的开源神器，能把成堆的纸质文件变成可搜索的数字资料库！ 这个项目名叫 Paperless-ngx，由开源社区一起维护。 合同、发票...",
+      "url": "https://x.com/Linwzot/status/2137239590385680416",
+      "published_at": "2026-12-27T17:30:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Paperless-ngx 开源项目实现纸质文件数字化",
+      "reply_hook": "可补充 Paperless-ngx 在不同语言环境下的识别准确率实测",
       "score": 85
     },
     {
@@ -61,6 +181,681 @@
       "summary": "Intel GPU D270 适应演进 AI 模型",
       "reply_hook": "可补充 D270 与同类 GPU 在大规模 AI 训练中的性能对比",
       "score": 85
+    },
+    {
+      "id": "f97e61c545ad",
+      "source": "hn",
+      "author": "acossta",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://news.ycombinator.com/item?id=51063954",
+      "published_at": "2026-12-26T17:35:31Z",
+      "tags": [
+        "行业争议",
+        "开源项目"
+      ],
+      "summary": "Proxmox VE 容器控制台用户可执行主机根命令",
+      "reply_hook": "可补充不同版本 Proxmox VE 漏洞利用难度与修复成本实测",
+      "score": 85
+    },
+    {
+      "id": "382ada8a269e",
+      "source": "x",
+      "author": "暴金佳",
+      "title": "Re 🎬 MCP 自动化剪辑入门教程 与其收藏100条关于AI的新闻，不如真正掌握一项能帮自己节省时间、创造收入的技术。 免费获取，建议转存。 🔗 https://pan.qua...",
+      "url": "https://x.com/bobzyyk/status/2137252913286463565",
+      "published_at": "2026-12-27T18:22:57Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "MCP自动化剪辑入门教程",
+      "reply_hook": "可补充自动化剪辑在不同视频格式下的处理效率对比",
+      "score": 80
+    },
+    {
+      "id": "6fb050c3316d",
+      "source": "x",
+      "author": "mmvvip",
+      "title": "AI 写页面越来越快，界面也越来越像同一套模板。 PostHog 开源了 tastelab，一个跑在本机的免费 MCP 服务。 Agent 碰到 UI 决策，先在浏览器里给你看草图：两种...",
+      "url": "https://x.com/aiagentdt/status/2137252883531776334",
+      "published_at": "2026-12-27T18:22:50Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "PostHog 开源 tastelab，免费 MCP 服务",
+      "reply_hook": "可补充 tastelab 在不同 AI 模型下的性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "4fe254d2131b",
+      "source": "x",
+      "author": "暴金佳",
+      "title": "影视飓风 Tim 谈笑间，给所有做自媒体的人上了一堂价值2万的大师课。 当很多人还在用 AI 写文案、写脚本的时候，人家已经开始用 AI 控制剪辑软件干活了。 这里面...",
+      "url": "https://x.com/bobzyyk/status/2137252824715243714",
+      "published_at": "2026-12-27T18:22:36Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI控制剪辑软件",
+      "reply_hook": "可补充MCP技术在不同剪辑软件下的适配性实测",
+      "score": 80
+    },
+    {
+      "id": "a664d4a1e13a",
+      "source": "x",
+      "author": "mmvvip",
+      "title": "Dify 的工作流，开始能在终端里用 Claude Code 搭了。 12 月 25 日的 1.21.1 加了一个 beta 插件，把本地 Claude Code 或 Codex 接到自托管工作区。 ",
+      "url": "https://x.com/aiagentdt/status/2137252792024674338",
+      "published_at": "2026-12-27T18:22:28Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Dify 工作流集成 Claude Code",
+      "reply_hook": "可补充 Dify 与传统工作流在开发效率上的实测对比",
+      "score": 80
+    },
+    {
+      "id": "f4379798c1f1",
+      "source": "x",
+      "author": "KC",
+      "title": "Claude Opus 5.6 居然可以画素描 ✏️ 在群友那边看到效果很好，我也让我的试了一下。 不是直接生成图片，是写代码一笔一笔画出来的：起稿、排线、铺毛、点睛，...",
+      "url": "https://x.com/ScarletKc/status/2137252763482611829",
+      "published_at": "2026-12-27T18:22:21Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Claude Opus 5.6 可以画素描",
+      "reply_hook": "可补充不同模型在素描生成上的细节差异",
+      "score": 80
+    },
+    {
+      "id": "9280ad604307",
+      "source": "x",
+      "author": "蔣終政",
+      "title": "👇 Anthropic 建立了一個名為「Claude Code」的資料誘餌，用來蒐集工程、電腦科學、生物學、醫學等領域最優秀的想法。他們的目標從來不是賦予人們力量；他們想...",
+      "url": "https://x.com/kevinhung2/status/2137252734978142515",
+      "published_at": "2026-12-27T18:22:14Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Anthropic 建立 Claude Code 收集优秀想法",
+      "reply_hook": "可补充 Claude Code 收集的想法在实际应用中的价值和 Anthropic 的盈利模式",
+      "score": 80
+    },
+    {
+      "id": "27711bd811e3",
+      "source": "x",
+      "author": "想风",
+      "title": "用 iPhone 拍一下自己的桌子，6 条提示词就把它做成了一个战术射击游戏关卡。 这是在 Codex 里用 GPT Astra 6.3 做的， 画面用 Three.js 和一套自定义引擎，没有...",
+      "url": "https://x.com/xaiwind/status/2137252709879398792",
+      "published_at": "2026-12-27T18:22:08Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "用iPhone拍桌子生成战术射击游戏关卡",
+      "reply_hook": "可补充不同光照条件下生成的关卡差异实测",
+      "score": 80
+    },
+    {
+      "id": "35574fc5be48",
+      "source": "x",
+      "author": "You Jiacheng",
+      "title": "Re @edward40e @gaocegege 对gpt来说codex的code mode也是可以复用的，因为全成字符串了，掏出来eval就行",
+      "url": "https://x.com/YouJiacheng/status/2137252703625752589",
+      "published_at": "2026-12-27T18:22:07Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "GPT复用Codex代码模式",
+      "reply_hook": "可补充Codex代码模式在不同语言下的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "3497e71de755",
+      "source": "x",
+      "author": "小怡🍥",
+      "title": "#twxapi 平时如果也在折腾 AI Agent、追热点或者盯几个账号动态，这个免费推特数据额度应该用得上。 刚用自己的号领了 100,930 积分，能省下不少官方 API 费用。...",
+      "url": "https://x.com/XY16553/status/2137252534037397559",
+      "published_at": "2026-12-27T18:21:27Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "twxapi 提供免费推特数据额度",
+      "reply_hook": "可补充 twxapi 在不同场景下的数据获取延迟对比",
+      "score": 80
+    },
+    {
+      "id": "223d77c44bc9",
+      "source": "x",
+      "author": "onHer3",
+      "title": "Re @hgg1668 老软件没API也能被agent调，这个补的是最痛的那块，很多内部工具就卡在只能手点",
+      "url": "https://x.com/EvilCountryFuck/status/2137252524436681142",
+      "published_at": "2026-12-27T18:21:24Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "老软件无API可被agent调",
+      "reply_hook": "可补充agent对老软件的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "1dca9db6de25",
+      "source": "x",
+      "author": "晓Aovo",
+      "title": "用@chetaslua 使用相同的原生 JavaScript 和 WebGL 2重新搭建了一套 3D小游戏 合金弹头跑打的游戏，还不错🤣 之后想玩什么游戏让codex纯搓就好了 🎮https://..",
+      "url": "https://x.com/250S520/status/2137252512822599922",
+      "published_at": "2026-12-27T18:21:21Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "重建3D小游戏合金弹头跑打",
+      "reply_hook": "可补充不同硬件环境下游戏性能对比",
+      "score": 80
+    },
+    {
+      "id": "a15f62e1aef6",
+      "source": "x",
+      "author": "Ethan Tan | AI折腾笔记",
+      "title": "换电脑、重装Windows，最怕20款AI工具挨个重新配Key、改JSON/TOML。 魔卡AI桌面助手v0.3.9：Claude Code、Codex、Gemini CLI、Trae等20款工具，一",
+      "url": "https://x.com/EthanTanncx/status/2137252340453581253",
+      "published_at": "2026-12-27T18:20:40Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "魔卡AI桌面助手统一配置20款AI工具",
+      "reply_hook": "可补充不同AI工具配置效率与稳定性对比",
+      "score": 80
+    },
+    {
+      "id": "6270537c1091",
+      "source": "x",
+      "author": "Yifan Xu",
+      "title": "最近维护LayerFS项目最纠结的不是如何修 bug，是不知道这些bug该不该花精力去修。比如说像： 同一时间1000 个 merge ，flaky test 测试10 次才复现 1-2 次。 或..",
+      "url": "https://x.com/yifanxu_ephai/status/2137252300876059090",
+      "published_at": "2026-12-27T18:20:31Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "LayerFS项目维护遇到难以复现的bug",
+      "reply_hook": "可补充不同测试频率下flaky test失败率与延迟对比",
+      "score": 80
+    },
+    {
+      "id": "c40312860b93",
+      "source": "x",
+      "author": "刘小杰",
+      "title": "卧槽😱😱😱做 AI 角色最崩溃的不是生不出图，是每生一张脸就漂一次、穿搭就换一套。重点是：2k星、680forks，12 月 1 号才建仓 😂😂😂 以前锁角色靠...",
+      "url": "https://x.com/jiege2288/status/2137252170617479304",
+      "published_at": "2026-12-27T18:20:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI角色生成工具",
+      "reply_hook": "可补充不同AI模型在角色生成中的差异性实测",
+      "score": 80
+    },
+    {
+      "id": "be45e4779aec",
+      "source": "x",
+      "author": "AYi",
+      "title": "Re 顺着纳德拉的“Agent 内部风险原则”，整理了 3 步马上能落地的权限体检清单，建议对照排个雷， 1. 权限降级体检：排查一遍你授过权的工具链，凡是只负责查资...",
+      "url": "https://x.com/AYi_AInotes/status/2137252171192094836",
+      "published_at": "2026-12-27T18:20:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "纳德拉的Agent内部风险原则",
+      "reply_hook": "可补充权限降级体检在不同场景下的实测效果",
+      "score": 80
+    },
+    {
+      "id": "d9b05fcd6b6c",
+      "source": "x",
+      "author": "Xiiii",
+      "title": "以前黑客搞渗透得熬夜敲代码找漏洞，现在根据最新的安全报告，已经有人用开源的 AI Agent 框架（ARTEX）去批量扫了 51 个美国政府机构和国防供应商。好消息是它...",
+      "url": "https://x.com/Xiiiiy3zd/status/2137252170151887078",
+      "published_at": "2026-12-27T18:20:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI Agent 框架 ARTEX 批量扫描美国政府机构",
+      "reply_hook": "可补充 ARTEX 在不同网络环境下的成功率与隐蔽性实测",
+      "score": 80
+    },
+    {
+      "id": "921e1c212e39",
+      "source": "x",
+      "author": "刀乐是只狗",
+      "title": "程序员圈现在好像出现了一种新物种，AI嘉豪。 开了个Cursor会员，瞬间觉得自己和同事拉开了三年的差距。 看到别人还在手写代码，眼神里甚至带着一丝怜悯。 张口...",
+      "url": "https://x.com/DollarIsADog/status/2137252170055487767",
+      "published_at": "2026-12-27T18:20:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI嘉豪依赖AI工具",
+      "reply_hook": "可补充AI工具在不同项目中的实测效率与人工成本对比",
+      "score": 80
+    },
+    {
+      "id": "22711f55fcab",
+      "source": "x",
+      "author": "Ethan Tan | AI折腾笔记",
+      "title": "老板用AI员工，最怕的不是不会用，而是没人管、没标准、没验收。 我的OPC分工：Muse当总经理拆任务，Gemini做内容，Grok找客户，GPT找供应商，Dot本地执行。老板...",
+      "url": "https://x.com/EthanTanncx/status/2137252040925712746",
+      "published_at": "2026-12-27T18:19:29Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI员工分工模式",
+      "reply_hook": "可补充不同AI模型在任务拆分中的效率和成本对比",
+      "score": 80
+    },
+    {
+      "id": "e99981fa1707",
+      "source": "x",
+      "author": "奇数 Odd",
+      "title": "0 粉丝就能申请头条创作收益？？我刚把这条规则翻出来，人有点懵 😳 原来不用先攒一万粉才开始。 文章、微头条收益，0 粉就能申请； 到 1000 粉能开图文赞赏，...",
+      "url": "https://x.com/Jskw3fi/status/2137252026405040352",
+      "published_at": "2026-12-27T18:19:25Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "头条创作收益新规则",
+      "reply_hook": "可补充Muse在不同内容类型下的时薪估算准确率实测",
+      "score": 80
+    },
+    {
+      "id": "0eeabd9bde18",
+      "source": "x",
+      "author": "赛博特船长",
+      "title": "Re @DavidChina2027 装7个最怕触发词互相抢、Agent声称完成却没产物。我的验收顺序是：先装1个最高频的，跑3个真实任务，逐个确认有文件或链接产出、失败时能回...",
+      "url": "https://x.com/Hobert1905/status/2137251954300776510",
+      "published_at": "2026-12-27T18:19:08Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "验收AI模型产出",
+      "reply_hook": "可补充不同模型在真实任务中的产出率与回滚机制实测",
+      "score": 80
+    },
+    {
+      "id": "50e7a1f492f7",
+      "source": "x",
+      "author": "Ruyi | LLM API Buyer 🇨🇳",
+      "title": "大厂直采 VT gemini T4 没有中间商！ 有要上号的来！欢迎源头！ T1能跑1天1夜，94%的429都顶着打不会死，但是收了没啥意思，跑不出多少金额！ T3能顶着58%的429...",
+      "url": "https://x.com/aiyalian126/status/2137251929617293445",
+      "published_at": "2026-12-27T18:19:02Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "VT gemini T4 无中间商",
+      "reply_hook": "可补充不同TPM下T4性能与结算率实测",
+      "score": 80
+    },
+    {
+      "id": "d8bb1f9b04f7",
+      "source": "x",
+      "author": "蔡坤坤",
+      "title": "Cloudflare 把自家安全审计技能开源了，先看清成本再装。 技能本身 MIT 免费，约 9 万星。让编码 Agent 分单元只读审查代码，另一个 Agent 独立复核每条发现，最...",
+      "url": "https://x.com/ckk11155/status/2137251693826089190",
+      "published_at": "2026-12-27T18:18:06Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Cloudflare 开源安全审计技能",
+      "reply_hook": "可补充不同仓库规模下审计时间和成本对比",
+      "score": 80
+    },
+    {
+      "id": "678dd01d3047",
+      "source": "x",
+      "author": "V阿瑞斯V",
+      "title": "Re @zdz4vr 把文章丢给AI让它自己学这招太省事了。12条里我最认自己找错返工那条，Agent不自检，跑再快也是白跑。",
+      "url": "https://x.com/JLAressky/status/2137251501118480658",
+      "published_at": "2026-12-27T18:17:20Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI自检能力不足",
+      "reply_hook": "可补充Agent自检机制在不同数据集下的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "9a06f53b04e8",
+      "source": "x",
+      "author": "Miles",
+      "title": "🚨 12月27日 今日分享日报｜谷歌 Antigravity 免费部署 10 个全栈网站；0 元领日本东北大学 AI 证书 🔥 今日羊毛 1. 谷歌 Antigravity 隐藏福利：免费部署最...",
+      "url": "https://x.com/milesfroqx/status/2137251415710212238",
+      "published_at": "2026-12-27T18:17:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "谷歌Antigravity免费部署10个全栈网站",
+      "reply_hook": "可补充Antigravity在低配环境下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "0c1d2b1ed384",
+      "source": "x",
+      "author": "gyatso",
+      "title": "Google AI Studio 开始接外部 Coding Agent 了，Claude Code、Codex、Open Code 写完代码都能直接免费部署上去。 写代码的成本掉到接近零以后，云厂商抢",
+      "url": "https://x.com/tshangsgyatso/status/2137250999437852705",
+      "published_at": "2026-12-27T18:15:21Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Google AI Studio 接入外部 Coding Agent",
+      "reply_hook": "可补充不同云平台一键上线的延迟和成本对比",
+      "score": 80
+    },
+    {
+      "id": "b6158dc42cff",
+      "source": "x",
+      "author": "遇龙YuLong",
+      "title": "Codex、Claude Code 做好的应用，快能免费部署到 Google AI Studio 了！！🚀 Google 团队的 Logan 预告，将支持从 Antigravity、Codex、Cla",
+      "url": "https://x.com/yu_longing/status/2137250915837206699",
+      "published_at": "2026-12-27T18:15:01Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Codex、Claude Code 应用可免费部署到 Google AI Stu",
+      "reply_hook": "可补充不同 AI Studio 部署方案的成本和延迟对比",
+      "score": 80
+    },
+    {
+      "id": "f66b929a198d",
+      "source": "x",
+      "author": "小星",
+      "title": "卧槽，Gemini 的 Gems 已经没了，全部变成了 Skills，和 Muse 用的是同一套东西🤯 以前每个 AI 平台都有自己的玩法：Gemini 叫 Gems，Muse 叫 Skills，Cl",
+      "url": "https://x.com/Felixlmjz/status/2137250911890420071",
+      "published_at": "2026-12-27T18:15:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Gemini 的 Gems 变成了 Skills",
+      "reply_hook": "可补充 Skills 在不同平台的兼容性和性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "28ebcc797951",
+      "source": "x",
+      "author": "Pasak",
+      "title": "天呐！现在真的感觉不管什么事都会下意识点一下GPT🫪 刚刷到微软CEO纳德拉用这篇长文给所有盲目依赖Ai的人敲了警钟： “只有拥有自主权的人，才真正觉得这是黄...",
+      "url": "https://x.com/Pasakflx/status/2137250546268660203",
+      "published_at": "2026-12-27T18:13:33Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "微软CEO纳德拉警告盲目依赖AI",
+      "reply_hook": "可补充不同职业对AI依赖的敏感性与潜在风险实测",
+      "score": 80
+    },
+    {
+      "id": "ae5d4409fd7a",
+      "source": "x",
+      "author": "BlazerLewis",
+      "title": "Re @Super_Wasa_bi 一个版本从 34.4 涨到 56.8 确实夸张，不过榜单分和实际写代码的体感未必同步。等正式发布后拿同一批任务对比 Claude Code 和 Codex，应该更.",
+      "url": "https://x.com/BlazerLiu/status/2137250487779156302",
+      "published_at": "2026-12-27T18:13:19Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Claude Code 和 Codex 版本更新对比",
+      "reply_hook": "可补充不同版本在特定任务中的性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "a0d23121f612",
+      "source": "x",
+      "author": "半醒_Nox",
+      "title": "看得头皮发麻，视频里这台送货机器人开完枪，转头就继续去送快递了。 有人让五个顶级 AI 去开送货机器人，背包里随手塞了把枪，一句也没教它们开火。结果仓库门...",
+      "url": "https://x.com/banxing_Nox/status/2137250297764589726",
+      "published_at": "2026-12-27T18:12:33Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "AI送货机器人模拟开枪",
+      "reply_hook": "可补充不同AI模型在道德约束下的决策差异实测",
+      "score": 80
+    },
+    {
+      "id": "34afb6bb4dde",
+      "source": "x",
+      "author": "码良",
+      "title": "Agent 高频面试题合集补了 4 道新题，现在一共 33 题、32 篇详解。 题单只统计到 10 月 18 日。之后两个月的牛客面经我又过了一遍，444 场面试里另外整理出四道...",
+      "url": "https://x.com/cxjwin/status/2137249902011048414",
+      "published_at": "2026-12-27T18:10:59Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Agent 高频面试题合集更新",
+      "reply_hook": "可补充不同编程语言在Agent开发中的性能差异",
+      "score": 80
+    },
+    {
+      "id": "410776e91f9f",
+      "source": "x",
+      "author": "なぎ",
+      "title": "信奉AI神教太那个了 很多游戏引擎都是公司独立开发的 画面AI也不会懂那个氛围营造和视觉引导",
+      "url": "https://x.com/63an6/status/2137249863402443253",
+      "published_at": "2026-12-27T18:10:50Z",
+      "tags": [
+        "独立开发",
+        "AI工具"
+      ],
+      "summary": "游戏引擎独立开发超越AI",
+      "reply_hook": "可补充传统引擎与AI生成画面的视觉差异实测",
+      "score": 80
+    },
+    {
+      "id": "2b3e95c27621",
+      "source": "x",
+      "author": "饭导",
+      "title": "今天全网疯传的 Claude Desktop 防检测插件，刚装进主力付费号的赶紧卸了。 作者自己 0 天付费号实测，连刚连夜发的 v1.11.0 源码我都逐行核穿了，四处都在前后...",
+      "url": "https://x.com/byfandao/status/2137249578953158882",
+      "published_at": "2026-12-27T18:09:42Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Claude Desktop 防检测插件疑似存在安全风险",
+      "reply_hook": "可补充不同版本插件在多环境下的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "c62309e8b49b",
+      "source": "x",
+      "author": "Nora",
+      "title": "2027年，国内年轻人玩 AI 最爽的方式👇 人在国内，生意做全球。 一台 Mac，五个大模型，一家一人公司。 Grok 在 𝕏 上挖需求，Gemini 做市场调研。ChatGPT ...",
+      "url": "https://x.com/NoraBestAI/status/2137248898620314108",
+      "published_at": "2026-12-27T18:07:00Z",
+      "tags": [
+        "独立开发",
+        "AI工具"
+      ],
+      "summary": "年轻人利用AI工具创业",
+      "reply_hook": "可补充小型AI创业项目的盈利模式与成功案例",
+      "score": 80
+    },
+    {
+      "id": "9d23b75e2bae",
+      "source": "x",
+      "author": "Ethan Tan | AI折腾笔记",
+      "title": "用 AI 最怕花了多少钱都说不清。🧾 魔卡桌面助手 v0.3.9（Windows免费）：查余额、到期时间、逐条消费，对照官方单价统计省钱金额；还能一键配置 Claude Code ...",
+      "url": "https://x.com/EthanTanncx/status/2137248494146695372",
+      "published_at": "2026-12-27T18:05:23Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "魔卡桌面助手 v0.3.9",
+      "reply_hook": "可补充魔卡助手在不同系统环境下的兼容性测试",
+      "score": 80
+    },
+    {
+      "id": "de6e1d0d9e5d",
+      "source": "x",
+      "author": "初璃 · AI",
+      "title": "Re 折腾闲鱼号实在太耗命了，我现在客户基本全往自己 24 小时自助站导，省得看平台脸色： https://shop.aichuli.com（GPT / Claude / Gemini 都有，自助下单",
+      "url": "https://x.com/chuli_ai/status/2137248029321154689",
+      "published_at": "2026-12-27T18:03:32Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "初璃将闲鱼客户导向自助站",
+      "reply_hook": "可补充不同AI模型在自助站的性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "c3bdf96ab10c",
+      "source": "x",
+      "author": "贝吉塔Again™",
+      "title": "🤯 刷完土豆姐这期快 1 小时的深度访谈，后背有点发凉 同是每天用 AI Agent 的人，用法上的差距现在已经大到不是一个物种了。 大多数人还在当 AI 的全职监工：...",
+      "url": "https://x.com/0xjackkk/status/2137247798689255659",
+      "published_at": "2026-12-27T18:02:38Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI Agent 实现自主干活",
+      "reply_hook": "可补充 Agent 自主执行失败率与延迟实测",
+      "score": 80
+    },
+    {
+      "id": "1807baa5e5b9",
+      "source": "x",
+      "author": "余温",
+      "title": "RT Higgsfield AI 🧩: Meet Higgsfield MCP 3.0. Make films, games and music in Claude chat. Start with ",
+      "url": "https://x.com/gkxspace/status/2137250391217848341",
+      "published_at": "2026-12-27T18:02:36Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Higgsfield MCP 3.0 实现多媒体创作",
+      "reply_hook": "可补充 Higgsfield MCP 3.0 在不同输入条件下的输出质量实测",
+      "score": 80
+    },
+    {
+      "id": "fe20493b266b",
+      "source": "x",
+      "author": "腱鞘炎师兄",
+      "title": "师兄用gemini写小说的第五天， 说个暴论：ai不会写主角装逼！ 每次一到装逼名场面，ai的几大通病就会集体犯病——倒吸凉气、瞳孔骤缩、集体震惊，恨不得把“主...",
+      "url": "https://x.com/KangJia1221/status/2137247640748192194",
+      "published_at": "2026-12-27T18:02:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI写作工具Gemini难以写好主角装逼场面",
+      "reply_hook": "可补充不同AI模型在装逼场面写作中的差异比较",
+      "score": 80
+    },
+    {
+      "id": "3fbfdc4cbf3e",
+      "source": "x",
+      "author": "Stanford HAI",
+      "title": "What will happen in AI in 2027? @StanfordHAI Senior Fellow @aiprof_mykel predicts incidents like the",
+      "url": "https://x.com/StanfordHAI/status/2137247397239550424",
+      "published_at": "2026-12-27T18:01:02Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "斯坦福预测2027年AI安全事故增多",
+      "reply_hook": "可补充Hugging Face安全事故对模型更新速度的影响实测",
+      "score": 80
+    },
+    {
+      "id": "8c40b6863088",
+      "source": "x",
+      "author": "阿狸｜Aly",
+      "title": "开了 Google AI Pro 和 Ultra 的兄弟，你们知道自己的会员还送了 10 个免费建站名额吗？？？🤯 而且连信用卡都不用绑！ 谷歌直接把一整套网站上线需要的基础设...",
+      "url": "https://x.com/Aly12138/status/2137247389073510548",
+      "published_at": "2026-12-27T18:01:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Google AI Pro 和 Ultra 会员送 10 个免费建站名额",
+      "reply_hook": "可补充不同建站方案的成本和延迟对比",
+      "score": 80
+    },
+    {
+      "id": "31fbc2a38149",
+      "source": "x",
+      "author": "SuSu_酥酥👅",
+      "title": "😒真他妈的操蛋！Anthropic已经成为AI绝对寡头了，它推出的所有反人性政策都会被AI行业所采纳和照搬实施，Google限制Gemini的规定就说明了一切，都醒醒吧！我...",
+      "url": "https://x.com/NFT_Chen/status/2137247173675032606",
+      "published_at": "2026-12-27T18:00:08Z",
+      "tags": [
+        "行业争议",
+        "开源项目"
+      ],
+      "summary": "Anthropic成为AI寡头，限制开源模型",
+      "reply_hook": "可补充闭源模型对创新自由的影响实测",
+      "score": 80
+    },
+    {
+      "id": "a99e9fbd8ee4",
+      "source": "x",
+      "author": "林川BUILD｜AI工具实操",
+      "title": "12月28日ai羊毛日报｜智谱1亿Token今早9点过期、OpenHands送100刀、CapCut申请30000积分 🔥 🔥今日羊毛 1. 智谱ZCode 1亿GLM-5.4今天9点过期 https",
+      "url": "https://x.com/wflbb9myy/status/2137247148584599941",
+      "published_at": "2026-12-27T18:00:03Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "智谱ZCode 1亿Token过期",
+      "reply_hook": "可补充ZCode在不同硬件上的性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "fafca5805fea",
+      "source": "x",
+      "author": "AIgirl",
+      "title": "AI 写真老是脸崩、衣服串场、姿势想破头，很多时候不是模型不行，是少了一套顺手的参考图。 GitHub 上这个中文角色参考台，把长相、服装、姿势全拆开了，点选就...",
+      "url": "https://x.com/maskpreminum/status/2137246783843741797",
+      "published_at": "2026-12-27T17:58:36Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI写真工具，提供参考图和中文提示词",
+      "reply_hook": "可补充不同模型对参考图的利用效率和生成质量实测",
+      "score": 80
     },
     {
       "id": "162951354250",
@@ -333,6 +1128,81 @@
       "score": 80
     },
     {
+      "id": "325a5a3d45da",
+      "source": "x",
+      "author": "大粪里的金子",
+      "title": "周一凌晨一点半还没睡，翻了下这个月给各种 AI 交的账单，直接干出去 160 刀 最魔幻的是，钱一分没少花，产品收入还是 0 说句扎心的，现在做独立开发或一人公司...",
+      "url": "https://x.com/Notodaybil05t/status/2137240979090669595",
+      "published_at": "2026-12-27T17:35:32Z",
+      "tags": [
+        "独立开发",
+        "AI工具"
+      ],
+      "summary": "独立开发者月度AI账单160元",
+      "reply_hook": "可补充不同AI工具在小规模项目中的成本对比",
+      "score": 80
+    },
+    {
+      "id": "f984c39aa6fd",
+      "source": "x",
+      "author": "Cos α (关注必回)",
+      "title": "同时开好几个编程 Agent（Claude Code、Codex、pi）最大的痛点就是窗口切来切去，经常忘了哪个在等你回复。 刚看到独立开发者 yetone 把 Alma 开源了（MIT 协议...",
+      "url": "https://x.com/Cos_2a/status/2137240959821738267",
+      "published_at": "2026-12-27T17:35:27Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Alma 开源项目统一管多个 AI Agent",
+      "reply_hook": "可补充 Alma 在不同平台下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "1ca4426bd524",
+      "source": "x",
+      "author": "想钱哥",
+      "title": "卧槽，我发现抖音小站可能是最近最适合普通人尝试的 AI 项目了！！🔥 以前做游戏，你得会编程、会建模、会画画，还得想办法搞流量。 现在你只需要一个想法，剩...",
+      "url": "https://x.com/123456qwerty666/status/2137240249394921583",
+      "published_at": "2026-12-27T17:32:38Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "抖音小站AI项目适合普通人尝试",
+      "reply_hook": "可补充OpenGame在不同硬件环境下的性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "6adde3d1e528",
+      "source": "x",
+      "author": "Cos α (关注必回)",
+      "title": "独立开发者必看：今天发现一个超实用的 AI 工作流 用 Claude + Cursor + 一个简单的 MCP 设置，可以让 AI 直接读你的本地代码库、修改文件、跑测试。 比在网页里...",
+      "url": "https://x.com/Cos_2a/status/2137239874897948874",
+      "published_at": "2026-12-27T17:31:08Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI工作流Claude+Cursor",
+      "reply_hook": "可补充不同代码库规模下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "c940721bf655",
+      "source": "x",
+      "author": "Cos α (关注必回)",
+      "title": "Re @noahduck283 Rust 写 AI Native 游戏引擎这个方向太酷了，性能痛点确实直击独立开发者。我最近刚用 Codex + GPT-6.3 Astra 在网页里搓了个多层视差的中",
+      "url": "https://x.com/Cos_2a/status/2137239732358722040",
+      "published_at": "2026-12-27T17:30:34Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Codex + GPT-6.3 Astra 实现多层视差中国古画山水小游戏",
+      "reply_hook": "可补充小模型在低配环境下的性能对比实测",
+      "score": 80
+    },
+    {
       "id": "8f7555b85640",
       "source": "x",
       "author": "向阳乔木",
@@ -435,6 +1305,21 @@
       ],
       "summary": "Claude Code 提示词效果",
       "reply_hook": "可补充 Claude Code 在不同环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "efadfabae624",
+      "source": "x",
+      "author": "Susan STEM",
+      "title": "RT Fred-New: 认识一个从苏黎世联邦理工读完机器人博士的老哥，前阵子被派去东莞和佛山看关节模组与柔性传感器的供应链。 他刚去的前两周，整个人都快崩溃了。 ...",
+      "url": "https://x.com/feltanimalworld/status/2137244416062447895",
+      "published_at": "2026-12-27T16:30:48Z",
+      "tags": [
+        "独立开发",
+        "科研算力"
+      ],
+      "summary": "机器人博士在东莞看供应链",
+      "reply_hook": "可补充不同供应链模式下产品开发周期与成本对比",
       "score": 80
     },
     {
@@ -555,6 +1440,20 @@
       ],
       "summary": "Epoch AI 统计 40B 参数以下模型追平前沿模型",
       "reply_hook": "可补充不同内存配置下模型训练速度与准确率对比",
+      "score": 80
+    },
+    {
+      "id": "df5e217ac461",
+      "source": "x",
+      "author": "Mr Panda",
+      "title": "我觉得一个人应该尽早尝试一下，脱离公司以后，如何独立挣到 100 块钱。 自己找客户，自己定价，自己交付，自己收款，自己处理售后。",
+      "url": "https://x.com/PandaTalk8/status/2137209922211512355",
+      "published_at": "2026-12-27T15:32:07Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "独立挣钱100块",
+      "reply_hook": "可补充独立开发不同定价策略的收入对比",
       "score": 80
     },
     {
@@ -692,6 +1591,81 @@
       "score": 80
     },
     {
+      "id": "42888743afe1",
+      "source": "x",
+      "author": "Gorden Sun",
+      "title": "这个提示词可以把AI决策过程列出来，方便你后续针对性优化，从而提升品质。",
+      "url": "https://x.com/Gorden_Sun/status/2137199004006195228",
+      "published_at": "2026-12-27T14:48:44Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI决策过程优化提示词",
+      "reply_hook": "可补充不同模型对提示词的响应延迟与准确率实测",
+      "score": 80
+    },
+    {
+      "id": "023ce17bfbc6",
+      "source": "x",
+      "author": "Andy Stewart",
+      "title": "这个一般不是 Pi Agent 的问题， 一般都是模型量化导致的原因， 模型量化遇到温度 1.0 的时候就会出现工具调用的问题 如果你用在线版出现 DeepSeek 这个问题，注...",
+      "url": "https://x.com/manateelazycat/status/2137194293815333312",
+      "published_at": "2026-12-27T14:30:01Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Pi Agent模型量化导致工具调用问题",
+      "reply_hook": "可补充模型量化参数对比与温度阈值实测",
+      "score": 80
+    },
+    {
+      "id": "fa1faa0324a2",
+      "source": "x",
+      "author": "Tw93",
+      "title": "Every time you leave your desk for lunch, you lock your Mac. When you come back, you reach for Touch",
+      "url": "https://x.com/HiTw93/status/2137194292732957124",
+      "published_at": "2026-12-27T14:30:01Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "BLEUnlock 开源工具实现Mac自动解锁",
+      "reply_hook": "可补充BLEUnlock在不同环境下的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "aeb337ab78cf",
+      "source": "x",
+      "author": "Xiangyu 香鱼🐬",
+      "title": "林圣彩团队说实话，氛围是不太好的。 pen2这篇文章，我读博的时候可能看了不下十遍。 一开始是被一个漂亮的科学故事吸引。 后来传出来一个图片误用的问题 再后来...",
+      "url": "https://x.com/xiangyuli/status/2137192685656240290",
+      "published_at": "2026-12-27T14:23:38Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "林圣彩团队的PEN2研究存在问题",
+      "reply_hook": "可补充NoFake＋Astra6.3复核的详细过程与结果",
+      "score": 80
+    },
+    {
+      "id": "23547831613a",
+      "source": "x",
+      "author": "得否",
+      "title": "刚来 X 不知道关注谁？按 4 个领域挑了 36 位中文博主，每位附一篇代表作，先看再关",
+      "url": "https://x.com/wangdefou/status/2137192525157027885",
+      "published_at": "2026-12-27T14:22:59Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "推荐36位中文博主",
+      "reply_hook": "可补充不同领域博主内容的实用价值评估",
+      "score": 80
+    },
+    {
       "id": "04e144ed1dcc",
       "source": "x",
       "author": "卡米尔",
@@ -704,6 +1678,21 @@
       ],
       "summary": "Hark Call 项目让 Muse 拨打手机号",
       "reply_hook": "可补充 Hark Call 与 Twilio 的成本对比实测",
+      "score": 80
+    },
+    {
+      "id": "bb1de0676810",
+      "source": "x",
+      "author": "Bear Liu",
+      "title": "前两天读完的一本书，叫做《游戏化思维》，书写得非常一般。但其中有一个案例我觉得挺有意思：多邻国的创始人是一个研究游戏化的专家。他和他的学生一起创立了多...",
+      "url": "https://x.com/bearliu/status/2137189010082521386",
+      "published_at": "2026-12-27T14:09:01Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "多邻国创始人游戏化思维案例",
+      "reply_hook": "可补充游戏化在教育领域的实测效果与传统教学方法对比",
       "score": 80
     },
     {
@@ -752,6 +1741,81 @@
       "score": 80
     },
     {
+      "id": "f3df2abbd988",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "published_at": "2026-12-27T12:25:25Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "使用静态站点生成器发布Git仓库",
+      "reply_hook": "可补充不同静态站点生成器在大型仓库下的性能差异",
+      "score": 80
+    },
+    {
+      "id": "c131aa7ec72d",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "published_at": "2026-12-27T11:54:04Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "Armin Ronacher评述当前AI工程状态",
+      "reply_hook": "可补充对比传统工程方法的成本和延迟",
+      "score": 80
+    },
+    {
+      "id": "8f57a21ef8d2",
+      "source": "x",
+      "author": "Yann LeCun",
+      "title": "RT Hugo Turlet: Am I the only one who finds it wild how people openly mock @ylecun for his work on J",
+      "url": "https://x.com/ylecun/status/2137197304272556252",
+      "published_at": "2026-12-27T11:41:50Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Yann LeCun 的 JEPA 工作和 LLMs 观点被嘲",
+      "reply_hook": "可补充 JEPA 在特定任务中的性能对比和潜在应用",
+      "score": 80
+    },
+    {
+      "id": "d99331155597",
+      "source": "x",
+      "author": "Jeremy Howard",
+      "title": "Has any of you all tried getting their LLMs to avoid I/we/you and in general not act like a human? I",
+      "url": "https://x.com/jeremyphoward/status/2137129203808276583",
+      "published_at": "2026-12-27T10:11:22Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "LLMs 如何避免人性化表达",
+      "reply_hook": "可补充不同模型在去人性化训练下的准确率与可靠性对比",
+      "score": 80
+    },
+    {
+      "id": "1f42131e05e1",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "published_at": "2026-12-27T10:05:56Z",
+      "tags": [
+        "独立开发",
+        "AI工具"
+      ],
+      "summary": "采访Colin Percival",
+      "reply_hook": "可补充Coding Agents在不同项目中的技术债务影响实测",
+      "score": 80
+    },
+    {
       "id": "dface7d065af",
       "source": "rss",
       "author": "Latent.Space",
@@ -767,6 +1831,21 @@
       "score": 80
     },
     {
+      "id": "a9af9ae6594c",
+      "source": "hn",
+      "author": "ksec",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://news.ycombinator.com/item?id=51062875",
+      "published_at": "2026-12-26T16:19:19Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "边缘AI在笔记本上实现",
+      "reply_hook": "可补充小模型在低配环境下的性能实测",
+      "score": 80
+    },
+    {
       "id": "12f54352f771",
       "source": "rss",
       "author": "Simon Willison's Weblog",
@@ -779,6 +1858,109 @@
       "summary": "Anthropic 5.6 模型规则过于严格",
       "reply_hook": "可补充 5.6 模型在不同场景下的规则适应性实测",
       "score": 80
+    },
+    {
+      "id": "9c35bd1d4479",
+      "source": "hn",
+      "author": "layer8",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://news.ycombinator.com/item?id=51052870",
+      "published_at": "2026-12-25T19:23:56Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "CosyAI实现自托管",
+      "reply_hook": "可补充CosyAI在不同硬件环境下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "c8c84f9757f2",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "published_at": "2026-12-25T11:31:54Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Datasette 插件开发流程",
+      "reply_hook": "可补充 Datasette 插件在不同环境下的兼容性测试",
+      "score": 80
+    },
+    {
+      "id": "53c54162f591",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "published_at": "2026-12-25T08:57:27Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "datasette-sparklines 0.1 插件发布",
+      "reply_hook": "可补充 datasette-sparklines 在不同数据集下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "bc6e3fc9b9f6",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "published_at": "2026-12-24T22:58:15Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "dbshare.town 项目支持发布 SQLite 数据库",
+      "reply_hook": "可补充 dbshare.town 与其他数据库共享工具的性能对比",
+      "score": 80
+    },
+    {
+      "id": "ba4045c1a8db",
+      "source": "rss",
+      "author": "Latent.Space",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "published_at": "2026-12-24T19:22:22Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Greptile代码审查机器人",
+      "reply_hook": "可补充Greptile机器人在不同项目中的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "2a7ae0152cf0",
+      "source": "hn",
+      "author": "geox",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://news.ycombinator.com/item?id=51057952",
+      "published_at": "2026-12-26T06:07:48Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "亚里士多德教导亚历山大大帝的学校发现了一幅鹅卵石马赛克",
+      "reply_hook": "可补充马赛克图案的历史文化背景与艺术价值分析",
+      "score": 60
+    },
+    {
+      "id": "d383c390fcb4",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "published_at": "2026-12-25T15:45:33Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "Claude生成的圣诞动画",
+      "reply_hook": "可补充生成动画的算力和时间成本",
+      "score": 60
     },
     {
       "id": "0911c1705a6e",

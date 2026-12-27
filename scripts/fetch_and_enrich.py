@@ -100,7 +100,7 @@ def fetch_url_bytes(url: str, timeout: int = 15, retries: int = 2) -> bytes:
 def fetch_hn_official(src_cfg: dict[str, Any], max_items: int, timeout: int = 15) -> list[dict[str, Any]]:
     """Fetch top AI-relevant stories from the official Hacker News Firebase API."""
     top_url = src_cfg.get("url") or "https://hacker-news.firebaseio.com/v0/topstories.json"
-    ids = json.loads(fetch_url_bytes(top_url, timeout=timeout, retries=1).decode("utf-8"))[:45]
+    ids = json.loads(fetch_url_bytes(top_url, timeout=timeout, retries=1).decode("utf-8"))[:80]
     ai_kws = (
         "ai", "llm", "gpt", "claude", "gemini", "agent", "model", "open source",
         "open-source", "inference", "training", "gpu", "cuda", "rag", "mcp",
