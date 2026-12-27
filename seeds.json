@@ -1,6 +1,12 @@
 {
   "rss_sources": [
     {
+      "name": "X AI Curated List (via local RSSHub)",
+      "source": "x",
+      "url": "http://127.0.0.1:1200/twitter/list/2137199958382064097",
+      "default_tags": ["AI工具", "独立开发"]
+    },
+    {
       "name": "Hacker News Frontpage (AI/Tech)",
       "source": "hn",
       "url": "https://hnrss.org/frontpage?q=AI+OR+LLM+OR+agent+OR+open-source",
@@ -91,66 +97,5 @@
       "default_tags": ["独立开发"]
     }
   ],
-  "x_curated_posts": [
-    {
-      "id": "x-demo-001",
-      "source": "x",
-      "author": "@karpathy",
-      "title": "Software 3.0: Prompts are the new programs, and context engineering matters more than model size for most product teams.",
-      "url": "https://x.com/karpathy",
-      "published_at": "2026-12-27T08:30:00Z",
-      "tags": ["AI工具", "行业争议"],
-      "summary": "Karpathy 强调对多数应用团队而言，上下文工程比盲目追求更大模型更关键。",
-      "reply_hook": "可结合你自己在小模型+RAG/结构化提示词上的实测延迟与成本对比来补充。",
-      "score": 94
-    },
-    {
-      "id": "x-demo-002",
-      "source": "x",
-      "author": "@levelsio",
-      "title": "Shipped a simple AI micro-SaaS in 48 hours using vanilla JS + SQLite + a single VPS. Zero Kubernetes, $4/mo infra.",
-      "url": "https://x.com/levelsio",
-      "published_at": "2026-12-27T07:15:00Z",
-      "tags": ["独立开发", "AI工具"],
-      "summary": "单台廉价 VPS + 静态前端 + 极简架构，48 小时上线 AI 微型 SaaS。",
-      "reply_hook": "可以从单机部署的备份策略、限流防刷以及免费额度兜底角度切入交流。",
-      "score": 91
-    },
-    {
-      "id": "x-demo-003",
-      "source": "x",
-      "author": "@simonw",
-      "title": "Testing local quantized models on consumer hardware: 4-bit Qwen/Llama variants are now surprisingly capable for structured JSON extraction.",
-      "url": "https://x.com/simonw",
-      "published_at": "2026-12-27T05:40:00Z",
-      "tags": ["开源项目", "科研算力"],
-      "summary": "消费级硬件跑 4-bit 量化开源模型，做结构化 JSON 抽取已经足够实用。",
-      "reply_hook": "可补充在低内存 VPS 或 CPU 环境下跑小参数模型做 RSS 打标的吞吐实测。",
-      "score": 89
-    },
-    {
-      "id": "x-demo-004",
-      "source": "x",
-      "author": "@ylecun",
-      "title": "Autoregressive LLMs still struggle with multi-step physical planning; world models and energy-based architectures are the missing piece.",
-      "url": "https://x.com/ylecun",
-      "published_at": "2026-12-26T22:10:00Z",
-      "tags": ["科研算力", "行业争议"],
-      "summary": "LeCun 再次指出自回归模型在多步物理规划上的局限，强调世界模型方向。",
-      "reply_hook": "可从工程视角切入：短期内 Agent 靠外部验证器/代码沙箱补足规划短板的实用性。",
-      "score": 87
-    },
-    {
-      "id": "x-demo-005",
-      "source": "x",
-      "author": "@swyx",
-      "title": "Why most AI wrappers fail: they automate the fun part (writing) instead of the painful part (triage, curation, and verification).",
-      "url": "https://x.com/swyx",
-      "published_at": "2026-12-26T18:00:00Z",
-      "tags": ["AI工具", "独立开发"],
-      "summary": "多数 AI 套壳失败的原因在于替人水内容，而非帮人做筛选、甄别与验证。",
-      "reply_hook": "正好可以聊“AI 只做筛选与切入提示，把最终表达留给真人”的反共识产品设计。",
-      "score": 92
-    }
-  ]
+  "x_curated_posts": []
 }
