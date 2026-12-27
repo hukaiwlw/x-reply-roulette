@@ -1,0 +1,20 @@
+services:
+  rsshub:
+    image: diygod/rsshub:latest
+    container_name: x-reply-rsshub
+    restart: unless-stopped
+    ports:
+      # Strictly bind to localhost only so it cannot be abused from the public internet
+      - "127.0.0.1:1200:1200"
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      CACHE_TYPE: memory
+      REQUEST_TIMEOUT: 15000
+      CACHE_EXPIRE: 3600
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "2"
