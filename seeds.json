@@ -1,10 +1,31 @@
 {
   "rss_sources": [
     {
-      "name": "X AI Curated List (via local RSSHub)",
+      "name": "华语 AI / Builder 实战圈 (X List)",
+      "source": "x",
+      "url": "http://127.0.0.1:1200/twitter/list/2016337295809642993",
+      "max_items": 25,
+      "default_tags": ["AI工具", "独立开发"]
+    },
+    {
+      "name": "X AI Curated List (个人精选)",
       "source": "x",
       "url": "http://127.0.0.1:1200/twitter/list/2137199958382064097",
-      "max_items": 25,
+      "max_items": 20,
+      "default_tags": ["AI工具", "独立开发"]
+    },
+    {
+      "name": "X 简中热搜: Claude Code",
+      "source": "x",
+      "url": "http://127.0.0.1:1200/twitter/keyword/Claude%20Code%20lang%3Azh%20-filter%3Aretweets",
+      "max_items": 8,
+      "default_tags": ["AI工具", "开源项目"]
+    },
+    {
+      "name": "X 简中热搜: MCP / Codex",
+      "source": "x",
+      "url": "http://127.0.0.1:1200/twitter/keyword/MCP%20OR%20Codex%20lang%3Azh%20-filter%3Aretweets",
+      "max_items": 8,
       "default_tags": ["AI工具", "独立开发"]
     },
     {
