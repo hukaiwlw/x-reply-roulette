@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:26:29Z",
+  "updated_at": "2026-12-27T20:00:43Z",
   "total": 132,
   "items": [
     {
@@ -196,6 +196,21 @@
       "summary": "Proxmox VE 容器控制台用户可执行主机根命令",
       "reply_hook": "可补充不同版本 Proxmox VE 漏洞利用难度与修复成本实测",
       "score": 85
+    },
+    {
+      "id": "e2a0e8235432",
+      "source": "hn",
+      "author": "jaynetics",
+      "title": "Things AI won't do in 2027",
+      "url": "https://news.ycombinator.com/item?id=51077159",
+      "published_at": "2026-12-27T19:18:59Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "预测2027年AI无法完成的任务",
+      "reply_hook": "可补充对比传统算法在同任务上的性能差异",
+      "score": 80
     },
     {
       "id": "382ada8a269e",
@@ -1203,6 +1218,21 @@
       "score": 80
     },
     {
+      "id": "54e8fff0fd7d",
+      "source": "hn",
+      "author": "babytech",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+      "url": "https://news.ycombinator.com/item?id=51076089",
+      "published_at": "2026-12-27T17:28:52Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "投资者Rick Heitzmann：2027年网络安全是首选",
+      "reply_hook": "可补充AI工具在不同网络环境下的安全威胁实测",
+      "score": 80
+    },
+    {
       "id": "8f7555b85640",
       "source": "x",
       "author": "向阳乔木",
@@ -1783,36 +1813,6 @@
       ],
       "summary": "Yann LeCun 的 JEPA 工作和 LLMs 观点被嘲",
       "reply_hook": "可补充 JEPA 在特定任务中的性能对比和潜在应用",
-      "score": 80
-    },
-    {
-      "id": "d99331155597",
-      "source": "x",
-      "author": "Jeremy Howard",
-      "title": "Has any of you all tried getting their LLMs to avoid I/we/you and in general not act like a human? I",
-      "url": "https://x.com/jeremyphoward/status/2137129203808276583",
-      "published_at": "2026-12-27T10:11:22Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "LLMs 如何避免人性化表达",
-      "reply_hook": "可补充不同模型在去人性化训练下的准确率与可靠性对比",
-      "score": 80
-    },
-    {
-      "id": "1f42131e05e1",
-      "source": "rss",
-      "author": "Simon Willison's Weblog",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "published_at": "2026-12-27T10:05:56Z",
-      "tags": [
-        "独立开发",
-        "AI工具"
-      ],
-      "summary": "采访Colin Percival",
-      "reply_hook": "可补充Coding Agents在不同项目中的技术债务影响实测",
       "score": 80
     },
     {
