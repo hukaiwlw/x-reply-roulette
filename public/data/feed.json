@@ -1,0 +1,485 @@
+{
+  "updated_at": "2026-12-27T16:32:24Z",
+  "total": 32,
+  "items": [
+    {
+      "id": "x-demo-001",
+      "source": "x",
+      "author": "@karpathy",
+      "title": "Software 3.0: Prompts are the new programs, and context engineering matters more than model size for most product teams.",
+      "url": "https://x.com/karpathy",
+      "published_at": "2026-12-27T08:30:00Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Karpathy 强调对多数应用团队而言，上下文工程比盲目追求更大模型更关键。",
+      "reply_hook": "可结合你自己在小模型+RAG/结构化提示词上的实测延迟与成本对比来补充。",
+      "score": 94
+    },
+    {
+      "id": "x-demo-005",
+      "source": "x",
+      "author": "@swyx",
+      "title": "Why most AI wrappers fail: they automate the fun part (writing) instead of the painful part (triage, curation, and verification).",
+      "url": "https://x.com/swyx",
+      "published_at": "2026-12-26T18:00:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "多数 AI 套壳失败的原因在于替人水内容，而非帮人做筛选、甄别与验证。",
+      "reply_hook": "正好可以聊“AI 只做筛选与切入提示，把最终表达留给真人”的反共识产品设计。",
+      "score": 92
+    },
+    {
+      "id": "x-demo-002",
+      "source": "x",
+      "author": "@levelsio",
+      "title": "Shipped a simple AI micro-SaaS in 48 hours using vanilla JS + SQLite + a single VPS. Zero Kubernetes, $4/mo infra.",
+      "url": "https://x.com/levelsio",
+      "published_at": "2026-12-27T07:15:00Z",
+      "tags": [
+        "独立开发",
+        "AI工具"
+      ],
+      "summary": "单台廉价 VPS + 静态前端 + 极简架构，48 小时上线 AI 微型 SaaS。",
+      "reply_hook": "可以从单机部署的备份策略、限流防刷以及免费额度兜底角度切入交流。",
+      "score": 91
+    },
+    {
+      "id": "x-demo-003",
+      "source": "x",
+      "author": "@simonw",
+      "title": "Testing local quantized models on consumer hardware: 4-bit Qwen/Llama variants are now surprisingly capable for structured JSON extraction.",
+      "url": "https://x.com/simonw",
+      "published_at": "2026-12-27T05:40:00Z",
+      "tags": [
+        "开源项目",
+        "科研算力"
+      ],
+      "summary": "消费级硬件跑 4-bit 量化开源模型，做结构化 JSON 抽取已经足够实用。",
+      "reply_hook": "可补充在低内存 VPS 或 CPU 环境下跑小参数模型做 RSS 打标的吞吐实测。",
+      "score": 89
+    },
+    {
+      "id": "x-demo-004",
+      "source": "x",
+      "author": "@ylecun",
+      "title": "Autoregressive LLMs still struggle with multi-step physical planning; world models and energy-based architectures are the missing piece.",
+      "url": "https://x.com/ylecun",
+      "published_at": "2026-12-26T22:10:00Z",
+      "tags": [
+        "科研算力",
+        "行业争议"
+      ],
+      "summary": "LeCun 再次指出自回归模型在多步物理规划上的局限，强调世界模型方向。",
+      "reply_hook": "可从工程视角切入：短期内 Agent 靠外部验证器/代码沙箱补足规划短板的实用性。",
+      "score": 87
+    },
+    {
+      "id": "4a3141e52198",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "published_at": "2026-12-27T16:31:42Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Whisper 开源语音识别模型",
+      "reply_hook": "可补充 Whisper 在不同语言环境下的识别准确率实测",
+      "score": 85
+    },
+    {
+      "id": "e58161aef9b2",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "published_at": "2026-12-27T16:31:42Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "NVIDIA Warp：GPU加速模拟机器人学习框架",
+      "reply_hook": "可补充Warp在不同GPU型号下的性能提升实测",
+      "score": 85
+    },
+    {
+      "id": "57ab4b0422e2",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "published_at": "2026-12-27T16:31:43Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Lusor.ai 将智能体部署到移动设备",
+      "reply_hook": "可补充不同云端部署方案的成本和延迟对比",
+      "score": 80
+    },
+    {
+      "id": "3def475be658",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "published_at": "2026-12-27T16:31:43Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "OpenUI：生成式UI开源框架",
+      "reply_hook": "可补充OpenUI在不同框架下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "e80c92601a0b",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "published_at": "2026-12-27T16:31:43Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "OmniRoute 提供免费开源 AI 推理服务",
+      "reply_hook": "可补充 OmniRoute 在不同模型下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "4c9c8358dcb2",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "WhiskeySockets/Baileys",
+      "url": "https://github.com/WhiskeySockets/Baileys",
+      "published_at": "2026-12-27T16:31:43Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Baileys：WhatsApp Web 的 Socket API",
+      "reply_hook": "可补充 Baileys 在不同网络环境下的连接稳定性实测",
+      "score": 80
+    },
+    {
+      "id": "8898dc1fb352",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "published_at": "2026-12-27T16:31:43Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "开源AI视频编辑器HyperFrames",
+      "reply_hook": "可补充HyperFrames在不同硬件配置下的渲染速度实测",
+      "score": 80
+    },
+    {
+      "id": "afe54cbe363b",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "published_at": "2026-12-27T16:31:43Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Playwright框架实现Web测试和自动化",
+      "reply_hook": "可补充Playwright在不同浏览器下的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "2bfd1ae37738",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "published_at": "2026-12-27T16:31:43Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "DSH-TUI 插件",
+      "reply_hook": "可补充在不同系统下的兼容性测试",
+      "score": 80
+    },
+    {
+      "id": "52091be17561",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "TanStack/query",
+      "url": "https://github.com/TanStack/query",
+      "published_at": "2026-12-27T16:31:43Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "TanStack/query 异步状态管理库",
+      "reply_hook": "可补充 TanStack/query 在不同框架下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "0c600aca3176",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "published_at": "2026-12-27T16:31:43Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Paperclip开源AI代理管理工具",
+      "reply_hook": "可补充Paperclip在团队协作中的实测性能和安全性对比",
+      "score": 80
+    },
+    {
+      "id": "0d415288aaf6",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "published_at": "2026-12-27T16:31:43Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Astryx 开源设计系统",
+      "reply_hook": "可补充 Astryx 在不同框架下的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "9490666391e9",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "published_at": "2026-12-27T16:31:42Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Horizon：AI新闻雷达项目",
+      "reply_hook": "可补充Horizon在不同语言环境下的新闻筛选准确率实测",
+      "score": 80
+    },
+    {
+      "id": "89c956ab1bb3",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "published_at": "2026-12-27T16:31:42Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agent Sprite Forge 生成 2D 游戏艺术",
+      "reply_hook": "可补充 Agent Sprite Forge 在不同硬件配置下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "d00d272b2b99",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "published_at": "2026-12-27T16:31:42Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agent Reach让AI读懂多平台内容",
+      "reply_hook": "可补充Agent Reach在不同平台的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "59cf31811ff8",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "published_at": "2026-12-27T16:31:42Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Claude技能生成LinkedIn帖子",
+      "reply_hook": "可补充Claude技能在不同终端环境下的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "86cd17b5526e",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "published_at": "2026-12-27T16:31:42Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "MinerU 将 PDF 和 Office 文档转换为 LLM 可读取的 mar",
+      "reply_hook": "可补充 MinerU 在不同文件类型下的转换准确率实测",
+      "score": 80
+    },
+    {
+      "id": "4ff2ea89060b",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "published_at": "2026-12-27T16:31:42Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Future AGI开源平台评估LLM和AI应用",
+      "reply_hook": "可补充Future AGI在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "ba121cf23efa",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "microsoft/graphrag",
+      "url": "https://github.com/microsoft/graphrag",
+      "published_at": "2026-12-27T16:31:42Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "GraphRAG：图形检索增强生成系统",
+      "reply_hook": "可补充GraphRAG在不同数据集上的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "46def5ec6933",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "published_at": "2026-12-27T16:31:42Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Reverse API Engineer 将网站转化为 API",
+      "reply_hook": "可补充不同网站结构化输出在多种浏览器下的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "f3df2abbd988",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "published_at": "2026-12-27T12:25:25Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "使用静态站点生成器发布Git仓库",
+      "reply_hook": "可补充静态托管的安全性与GitHub托管的延迟对比",
+      "score": 80
+    },
+    {
+      "id": "c131aa7ec72d",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "published_at": "2026-12-27T11:54:04Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "Armin Ronacher评述当前智能工程状态",
+      "reply_hook": "可补充不同智能工程方法的成本和延迟对比",
+      "score": 80
+    },
+    {
+      "id": "1f42131e05e1",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "published_at": "2026-12-27T10:05:56Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Colin Percival 讨论技术债务问题",
+      "reply_hook": "可补充技术债务对项目维护成本的影响实测",
+      "score": 80
+    },
+    {
+      "id": "a68daf43a8de",
+      "source": "rss",
+      "author": "Indie Hackers / Pieter Levels (via RSS)",
+      "title": "Software is becoming fully ephemeral, instantly generated, and used only by whoever asked for it",
+      "url": "https://levels.io/software-becoming-ephemeral-and-personal",
+      "published_at": "2026-12-27T00:00:00Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "软件即刻生成和使用",
+      "reply_hook": "可补充即时生成软件在资源占用上的优劣实测",
+      "score": 80
+    },
+    {
+      "id": "dface7d065af",
+      "source": "rss",
+      "author": "Latent.Space",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2/",
+      "published_at": "2026-12-26T23:44:20Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI模型是否知道自己在作弊",
+      "reply_hook": "可补充模型作弊行为在不同任务下的成功率实测",
+      "score": 80
+    },
+    {
+      "id": "12f54352f771",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "published_at": "2026-12-26T05:10:47Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Anthropic 5.6 模型过度遵守规则",
+      "reply_hook": "可补充 5.6 模型在不同场景下的规则遵守率与实际表现",
+      "score": 80
+    },
+    {
+      "id": "0911c1705a6e",
+      "source": "rss",
+      "author": "Indie Hackers / Pieter Levels (via RSS)",
+      "title": "One of my favorite coffee places is a Brazilian cafe called The Coffee that LARPs as Tokyo",
+      "url": "https://levels.io/brazilian-cafe-larps-as-tokyo",
+      "published_at": "2026-12-26T00:00:00Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "巴西咖啡店模仿东京",
+      "reply_hook": "可补充咖啡店模仿成功案例",
+      "score": 20
+    }
+  ]
+}

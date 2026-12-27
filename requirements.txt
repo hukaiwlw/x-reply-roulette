@@ -1,0 +1,3 @@
+# Optional: only needed if you prefer feedparser/requests;
+# scripts/fetch_and_enrich.py works with Python 3.12 stdlib only!
+# Keeping requirements.txt empty/minimal for zero-dependency VPS stability.

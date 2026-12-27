@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>X-Reply-Roulette · AI 圈随机抽帖互动</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- 1. 顶部极简栏 -->
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-row">
+            <span class="logo-mark" aria-hidden="true">🎲</span>
+            <h1>X-Reply-Roulette</h1>
+            <span class="badge-v">v0.1</span>
+          </div>
+          <p class="subtitle">每天 3 分钟，抽一条值得认真回复的 AI 好帖</p>
+        </div>
+        <div class="meta-bar">
+          <span id="feed-stats" class="meta-text">加载中...</span>
+          <div class="view-switch" role="group" aria-label="视图切换">
+            <button id="btn-view-card" class="view-btn active" type="button">抽盲盒</button>
+            <button id="btn-view-list" class="view-btn" type="button">列表视图</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- 2. 标签筛选条 -->
+      <section class="filter-bar" aria-label="筛选条件">
+        <div id="tag-filters" class="tag-list">
+          <button class="tag-btn active" data-tag="全部" type="button">全部</button>
+          <button class="tag-btn" data-tag="AI工具" type="button">AI工具</button>
+          <button class="tag-btn" data-tag="科研算力" type="button">科研算力</button>
+          <button class="tag-btn" data-tag="独立开发" type="button">独立开发</button>
+          <button class="tag-btn" data-tag="开源项目" type="button">开源项目</button>
+          <button class="tag-btn" data-tag="行业争议" type="button">行业争议</button>
+        </div>
+
+        <label class="x-toggle">
+          <input id="only-x-checkbox" type="checkbox" />
+          <span>仅看 X 帖子</span>
+        </label>
+      </section>
+
+      <!-- 3. 核心卡片区 / 列表区 -->
+      <main id="main-content" class="main-area">
+        <div id="card-container" class="card-wrap">
+          <div class="empty-state">正在加载今日高潜帖子...</div>
+        </div>
+
+        <div id="list-container" class="list-wrap hidden"></div>
+      </main>
+
+      <!-- 4. 底部极简页脚 -->
+      <footer class="footer">
+        <div class="footer-left">
+          <span>今日已互动 <strong id="interacted-count">0</strong> 条</span>
+          <span class="sep">·</span>
+          <span class="hint">快捷键 <kbd>Space</kbd> 抽下一条</span>
+          <span class="sep">·</span>
+          <button id="btn-reset-today" class="link-btn" type="button">重置今日记录</button>
+        </div>
+        <div class="footer-right">
+          <a href="https://x.com/kaihuCalcium" target="_blank" rel="noopener noreferrer">
+            Build in Public by @kaihuCalcium
+          </a>
+          <span class="sep">·</span>
+          <a href="https://x.com/intent/tweet?text=%40kaihuCalcium%20%E6%8E%A8%E8%8D%90%E4%B8%80%E6%9D%A1%E5%80%BC%E5%BE%97%E5%9B%9E%E5%A4%8D%E7%9A%84%20AI%20%E5%A5%BD%E5%B8%96%EF%BC%9A" target="_blank" rel="noopener noreferrer">
+            推荐好帖 / 自荐 ↗
+          </a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
