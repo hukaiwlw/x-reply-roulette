@@ -13,7 +13,7 @@
     <div class="container">
       <!-- 1. 顶部极简栏 -->
       <header class="topbar">
-        <div class="brand">
+        <div class="topbar-main">
           <div class="brand-row">
             <span class="logo-mark" aria-hidden="true">🎲</span>
             <h1>X-Reply-Roulette</h1>
@@ -32,14 +32,7 @@
               ✨ 推荐 / 自荐博主
             </a>
           </div>
-          <p class="subtitle">每天 3 分钟，抽一条值得真人认真回复的 AI 好帖 · 绝不做 AI 水评</p>
-        </div>
 
-        <div class="meta-bar">
-          <div class="meta-stats-row">
-            <span id="feed-stats" class="meta-text">加载中...</span>
-            <span id="visitor-stats" class="visitor-badge hidden" title="实时独立访客与总访问次数"></span>
-          </div>
           <div class="meta-controls">
             <div class="view-switch" role="group" aria-label="视图切换">
               <button id="btn-view-card" class="view-btn active" type="button">盲盒</button>
@@ -48,6 +41,14 @@
             <button id="btn-theme" class="icon-btn" type="button" aria-label="切换暗/亮主题" title="切换主题">
               ☀️
             </button>
+          </div>
+        </div>
+
+        <div class="topbar-sub">
+          <p class="subtitle">每天 3 分钟，抽一条值得真人认真回复的 AI 好帖 · 绝不做 AI 水评</p>
+          <div class="meta-stats-row">
+            <span id="feed-stats" class="meta-text">加载中...</span>
+            <span id="visitor-stats" class="visitor-badge hidden" title="实时独立访客与总访问次数"></span>
           </div>
         </div>
       </header>

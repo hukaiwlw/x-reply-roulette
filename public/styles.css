@@ -107,11 +107,25 @@ body {
 /* Topbar */
 .topbar {
   display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 16px;
-  padding-bottom: 18px;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 16px;
   border-bottom: 1px solid var(--border);
+}
+
+.topbar-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.topbar-sub {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
   flex-wrap: wrap;
 }
 
@@ -212,16 +226,9 @@ h1 {
 }
 
 .subtitle {
-  margin: 5px 0 0;
-  font-size: 13.5px;
+  margin: 0;
+  font-size: 13px;
   color: var(--text-muted);
-}
-
-.meta-bar {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 8px;
 }
 
 .meta-stats-row {
@@ -229,7 +236,6 @@ h1 {
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
-  justify-content: flex-end;
 }
 
 .visitor-badge {
