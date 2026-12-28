@@ -15,41 +15,6 @@
       "default_tags": ["AI工具", "独立开发"]
     },
     {
-      "name": "X 简中热搜: Claude Code",
-      "source": "x",
-      "url": "http://127.0.0.1:1200/twitter/keyword/Claude%20Code%20lang%3Azh%20-filter%3Aretweets",
-      "max_items": 15,
-      "default_tags": ["AI工具", "开源项目"]
-    },
-    {
-      "name": "X 简中热搜: MCP / Codex",
-      "source": "x",
-      "url": "http://127.0.0.1:1200/twitter/keyword/MCP%20OR%20Codex%20lang%3Azh%20-filter%3Aretweets",
-      "max_items": 15,
-      "default_tags": ["AI工具", "独立开发"]
-    },
-    {
-      "name": "X 简中热搜: Gemini AI",
-      "source": "x",
-      "url": "http://127.0.0.1:1200/twitter/keyword/Gemini%20AI%20lang%3Azh%20-filter%3Aretweets",
-      "max_items": 15,
-      "default_tags": ["AI工具", "科研算力"]
-    },
-    {
-      "name": "X 简中热搜: 独立开发 AI",
-      "source": "x",
-      "url": "http://127.0.0.1:1200/twitter/keyword/%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%20AI%20lang%3Azh%20-filter%3Aretweets",
-      "max_items": 15,
-      "default_tags": ["独立开发", "AI工具"]
-    },
-    {
-      "name": "X 简中热搜: Cursor / Agent",
-      "source": "x",
-      "url": "http://127.0.0.1:1200/twitter/keyword/Cursor%20OR%20Agent%20lang%3Azh%20-filter%3Aretweets",
-      "max_items": 15,
-      "default_tags": ["AI工具", "独立开发"]
-    },
-    {
       "name": "Hacker News Top AI Stories (Official API)",
       "type": "hn_api",
       "source": "hn",

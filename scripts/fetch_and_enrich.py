@@ -562,6 +562,8 @@ def main() -> int:
             if src.get("type") == "hn_api":
                 parsed = fetch_hn_official(src, max_items=src_limit, timeout=req_timeout)
             else:
+                if "127.0.0.1:1200" in src_url:
+                    time.sleep(3)
                 xml_bytes = fetch_url_bytes(src_url, timeout=req_timeout, retries=2)
                 parsed = parse_feed_xml(xml_bytes, src, max_items=src_limit)
             recent = [it for it in parsed if parse_datetime(it["published_at"]) >= cutoff_new]
