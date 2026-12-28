@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-28T02:00:40Z",
-  "total": 136,
+  "updated_at": "2026-12-28T04:00:20Z",
+  "total": 141,
   "items": [
+    {
+      "id": "5837efec41d7",
+      "source": "hn",
+      "author": "stefan_",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://news.ycombinator.com/item?id=51080837",
+      "published_at": "2026-12-28T02:32:15Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "Anthropic 工程师确认在 Claude Desktop 中放置特洛伊木马",
+      "reply_hook": "可补充特洛伊木马对用户数据的潜在影响和安全隐患分析",
+      "score": 85
+    },
     {
       "id": "1aaf3cbed4e5",
       "source": "hn",
@@ -210,6 +225,20 @@
       "summary": "Proxmox VE 容器控制台用户可执行主机根命令",
       "reply_hook": "可补充不同版本 Proxmox VE 漏洞利用难度与修复成本实测",
       "score": 85
+    },
+    {
+      "id": "6c95b38cd953",
+      "source": "hn",
+      "author": "0x0000F8",
+      "title": "Ask HN: Why don't tech workers have a strong union?",
+      "url": "https://news.ycombinator.com/item?id=51081228",
+      "published_at": "2026-12-28T03:17:33Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "科技工人缺乏强大工会",
+      "reply_hook": "可补充不同国家科技行业工会的成立难度与效果实测",
+      "score": 80
     },
     {
       "id": "bf6f5d0bfc6e",
@@ -1875,6 +1904,21 @@
       "score": 80
     },
     {
+      "id": "a1a96e09ea05",
+      "source": "hn",
+      "author": "yubblegum",
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "url": "https://news.ycombinator.com/item?id=51061178",
+      "published_at": "2026-12-26T14:08:57Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "空中计算利用干扰处理数据",
+      "reply_hook": "可补充干扰对数据准确性的影响实测",
+      "score": 80
+    },
+    {
       "id": "12f54352f771",
       "source": "rss",
       "author": "Simon Willison's Weblog",
@@ -1964,6 +2008,21 @@
       "score": 80
     },
     {
+      "id": "dacc5e3bd5e0",
+      "source": "hn",
+      "author": "mikekaeding",
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "url": "https://news.ycombinator.com/item?id=51081082",
+      "published_at": "2026-12-28T03:00:08Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Claude Desktop for Windows 设备检查分析",
+      "reply_hook": "可补充 Umber Finch 在不同设备配置下的性能对比",
+      "score": 60
+    },
+    {
       "id": "aa21764f8b92",
       "source": "hn",
       "author": "cookiengineer",
@@ -2019,6 +2078,20 @@
       "summary": "Claude生成的圣诞动画",
       "reply_hook": "可补充生成动画的算力和时间成本",
       "score": 60
+    },
+    {
+      "id": "2cc29725030b",
+      "source": "hn",
+      "author": "vanh4lt",
+      "title": "Ask HN: Anyone applying to YC Spring 2027 needing a co-founder?",
+      "url": "https://news.ycombinator.com/item?id=51081079",
+      "published_at": "2026-12-28T02:59:35Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "寻找 YC Spring 2027 的联合创始人",
+      "reply_hook": "可补充联合创始人匹配的成功案例与挑战",
+      "score": 20
     },
     {
       "id": "0911c1705a6e",
