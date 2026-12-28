@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:00:47Z",
+  "updated_at": "2026-12-28T00:00:50Z",
   "total": 132,
   "items": [
     {
@@ -210,6 +210,36 @@
       "summary": "Proxmox VE 容器控制台用户可执行主机根命令",
       "reply_hook": "可补充不同版本 Proxmox VE 漏洞利用难度与修复成本实测",
       "score": 85
+    },
+    {
+      "id": "594631be8ae3",
+      "source": "hn",
+      "author": "QuantumNomad_",
+      "title": "Inigo Quilez – Coding a procedural brick tower (SDF)",
+      "url": "https://news.ycombinator.com/item?id=51079135",
+      "published_at": "2026-12-27T22:54:17Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Inigo Quilez 编写程序生成砖塔",
+      "reply_hook": "可补充程序生成砖塔在不同算力下的渲染速度实测",
+      "score": 80
+    },
+    {
+      "id": "5eb6cb427dd4",
+      "source": "hn",
+      "author": "toomuchtodo",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://news.ycombinator.com/item?id=51078365",
+      "published_at": "2026-12-27T21:24:28Z",
+      "tags": [
+        "科研算力",
+        "AI工具"
+      ],
+      "summary": "美国AI计算能力将在2028年增加五倍",
+      "reply_hook": "可补充不同算力层级对AI模型训练速度的影响实测",
+      "score": 80
     },
     {
       "id": "e2a0e8235432",
@@ -1782,36 +1812,6 @@
       ],
       "summary": "讨论优雅的深度解释",
       "reply_hook": "可补充具体算法在边界条件下的实测对比",
-      "score": 80
-    },
-    {
-      "id": "f3df2abbd988",
-      "source": "rss",
-      "author": "Simon Willison's Weblog",
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "published_at": "2026-12-27T12:25:25Z",
-      "tags": [
-        "开源项目",
-        "独立开发"
-      ],
-      "summary": "使用静态站点生成器发布Git仓库",
-      "reply_hook": "可补充不同静态站点生成器在大型仓库下的性能差异",
-      "score": 80
-    },
-    {
-      "id": "c131aa7ec72d",
-      "source": "rss",
-      "author": "Simon Willison's Weblog",
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "published_at": "2026-12-27T11:54:04Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "Armin Ronacher评述当前AI工程状态",
-      "reply_hook": "可补充对比传统工程方法的成本和延迟",
       "score": 80
     },
     {
