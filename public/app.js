@@ -1,5 +1,8 @@
 (() => {
   const STORAGE_PREFIX = "x_reply_roulette_v01";
+  const THEME_KEY = "x_reply_roulette_theme";
+  const DAILY_GOAL = 5;
+
   const SOURCE_LABELS = {
     x: "X",
     hn: "HN",
@@ -28,6 +31,42 @@
   const elBtnList = document.getElementById("btn-view-list");
   const elInteractedCount = document.getElementById("interacted-count");
   const elResetBtn = document.getElementById("btn-reset-today");
+  const elGoalLabel = document.getElementById("goal-label");
+  const elGoalFill = document.getElementById("goal-fill");
+  const elThemeBtn = document.getElementById("btn-theme");
+  const elLogo = document.querySelector(".logo-mark");
+  const elBipModal = document.getElementById("bip-modal");
+  const elOpenBip = document.getElementById("btn-open-bip");
+  const elFooterBip = document.getElementById("btn-footer-bip");
+  const elCloseBip = document.getElementById("btn-close-bip");
+  const elToast = document.getElementById("toast");
+
+  let toastTimer = null;
+
+  function showToast(msg) {
+    elToast.textContent = msg;
+    elToast.classList.remove("hidden");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => elToast.classList.add("hidden"), 2200);
+  }
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    localStorage.setItem(THEME_KEY, theme);
+    elThemeBtn.textContent = theme === "dark" ? "☀️" : "🌙";
+  }
+
+  function initTheme() {
+    const saved = localStorage.getItem(THEME_KEY) || "dark";
+    applyTheme(saved === "light" ? "light" : "dark");
+  }
+
+  function spinLogo() {
+    if (!elLogo) return;
+    elLogo.classList.remove("spin");
+    void elLogo.offsetWidth;
+    elLogo.classList.add("spin");
+  }
 
   function todayKey() {
     const d = new Date();
@@ -52,26 +91,36 @@
     }
   }
 
+  function updateGoalUI(count) {
+    elInteractedCount.textContent = String(count);
+    elGoalLabel.textContent = count >= DAILY_GOAL ? `${count} / ${DAILY_GOAL} 条 🎉` : `${count} / ${DAILY_GOAL} 条`;
+    const pct = Math.min(100, Math.round((count / DAILY_GOAL) * 100));
+    elGoalFill.style.width = `${pct}%`;
+  }
+
   function saveDayRecord(rec) {
     const key = `${STORAGE_PREFIX}:${todayKey()}`;
     localStorage.setItem(key, JSON.stringify(rec));
-    elInteractedCount.textContent = String(rec.interacted.length);
+    updateGoalUI(rec.interacted.length);
   }
 
   function markInteracted(id) {
     const rec = loadDayRecord();
     if (!rec.interacted.includes(id)) {
       rec.interacted.push(id);
+      saveDayRecord(rec);
+      if (rec.interacted.length === DAILY_GOAL) {
+        showToast("🎉 今日 5 条高质量互动达成！");
+      }
     }
-    saveDayRecord(rec);
   }
 
   function markSkipped(id) {
     const rec = loadDayRecord();
     if (!rec.skipped.includes(id)) {
       rec.skipped.push(id);
+      saveDayRecord(rec);
     }
-    saveDayRecord(rec);
   }
 
   function formatRelativeTime(iso) {
@@ -125,12 +174,10 @@
       return null;
     }
 
-    // Avoid repeating the exact current or very recently shown items when alternatives exist
     const nonRecent = pool.filter((item) => item.id !== state.currentId && !state.recentIds.includes(item.id));
     const candidates = nonRecent.length > 0 ? nonRecent : pool.filter((item) => item.id !== state.currentId);
     const finalPool = candidates.length > 0 ? candidates : pool;
 
-    // Weighted random favoring higher score
     const weights = finalPool.map((item) => Math.max(10, Number(item.score) || 50));
     const totalWeight = weights.reduce((a, b) => a + b, 0);
     let r = Math.random() * totalWeight;
@@ -145,7 +192,7 @@
 
     state.currentId = chosen.id;
     state.recentIds.push(chosen.id);
-    if (state.recentIds.length > Math.min(5, Math.max(1, pool.length - 1))) {
+    if (state.recentIds.length > Math.min(8, Math.max(1, pool.length - 1))) {
       state.recentIds.shift();
     }
     return chosen;
@@ -162,7 +209,7 @@
       elCardWrap.innerHTML = `
         <div class="empty-state">
           <p>当前筛选条件下没有更多未读好帖了 🎉</p>
-          <p style="margin-top: 8px;">可以切换标签、取消「仅看 X 帖子」，或点击底部「重置今日记录」。</p>
+          <p style="margin-top: 8px;">可以切换标签、取消「仅看 X 帖子」，或点击底部「重置今日」。</p>
         </div>
       `;
       return;
@@ -170,6 +217,7 @@
 
     const srcKey = (item.source || "rss").toLowerCase();
     const srcLabel = SOURCE_LABELS[srcKey] || srcKey.toUpperCase();
+    const score = Math.max(1, Math.min(100, Number(item.score) || 75));
     const tagsHtml = (item.tags || [])
       .map((t) => `<span class="mini-tag">#${escapeHtml(t)}</span>`)
       .join("");
@@ -183,7 +231,10 @@
             <span>·</span>
             <span>${escapeHtml(formatRelativeTime(item.published_at))}</span>
           </div>
-          <span class="score-pill">潜力分 ${escapeHtml(item.score)}</span>
+          <div class="score-wrap" title="讨论潜力与真人可切入度评分">
+            <div class="score-bar"><div class="score-bar-fill" style="width:${score}%"></div></div>
+            <span class="score-pill">${score}</span>
+          </div>
         </div>
 
         <h2 class="post-title">${escapeHtml(item.title)}</h2>
@@ -192,7 +243,10 @@
         <div class="post-tags">${tagsHtml}</div>
 
         <div class="hook-box">
-          <div class="hook-label">💡 切入角度（真人回复提示）</div>
+          <div class="hook-header">
+            <span class="hook-label">💡 切入角度（真人回复提示）</span>
+            <button id="btn-copy-hook" class="copy-hook-btn" type="button">复制提示</button>
+          </div>
           <p class="hook-text">${escapeHtml(item.reply_hook)}</p>
         </div>
 
@@ -214,6 +268,7 @@
     }
 
     document.getElementById("btn-next").addEventListener("click", () => {
+      spinLogo();
       pickNextItem();
       renderCard(true);
     });
@@ -223,13 +278,23 @@
       setTimeout(() => {
         pickNextItem();
         render();
-      }, 150);
+      }, 160);
     });
 
     document.getElementById("btn-skip").addEventListener("click", () => {
       markSkipped(item.id);
+      spinLogo();
       pickNextItem();
-      render();
+      renderCard(true);
+    });
+
+    document.getElementById("btn-copy-hook").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(item.reply_hook || "");
+        showToast("✓ 已复制切入角度提示");
+      } catch {
+        showToast("复制失败，请手动选中复制");
+      }
     });
   }
 
@@ -270,9 +335,7 @@
     elListWrap.querySelectorAll(".list-item-title").forEach((link) => {
       link.addEventListener("click", () => {
         const id = link.getAttribute("data-item-id");
-        if (id) {
-          markInteracted(id);
-        }
+        if (id) markInteracted(id);
       });
     });
   }
@@ -287,6 +350,14 @@
       elListWrap.classList.remove("hidden");
       renderList();
     }
+  }
+
+  function openBipModal() {
+    elBipModal.classList.remove("hidden");
+  }
+
+  function closeBipModal() {
+    elBipModal.classList.add("hidden");
   }
 
   function bindEvents() {
@@ -320,27 +391,54 @@
       render();
     });
 
+    elThemeBtn.addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme") || "dark";
+      applyTheme(cur === "dark" ? "light" : "dark");
+    });
+
+    elOpenBip.addEventListener("click", openBipModal);
+    elFooterBip.addEventListener("click", openBipModal);
+    elCloseBip.addEventListener("click", closeBipModal);
+    elBipModal.addEventListener("click", (e) => {
+      if (e.target === elBipModal) closeBipModal();
+    });
+
     elResetBtn.addEventListener("click", () => {
       const key = `${STORAGE_PREFIX}:${todayKey()}`;
       localStorage.removeItem(key);
-      elInteractedCount.textContent = "0";
+      updateGoalUI(0);
       state.recentIds = [];
       pickNextItem();
       render();
+      showToast("已重置今日互动记录");
     });
 
     document.addEventListener("keydown", (e) => {
-      if (e.code !== "Space") return;
-      const tag = (e.target && e.target.tagName || "").toLowerCase();
+      if (!elBipModal.classList.contains("hidden")) {
+        if (e.key === "Escape") closeBipModal();
+        return;
+      }
+      const tag = ((e.target && e.target.tagName) || "").toLowerCase();
       if (tag === "input" || tag === "textarea" || tag === "select") return;
       if (state.viewMode !== "card") return;
-      e.preventDefault();
-      pickNextItem();
-      renderCard(true);
+
+      if (e.code === "Space") {
+        e.preventDefault();
+        spinLogo();
+        pickNextItem();
+        renderCard(true);
+      } else if (e.key === "s" || e.key === "S") {
+        const skipBtn = document.getElementById("btn-skip");
+        if (skipBtn) skipBtn.click();
+      } else if (e.key === "Enter") {
+        const goBtn = document.getElementById("btn-go");
+        if (goBtn) goBtn.click();
+      }
     });
   }
 
   async function init() {
+    initTheme();
     bindEvents();
     saveDayRecord(loadDayRecord());
 
@@ -358,7 +456,6 @@
       elCardWrap.innerHTML = `
         <div class="empty-state">
           <p>无法读取 <code>/data/feed.json</code>（${escapeHtml(err.message)}）</p>
-          <p style="margin-top: 8px;">请先运行 <code>python3 scripts/fetch_and_enrich.py --mock</code> 生成数据。</p>
         </div>
       `;
     }

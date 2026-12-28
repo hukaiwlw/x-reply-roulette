@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,6 +7,9 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
     <div class="container">
       <!-- 1. 顶部极简栏 -->
       <header class="topbar">
@@ -14,18 +17,39 @@
           <div class="brand-row">
             <span class="logo-mark" aria-hidden="true">🎲</span>
             <h1>X-Reply-Roulette</h1>
-            <span class="badge-v">v0.1</span>
+            <span class="badge-v">v0.2</span>
+            <button id="btn-open-bip" class="bip-pill" type="button" title="查看 Build in Public 迭代日志">
+              <span class="live-dot"></span>
+              Build in Public
+            </button>
           </div>
-          <p class="subtitle">每天 3 分钟，抽一条值得认真回复的 AI 好帖</p>
+          <p class="subtitle">每天 3 分钟，抽一条值得真人认真回复的 AI 好帖 · 绝不做 AI 水评</p>
         </div>
+
         <div class="meta-bar">
           <span id="feed-stats" class="meta-text">加载中...</span>
-          <div class="view-switch" role="group" aria-label="视图切换">
-            <button id="btn-view-card" class="view-btn active" type="button">抽盲盒</button>
-            <button id="btn-view-list" class="view-btn" type="button">列表视图</button>
+          <div class="meta-controls">
+            <div class="view-switch" role="group" aria-label="视图切换">
+              <button id="btn-view-card" class="view-btn active" type="button">盲盒</button>
+              <button id="btn-view-list" class="view-btn" type="button">列表</button>
+            </div>
+            <button id="btn-theme" class="icon-btn" type="button" aria-label="切换暗/亮主题" title="切换主题">
+              ☀️
+            </button>
           </div>
         </div>
       </header>
+
+      <!-- 今日互动轻量目标进度条 -->
+      <section class="goal-strip" aria-label="今日互动进度">
+        <div class="goal-text">
+          <span>今日互动目标</span>
+          <span id="goal-label" class="goal-num">0 / 5 条</span>
+        </div>
+        <div class="goal-track">
+          <div id="goal-fill" class="goal-fill" style="width: 0%"></div>
+        </div>
+      </section>
 
       <!-- 2. 标签筛选条 -->
       <section class="filter-bar" aria-label="筛选条件">
@@ -40,6 +64,7 @@
 
         <label class="x-toggle">
           <input id="only-x-checkbox" type="checkbox" />
+          <span class="toggle-slider" aria-hidden="true"></span>
           <span>仅看 X 帖子</span>
         </label>
       </section>
@@ -58,21 +83,83 @@
         <div class="footer-left">
           <span>今日已互动 <strong id="interacted-count">0</strong> 条</span>
           <span class="sep">·</span>
-          <span class="hint">快捷键 <kbd>Space</kbd> 抽下一条</span>
+          <span class="hint"><kbd>Space</kbd> 抽帖 · <kbd>Enter</kbd> 去互动 · <kbd>S</kbd> 跳过</span>
           <span class="sep">·</span>
-          <button id="btn-reset-today" class="link-btn" type="button">重置今日记录</button>
+          <button id="btn-reset-today" class="link-btn" type="button">重置今日</button>
         </div>
         <div class="footer-right">
+          <button id="btn-footer-bip" class="link-btn" type="button">更新日志</button>
+          <span class="sep">·</span>
           <a href="https://x.com/kaihuCalcium" target="_blank" rel="noopener noreferrer">
-            Build in Public by @kaihuCalcium
+            @kaihuCalcium
           </a>
           <span class="sep">·</span>
-          <a href="https://x.com/intent/tweet?text=%40kaihuCalcium%20%E6%8E%A8%E8%8D%90%E4%B8%80%E6%9D%A1%E5%80%BC%E5%BE%97%E5%9B%9E%E5%A4%8D%E7%9A%84%20AI%20%E5%A5%BD%E5%B8%96%EF%BC%9A" target="_blank" rel="noopener noreferrer">
-            推荐好帖 / 自荐 ↗
+          <a
+            href="https://x.com/intent/tweet?text=%40kaihuCalcium%20%E6%8E%A8%E8%8D%90%E4%B8%80%E6%9D%A1%E5%80%BC%E5%BE%97%E5%9B%9E%E5%A4%8D%E7%9A%84%20AI%20%E5%A5%BD%E5%B8%96%EF%BC%9A"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            推荐好帖 ↗
           </a>
         </div>
       </footer>
     </div>
+
+    <!-- Build in Public 更新日志弹窗 -->
+    <div id="bip-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="bip-title">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <span class="modal-kicker">BUILD IN PUBLIC · LIVE LOG</span>
+            <h2 id="bip-title">从 0 到 150 条的真实迭代记录</h2>
+          </div>
+          <button id="btn-close-bip" class="icon-btn" type="button" aria-label="关闭">✕</button>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="tl-dot active"></div>
+            <div class="tl-body">
+              <div class="tl-meta">
+                <span class="tl-tag">v0.2 · Day 2</span>
+                <span>2026-12-28</span>
+              </div>
+              <h3>踩坑小号 403 被封 → 彻底零 Cookie 全自动架构</h3>
+              <ul>
+                <li><strong>真实踩坑</strong>：最初在甲骨文 VPS 上挂 RSSHub + 空壳小号 Cookie 抓 X，连开 5 条关键词搜索后小号触发 403 被封（万幸死守底线没用主号）。</li>
+                <li><strong>架构重构</strong>：彻底弃用账号 Cookie，改接 <strong>Apify</strong> 无 Cookie 抓公开简中 AI List（每 3 小时跑一次，稳稳落在每月 $5 免费循环额度内）；单条手动补充改走免登录 <code>api.fxtwitter.com</code> + X 官方 oEmbed。</li>
+                <li><strong>内容聚焦</strong>：清掉回复必沉底的海外顶流名人，聚焦 1k–10w 粉<strong>简中 AI 工具 / 独立开发实战圈</strong> + HN 官方 API，池子扩充至 <strong>150 条</strong>。</li>
+                <li><strong>体验升级</strong>：全新暗黑盲盒卡片动效、键盘全快捷键（Space / Enter / S）、今日 5 条互动进度条。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <div class="tl-meta">
+                <span class="tl-tag">v0.1 · Day 1</span>
+                <span>2026-12-27</span>
+              </div>
+              <h3>1 小时上线零成本 MVP</h3>
+              <ul>
+                <li><strong>零付费架构</strong>：Oracle Cloud 免费 VPS 定时抓取 + <strong>Cloudflare Workers AI</strong>（每日 1 万免费 Neurons 增量打标，按 URL 去重）+ Cloudflare Workers 静态托管，零数据库秒开。</li>
+                <li><strong>反共识原则</strong>：绝不做「一键生成 AI 水评」，只提炼一句话中文摘要与克制的「讨论/纠偏切入角度」，点去原帖由真人手写回复。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <span>正在持续迭代，欢迎在 X 上围观或推荐你常看的简中 AI 博主</span>
+          <a class="btn btn-primary btn-sm" href="https://x.com/kaihuCalcium" target="_blank" rel="noopener noreferrer">
+            关注 @kaihuCalcium ↗
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
     <script src="./app.js"></script>
   </body>
