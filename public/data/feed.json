@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T18:00:31Z",
-  "total": 165,
+  "updated_at": "2026-12-28T21:00:43Z",
+  "total": 178,
   "items": [
     {
       "id": "5837efec41d7",
@@ -242,6 +242,51 @@
       "score": 85
     },
     {
+      "id": "80d6537a038f",
+      "source": "hn",
+      "author": "1ClawAI",
+      "title": "RedClaw, an open-source red team for AI agents",
+      "url": "https://news.ycombinator.com/item?id=51093775",
+      "published_at": "2026-12-28T20:32:51Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "RedClaw开源红队AI",
+      "reply_hook": "可补充RedClaw在不同AI模型下的攻击成功率实测",
+      "score": 80
+    },
+    {
+      "id": "b558230ee69f",
+      "source": "hn",
+      "author": "LawnGnome",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://news.ycombinator.com/item?id=51093501",
+      "published_at": "2026-12-28T20:16:25Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "Linux man-pages 由于资金不足停止维护",
+      "reply_hook": "可补充开源项目资金来源探讨与社区维护模式",
+      "score": 80
+    },
+    {
+      "id": "9f189192657b",
+      "source": "hn",
+      "author": "pluc",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://news.ycombinator.com/item?id=51091536",
+      "published_at": "2026-12-28T18:06:20Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Mistral AI 数据泄露事件",
+      "reply_hook": "可补充对比不同AI工具在数据安全上的差异",
+      "score": 80
+    },
+    {
       "id": "f02b72afedb9",
       "source": "github",
       "author": "Fabian Aguilar Gomez",
@@ -451,6 +496,20 @@
       "score": 80
     },
     {
+      "id": "174b930821be",
+      "source": "hn",
+      "author": "flexie",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://news.ycombinator.com/item?id=51083354",
+      "published_at": "2026-12-28T07:39:31Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "美国对古巴发动空袭",
+      "reply_hook": "可补充古巴空袭对地区局势的影响分析",
+      "score": 80
+    },
+    {
       "id": "b323d4e9996a",
       "source": "hn",
       "author": "bmo-tech55",
@@ -507,6 +566,21 @@
       ],
       "summary": "Anthropic 工程师认为 Claude 应有条件性致命权",
       "reply_hook": "可补充 Claude 致命权的伦理影响与安全边界",
+      "score": 80
+    },
+    {
+      "id": "5be16008039c",
+      "source": "rss",
+      "author": "Indie Hackers / Pieter Levels (via RSS)",
+      "title": "Open models are our only option for true freedom",
+      "url": "https://levels.io/open-models-only-option-freedom",
+      "published_at": "2026-12-28T00:00:00Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "开源模型是实现真正自由的唯一选择",
+      "reply_hook": "可补充开源模型在不同场景下的性能对比与安全性评估",
       "score": 80
     },
     {
@@ -2113,6 +2187,21 @@
       "score": 80
     },
     {
+      "id": "9e4f10e18684",
+      "source": "hn",
+      "author": "riskcomplex",
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://news.ycombinator.com/item?id=51065739",
+      "published_at": "2026-12-26T19:49:28Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "生物学不会像数学那样被AI取代",
+      "reply_hook": "可补充生物学领域中AI应用的局限性实例",
+      "score": 80
+    },
+    {
       "id": "a9af9ae6594c",
       "source": "hn",
       "author": "ksec",
@@ -2230,6 +2319,77 @@
       "summary": "Greptile代码审查机器人",
       "reply_hook": "可补充Greptile机器人在不同项目中的准确率实测",
       "score": 80
+    },
+    {
+      "id": "6d30b833ec75",
+      "source": "hn",
+      "author": "prototo3",
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://news.ycombinator.com/item?id=51093851",
+      "published_at": "2026-12-28T20:36:56Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "检测 Claude 的木马病毒",
+      "reply_hook": "可补充不同设备上木马病毒的检测成功率实测",
+      "score": 60
+    },
+    {
+      "id": "4534ed39f70b",
+      "source": "hn",
+      "author": "hdjY28",
+      "title": "Time to DeClaude",
+      "url": "https://news.ycombinator.com/item?id=51093837",
+      "published_at": "2026-12-28T20:36:07Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Time to DeClaude 项目讨论",
+      "reply_hook": "可补充项目失败原因分析与类似案例对比",
+      "score": 60
+    },
+    {
+      "id": "4c5082050828",
+      "source": "hn",
+      "author": "ChrisArchitect",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://news.ycombinator.com/item?id=51092981",
+      "published_at": "2026-12-28T19:39:32Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "2027年版权到期作品",
+      "reply_hook": "可补充对版权到期作品的数字化保护实践",
+      "score": 60
+    },
+    {
+      "id": "9a6ee3437346",
+      "source": "hn",
+      "author": "CharlesW",
+      "title": "Claude Desktop ran hidden system checks on users' PCs",
+      "url": "https://news.ycombinator.com/item?id=51092266",
+      "published_at": "2026-12-28T18:51:26Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Claude Desktop 运行隐藏系统检查",
+      "reply_hook": "可补充隐私检查对比与用户同意流程",
+      "score": 60
+    },
+    {
+      "id": "b3ac25d174ad",
+      "source": "hn",
+      "author": "lonelyasacloud",
+      "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
+      "url": "https://news.ycombinator.com/item?id=51091554",
+      "published_at": "2026-12-28T18:07:30Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "轮胎化学物质可能破坏人脑细胞",
+      "reply_hook": "可补充轮胎化学物质对环境的影响实测",
+      "score": 60
     },
     {
       "id": "92d8198fc172",
@@ -2404,6 +2564,34 @@
       "summary": "Claude生成的圣诞动画",
       "reply_hook": "可补充生成动画的算力和时间成本",
       "score": 60
+    },
+    {
+      "id": "1ade9793ca89",
+      "source": "hn",
+      "author": "Jimmc414",
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "url": "https://news.ycombinator.com/item?id=51093891",
+      "published_at": "2026-12-28T20:39:24Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "六旗过山车脑损伤事件",
+      "reply_hook": "可补充过山车安全标准与实际操作差异实测",
+      "score": 20
+    },
+    {
+      "id": "3be982f7a329",
+      "source": "hn",
+      "author": "Tomasmillar",
+      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "url": "https://news.ycombinator.com/item?id=51093827",
+      "published_at": "2026-12-28T20:35:37Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "学习帆船驾驶理论和3D模拟",
+      "reply_hook": "可补充不同模拟环境下的操作延迟对比",
+      "score": 20
     },
     {
       "id": "e482f206c037",
