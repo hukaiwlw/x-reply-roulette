@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T08:00:16Z",
-  "total": 144,
+  "updated_at": "2026-12-28T09:25:34Z",
+  "total": 150,
   "items": [
     {
       "id": "5837efec41d7",
@@ -240,6 +240,66 @@
       "summary": "Proxmox VE 容器控制台用户可执行主机根命令",
       "reply_hook": "可补充不同版本 Proxmox VE 漏洞利用难度与修复成本实测",
       "score": 85
+    },
+    {
+      "id": "5169a99ac7af",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "published_at": "2026-12-28T09:25:19Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Pi Web：pi 编码代理的 Web UI",
+      "reply_hook": "可补充 Pi Web 在不同浏览器下的兼容性测试",
+      "score": 80
+    },
+    {
+      "id": "7c38bcc0e238",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "published_at": "2026-12-28T09:25:19Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "AI角色参考与合成工作台",
+      "reply_hook": "可补充不同AI模型在角色生成中的差异性实测",
+      "score": 80
+    },
+    {
+      "id": "88e392ca5bd6",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "陶哲轩说，我们可能正在变得\"认知肥胖\"。🧠 过去是认知稀缺的年代，修个设备、报个税，都得自己动脑。现在问一句 AI，答案马上就来。 答案来得太容易，就像食物过剩：问题解决了，人却没变聪明。他相信人会像",
+      "url": "https://x.com/FinanceYF5/status/2137479634191347795",
+      "published_at": "2026-12-28T09:23:51Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "陶哲轩：AI使人变得认知肥胖",
+      "reply_hook": "可补充过度依赖AI工具对问题解决能力的影响实测",
+      "score": 80
+    },
+    {
+      "id": "54c8b1cc4f4a",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "一位 AI 博主说，Claude Duet 是他现在最好用的 Agent，背后跑的是 Opus 5.6。🤖 他最反常识的建议是：别开频道，别拆子 Agent。回邮件、加功能、管 Claude Code",
+      "url": "https://x.com/FinanceYF5/status/2137478305112875044",
+      "published_at": "2026-12-28T09:18:35Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Claude Duet 是博主最好用的 Agent",
+      "reply_hook": "可补充 Claude Duet 在不同任务下的实测性能与资源占用对比",
+      "score": 80
     },
     {
       "id": "b323d4e9996a",
@@ -2021,6 +2081,35 @@
       "summary": "Greptile代码审查机器人",
       "reply_hook": "可补充Greptile机器人在不同项目中的准确率实测",
       "score": 80
+    },
+    {
+      "id": "e9d4257b9f3b",
+      "source": "x",
+      "author": "@bearliu",
+      "title": "今天给女儿玩 1986 年的老游戏马戏团 Circus Charlie，让人玩得超级开心。我发现游戏这种东西，画面什么的其实只是很小的一个因素，真正好玩的东西，这种穿透力，居然有那么长的时间。今年 2",
+      "url": "https://x.com/bearliu/status/2137477914589335819",
+      "published_at": "2026-12-28T09:17:01Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "40年前的游戏Circus Charlie仍吸引小孩",
+      "reply_hook": "可补充经典游戏在现代设备上的兼容性实测",
+      "score": 60
+    },
+    {
+      "id": "1109a368061f",
+      "source": "x",
+      "author": "@HiTw93",
+      "title": "最近我又在给我的妙言这个原生 Swift 的 Markdown 笔记应用更新了 2 个版本，居然维护了快 5 年的产品，也每天在用，发一个推告诉大伙一些有意思的更新！ 大家是不是经常在访达里面看到 m",
+      "url": "https://x.com/HiTw93/status/2137477583277318624",
+      "published_at": "2026-12-28T09:15:42Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "妙言Markdown笔记应用更新",
+      "reply_hook": "可补充妙言在不同设备上的性能对比",
+      "score": 60
     },
     {
       "id": "10daa26e8dff",

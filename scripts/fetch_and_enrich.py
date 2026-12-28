@@ -148,6 +148,59 @@ def fetch_hn_official(src_cfg: dict[str, Any], max_items: int, timeout: int = 15
     return items
 
 
+def fetch_apify_x_lists(src_cfg: dict[str, Any], max_items: int, timeout: int = 90) -> list[dict[str, Any]]:
+    """Fetch tweets from public X Lists via Apify apidojo/twitter-list-scraper (zero X cookies needed)."""
+    token = os.environ.get("APIFY_TOKEN", "").strip()
+    if not token:
+        raise RuntimeError("APIFY_TOKEN is not configured")
+    list_ids = [str(x).strip() for x in src_cfg.get("list_ids", []) if str(x).strip()]
+    if not list_ids:
+        return []
+
+    actor = src_cfg.get("actor", "apidojo~twitter-list-scraper")
+    endpoint = f"https://api.apify.com/v2/acts/{actor}/run-sync-get-dataset-items?token={token}"
+    payload = json.dumps({"listIds": list_ids, "maxItems": max_items}).encode("utf-8")
+    req = urllib.request.Request(
+        endpoint,
+        data=payload,
+        headers={"Content-Type": "application/json", "User-Agent": USER_AGENT},
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=max(timeout, 90)) as resp:
+        raw_items = json.loads(resp.read().decode("utf-8"))
+
+    default_tags = [t for t in src_cfg.get("default_tags", []) if t in ALLOWED_TAGS] or ["AI工具"]
+    items: list[dict[str, Any]] = []
+    for tw in raw_items:
+        if not isinstance(tw, dict):
+            continue
+        if tw.get("isRetweet") or tw.get("isReply"):
+            continue
+        url = (tw.get("url") or tw.get("twitterUrl") or "").strip()
+        text = strip_html(tw.get("fullText") or tw.get("text") or "")
+        text_no_links = re.sub(r"https?://\S+", "", text).strip()
+        if not url or len(text_no_links) < 15:
+            continue
+        author_obj = tw.get("author") or {}
+        handle = author_obj.get("userName") or author_obj.get("screen_name") or ""
+        author = f"@{handle}" if handle else strip_html(author_obj.get("name") or "@x_user")
+        pub_dt = parse_datetime(tw.get("createdAt"))
+        stats = f"likes={tw.get('likeCount', 0)}, replies={tw.get('replyCount', 0)}, views={tw.get('viewCount', 0)}"
+        items.append(
+            {
+                "id": make_id(url, text),
+                "source": "x",
+                "author": author[:48],
+                "title": text[:160],
+                "excerpt": f"{text[:320]} ({stats})",
+                "url": url,
+                "published_at": iso_z(pub_dt),
+                "default_tags": default_tags,
+            }
+        )
+    return items
+
+
 def parse_feed_xml(xml_bytes: bytes, source_cfg: dict[str, Any], max_items: int) -> list[dict[str, Any]]:
     """Parse RSS 2.0 or Atom XML into normalized raw item dicts."""
     root = ET.fromstring(xml_bytes)
@@ -554,13 +607,16 @@ def main() -> int:
     raw_candidates: list[dict[str, Any]] = []
 
     for src in seeds.get("rss_sources", []):
+        src_type = src.get("type", "rss")
         src_url = src.get("url", "").strip()
-        if not src_url:
+        if src_type != "apify_x_list" and not src_url:
             continue
         src_limit = int(src.get("max_items") or max_per_source)
         try:
-            if src.get("type") == "hn_api":
+            if src_type == "hn_api":
                 parsed = fetch_hn_official(src, max_items=src_limit, timeout=req_timeout)
+            elif src_type == "apify_x_list":
+                parsed = fetch_apify_x_lists(src, max_items=src_limit, timeout=max(req_timeout, 90))
             else:
                 if "127.0.0.1:1200" in src_url:
                     time.sleep(3)
