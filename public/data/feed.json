@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T12:00:32Z",
-  "total": 154,
+  "updated_at": "2026-12-28T15:00:48Z",
+  "total": 160,
   "items": [
     {
       "id": "5837efec41d7",
@@ -242,6 +242,50 @@
       "score": 85
     },
     {
+      "id": "5582e3c498aa",
+      "source": "hn",
+      "author": "AmbroseBierce",
+      "title": "AI will go down as the worst invention by humankind",
+      "url": "https://news.ycombinator.com/item?id=51087197",
+      "published_at": "2026-12-28T13:25:04Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "AI被认为是人类最糟糕的发明",
+      "reply_hook": "可补充AI带来的具体负面影响实例",
+      "score": 80
+    },
+    {
+      "id": "037d4fe2a25f",
+      "source": "hn",
+      "author": "tiangolo",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://news.ycombinator.com/item?id=51086720",
+      "published_at": "2026-12-28T12:43:26Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "FastAPI 支持 MCP",
+      "reply_hook": "可补充 FastMCP 在高并发下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "fc4b1a397af4",
+      "source": "hn",
+      "author": "djbonka",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://news.ycombinator.com/item?id=51086663",
+      "published_at": "2026-12-28T12:39:41Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "SomebodyGPT用人替代AI",
+      "reply_hook": "可补充 SomebodyGPT 在实际应用中的成本和效率对比",
+      "score": 80
+    },
+    {
       "id": "5b7fb563848b",
       "source": "x",
       "author": "@ZaynHao",
@@ -269,6 +313,21 @@
       ],
       "summary": "Ichor 0.1.0发布，零GC系统语言",
       "reply_hook": "可补充Ichor与其他语言在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "a630df203000",
+      "source": "hn",
+      "author": "poldrix-org",
+      "title": "Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)",
+      "url": "https://news.ycombinator.com/item?id=51085264",
+      "published_at": "2026-12-28T10:40:20Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Poldrix 开源数据平台",
+      "reply_hook": "可补充 Poldrix 在分布式环境下的性能实测",
       "score": 80
     },
     {
@@ -2128,6 +2187,20 @@
       "score": 80
     },
     {
+      "id": "a24939665b56",
+      "source": "hn",
+      "author": "entropicboot",
+      "title": "Ask HN: What's your optimistic take on Software Engineering going forward?",
+      "url": "https://news.ycombinator.com/item?id=51088098",
+      "published_at": "2026-12-28T14:30:45Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "软件工程的乐观展望",
+      "reply_hook": "可补充团队规模与软件复杂度的实测关联",
+      "score": 60
+    },
+    {
       "id": "580d1d38b242",
       "source": "x",
       "author": "@yucheng",
@@ -2256,6 +2329,20 @@
       "summary": "Claude生成的圣诞动画",
       "reply_hook": "可补充生成动画的算力和时间成本",
       "score": 60
+    },
+    {
+      "id": "e482f206c037",
+      "source": "x",
+      "author": "@SaitoWu",
+      "title": "做了张 资金流 vs 账本流 的 双轨架构图 https://t.co/Tmg47SVPld",
+      "url": "https://x.com/SaitoWu/status/2137562473519894911",
+      "published_at": "2026-12-28T14:53:02Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "双轨架构图",
+      "reply_hook": "可补充双轨架构在不同场景下的性能对比",
+      "score": 20
     },
     {
       "id": "2cc29725030b",
