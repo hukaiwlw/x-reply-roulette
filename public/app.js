@@ -41,6 +41,7 @@
   const elCloseBip = document.getElementById("btn-close-bip");
   const elToast = document.getElementById("toast");
   const elShareToday = document.getElementById("btn-share-today");
+  const elVisitorStats = document.getElementById("visitor-stats");
 
   let toastTimer = null;
   let warpBoost = 0;
@@ -594,10 +595,39 @@
     });
   }
 
+  async function initVisitorCounter() {
+    if (!elVisitorStats) return;
+    const isLocal = ["localhost", "127.0.0.1"].includes(window.location.hostname);
+    const trackUrl = isLocal ? "https://ai-reply-roulette.jikehukai.workers.dev/" : `${window.location.origin}/`;
+    try {
+      const res = await fetch("https://events.vercount.one/api/v2/log", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ url: trackUrl }),
+      });
+      if (!res.ok) return;
+      const json = await res.json();
+      const d = json && json.data;
+      if (!d) return;
+      const uv = Number(d.site_uv) || 0;
+      const pv = Number(d.site_pv) || Number(d.page_pv) || 0;
+      if (uv > 0) {
+        elVisitorStats.textContent = `👀 ${uv} 位访客 · ${pv} 次访问`;
+        elVisitorStats.classList.remove("hidden");
+      } else if (pv > 0) {
+        elVisitorStats.textContent = `👀 累计 ${pv} 次访问`;
+        elVisitorStats.classList.remove("hidden");
+      }
+    } catch {
+      // Silently ignore if visitor counter service is unreachable
+    }
+  }
+
   async function init() {
     initTheme();
     initStarfield();
     bindEvents();
+    initVisitorCounter();
     saveDayRecord(loadDayRecord());
 
     try {
