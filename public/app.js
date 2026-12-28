@@ -40,8 +40,149 @@
   const elFooterBip = document.getElementById("btn-footer-bip");
   const elCloseBip = document.getElementById("btn-close-bip");
   const elToast = document.getElementById("toast");
+  const elShareToday = document.getElementById("btn-share-today");
 
   let toastTimer = null;
+  let warpBoost = 0;
+
+  /* Animated Cosmic Starfield Canvas */
+  function initStarfield() {
+    const canvas = document.getElementById("starfield");
+    if (!canvas) return;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let width = 0;
+    let height = 0;
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let stars = [];
+    let meteors = [];
+    let mouseX = 0;
+    let mouseY = 0;
+    let targetMouseX = 0;
+    let targetMouseY = 0;
+
+    function resize() {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const count = Math.min(220, Math.max(90, Math.floor((width * height) / 7500)));
+      stars = Array.from({ length: count }, () => {
+        const layer = Math.random();
+        const palette = ["#ffffff", "#e0e7ff", "#bae6fd", "#fde68a", "#fed7aa"];
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: layer < 0.7 ? 0.6 + Math.random() * 0.8 : 1.2 + Math.random() * 1.1,
+          depth: 0.25 + layer * 0.95,
+          alpha: 0.25 + Math.random() * 0.7,
+          twinkleSpeed: 0.008 + Math.random() * 0.02,
+          phase: Math.random() * Math.PI * 2,
+          color: palette[Math.floor(Math.random() * palette.length)],
+        };
+      });
+    }
+
+    function spawnMeteor() {
+      if (meteors.length >= 2) return;
+      meteors.push({
+        x: Math.random() * width * 0.85 + width * 0.1,
+        y: Math.random() * height * 0.35,
+        vx: -5.5 - Math.random() * 3.5,
+        vy: 3.2 + Math.random() * 2.2,
+        len: 70 + Math.random() * 65,
+        life: 0,
+        maxLife: 42 + Math.random() * 22,
+      });
+    }
+
+    window.addEventListener("resize", resize);
+    window.addEventListener("mousemove", (e) => {
+      targetMouseX = (e.clientX / Math.max(1, width) - 0.5) * 24;
+      targetMouseY = (e.clientY / Math.max(1, height) - 0.5) * 24;
+    });
+
+    resize();
+
+    function frame() {
+      if (document.documentElement.getAttribute("data-theme") !== "light") {
+        ctx.clearRect(0, 0, width, height);
+        mouseX += (targetMouseX - mouseX) * 0.05;
+        mouseY += (targetMouseY - mouseY) * 0.05;
+        warpBoost *= 0.92;
+
+        const speedMult = reducedMotion ? 0 : 1 + warpBoost * 10;
+
+        for (let i = 0; i < stars.length; i++) {
+          const s = stars[i];
+          if (!reducedMotion) {
+            s.y -= 0.08 * s.depth * speedMult;
+            s.x -= 0.03 * s.depth * speedMult;
+            s.phase += s.twinkleSpeed;
+            if (s.y < -4) {
+              s.y = height + 4;
+              s.x = Math.random() * width;
+            }
+            if (s.x < -4) s.x = width + 4;
+          }
+          const twinkle = 0.65 + 0.35 * Math.sin(s.phase);
+          const drawX = s.x + mouseX * s.depth;
+          const drawY = s.y + mouseY * s.depth;
+
+          ctx.globalAlpha = Math.min(1, s.alpha * twinkle);
+          ctx.fillStyle = s.color;
+          ctx.beginPath();
+          if (warpBoost > 0.15) {
+            ctx.moveTo(drawX, drawY);
+            ctx.lineTo(drawX, drawY + s.r * (2 + warpBoost * 10));
+            ctx.strokeStyle = s.color;
+            ctx.lineWidth = s.r;
+            ctx.stroke();
+          } else {
+            ctx.arc(drawX, drawY, s.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        if (!reducedMotion && Math.random() < 0.0045) {
+          spawnMeteor();
+        }
+
+        for (let i = meteors.length - 1; i >= 0; i--) {
+          const m = meteors[i];
+          m.x += m.vx;
+          m.y += m.vy;
+          m.life += 1;
+          const progress = m.life / m.maxLife;
+          const alpha = Math.sin(progress * Math.PI) * 0.75;
+          const grad = ctx.createLinearGradient(m.x, m.y, m.x - m.vx * 10, m.y - m.vy * 10);
+          grad.addColorStop(0, `rgba(255, 255, 255, ${alpha})`);
+          grad.addColorStop(0.4, `rgba(251, 146, 60, ${alpha * 0.55})`);
+          grad.addColorStop(1, "rgba(255, 255, 255, 0)");
+
+          ctx.globalAlpha = 1;
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.moveTo(m.x, m.y);
+          ctx.lineTo(m.x - m.vx * 10, m.y - m.vy * 10);
+          ctx.stroke();
+
+          if (m.life >= m.maxLife) {
+            meteors.splice(i, 1);
+          }
+        }
+        ctx.globalAlpha = 1;
+      }
+      requestAnimationFrame(frame);
+    }
+
+    requestAnimationFrame(frame);
+  }
 
   function showToast(msg) {
     elToast.textContent = msg;
@@ -62,6 +203,7 @@
   }
 
   function spinLogo() {
+    warpBoost = 1;
     if (!elLogo) return;
     elLogo.classList.remove("spin");
     void elLogo.offsetWidth;
@@ -403,6 +545,21 @@
       if (e.target === elBipModal) closeBipModal();
     });
 
+    if (elShareToday) {
+      elShareToday.addEventListener("click", () => {
+        const rec = loadDayRecord();
+        const interactedItems = state.items.filter((it) => rec.interacted.includes(it.id));
+        const samplePool = interactedItems.length > 0 ? interactedItems.slice(0, 3) : getFilteredItems(true).slice(0, 3);
+        const authors = [...new Set(samplePool.map((it) => it.author).filter(Boolean))].slice(0, 3).join(" / ");
+        const count = rec.interacted.length;
+        const text =
+          count > 0
+            ? `今天用 X-Reply-Roulette 抽盲盒完成了 ${count} 条真人高质量 AI 互动（抽到了 ${authors}）🎲\n\n绝不写 AI 水评，只看切入角度手写回复：\nhttps://ai-reply-roulette.jikehukai.workers.dev/ by @kaihuCalcium`
+            : `刚试了下这个零成本「简中 AI 圈互动抽盲盒」小站（刚抽到 ${authors}）🎲\n\n每天 3 分钟挑高潜好帖，绝不生成 AI 水评：\nhttps://ai-reply-roulette.jikehukai.workers.dev/ by @kaihuCalcium`;
+        window.open(`https://x.com/intent/tweet?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+      });
+    }
+
     elResetBtn.addEventListener("click", () => {
       const key = `${STORAGE_PREFIX}:${todayKey()}`;
       localStorage.removeItem(key);
@@ -439,6 +596,7 @@
 
   async function init() {
     initTheme();
+    initStarfield();
     bindEvents();
     saveDayRecord(loadDayRecord());
 

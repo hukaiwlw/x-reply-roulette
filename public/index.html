@@ -7,8 +7,8 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="bg-grid" aria-hidden="true"></div>
-    <div class="bg-glow" aria-hidden="true"></div>
+    <canvas id="starfield" class="starfield-canvas" aria-hidden="true"></canvas>
+    <div class="bg-nebula" aria-hidden="true"></div>
 
     <div class="container">
       <!-- 1. 顶部极简栏 -->
@@ -49,6 +49,9 @@
         <div class="goal-track">
           <div id="goal-fill" class="goal-fill" style="width: 0%"></div>
         </div>
+        <button id="btn-share-today" class="share-pill" type="button" title="一键把今日盲盒晒到 X">
+          📤 晒今日盲盒
+        </button>
       </section>
 
       <!-- 2. 标签筛选条 -->
@@ -95,11 +98,11 @@
           </a>
           <span class="sep">·</span>
           <a
-            href="https://x.com/intent/tweet?text=%40kaihuCalcium%20%E6%8E%A8%E8%8D%90%E4%B8%80%E6%9D%A1%E5%80%BC%E5%BE%97%E5%9B%9E%E5%A4%8D%E7%9A%84%20AI%20%E5%A5%BD%E5%B8%96%EF%BC%9A"
+            href="https://github.com/hukaiwlw/x-reply-roulette/issues/new?template=recommend-creator.md"
             target="_blank"
             rel="noopener noreferrer"
           >
-            推荐好帖 ↗
+            推荐博主 / 自荐 (PR) ↗
           </a>
         </div>
       </footer>
