@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T15:00:48Z",
-  "total": 160,
+  "updated_at": "2026-12-28T18:00:31Z",
+  "total": 165,
   "items": [
     {
       "id": "5837efec41d7",
@@ -240,6 +240,51 @@
       "summary": "Proxmox VE 容器控制台用户可执行主机根命令",
       "reply_hook": "可补充不同版本 Proxmox VE 漏洞利用难度与修复成本实测",
       "score": 85
+    },
+    {
+      "id": "f02b72afedb9",
+      "source": "github",
+      "author": "Fabian Aguilar Gomez",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "published_at": "2026-12-28T16:00:00Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "GitHub 重构 DNS 架构",
+      "reply_hook": "可补充不同 DNS 架构在故障率与延迟方面的实测对比",
+      "score": 80
+    },
+    {
+      "id": "a0ae90904515",
+      "source": "rss",
+      "author": "Meg Tanaka",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "published_at": "2026-12-28T15:00:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI歌曲和微剧爆红",
+      "reply_hook": "可补充AI生成内容在不同平台的传播效率实测",
+      "score": 80
+    },
+    {
+      "id": "48069cc03426",
+      "source": "hn",
+      "author": "omidreazi",
+      "title": "Veda: The First AI Native Operating System Released v0.2.0",
+      "url": "https://news.ycombinator.com/item?id=51088117",
+      "published_at": "2026-12-28T14:31:41Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Veda AI原生操作系统发布v0.2.0",
+      "reply_hook": "可补充Veda在不同硬件环境下的性能对比实测",
+      "score": 80
     },
     {
       "id": "5582e3c498aa",
@@ -2187,6 +2232,21 @@
       "score": 80
     },
     {
+      "id": "92d8198fc172",
+      "source": "hn",
+      "author": "machinestein",
+      "title": "Why AI labs want to slow down",
+      "url": "https://news.ycombinator.com/item?id=51088828",
+      "published_at": "2026-12-28T15:12:16Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "AI实验室希望减缓发展",
+      "reply_hook": "可补充减缓发展对小型AI项目的成本影响实测",
+      "score": 60
+    },
+    {
       "id": "a24939665b56",
       "source": "hn",
       "author": "entropicboot",
@@ -2314,6 +2374,21 @@
       ],
       "summary": "亚里士多德教导亚历山大大帝的学校发现了一幅鹅卵石马赛克",
       "reply_hook": "可补充马赛克图案的历史文化背景与艺术价值分析",
+      "score": 60
+    },
+    {
+      "id": "5b4885024c0f",
+      "source": "hn",
+      "author": "Kerrick",
+      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+      "url": "https://news.ycombinator.com/item?id=51055323",
+      "published_at": "2026-12-25T23:54:59Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Outfit：便携式Ruby开发环境",
+      "reply_hook": "可补充Outfit在不同设备上的性能对比实测",
       "score": 60
     },
     {
