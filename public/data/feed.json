@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T09:25:34Z",
-  "total": 150,
+  "updated_at": "2026-12-28T12:00:32Z",
+  "total": 154,
   "items": [
     {
       "id": "5837efec41d7",
@@ -242,6 +242,36 @@
       "score": 85
     },
     {
+      "id": "5b7fb563848b",
+      "source": "x",
+      "author": "@ZaynHao",
+      "title": "我这个 AI 做的，（开个玩笑） 我 + Codex，Claude Code, Grok CLI 一起做的，都有使用。",
+      "url": "https://x.com/ZaynHao/status/2137518442836361642",
+      "published_at": "2026-12-28T11:58:04Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Codex、Claude Code 和 Grok CLI 协同开发",
+      "reply_hook": "可补充不同 AI 工具在协同开发中的效率和准确率对比",
+      "score": 80
+    },
+    {
+      "id": "9c2f9d4621a6",
+      "source": "x",
+      "author": "@yetone",
+      "title": "Ichor 0.1.0 — Molten gold in cold iron. A 100% self-hosted, zero-GC systems language. 0% Go. 0% C. 0",
+      "url": "https://x.com/yetone/status/2137518403825086897",
+      "published_at": "2026-12-28T11:57:55Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Ichor 0.1.0发布，零GC系统语言",
+      "reply_hook": "可补充Ichor与其他语言在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
       "id": "5169a99ac7af",
       "source": "github",
       "author": "GitHub Trending TypeScript (mshibanami RSS)",
@@ -299,6 +329,21 @@
       ],
       "summary": "Claude Duet 是博主最好用的 Agent",
       "reply_hook": "可补充 Claude Duet 在不同任务下的实测性能与资源占用对比",
+      "score": 80
+    },
+    {
+      "id": "38e9485086d1",
+      "source": "hn",
+      "author": "DonAtimator",
+      "title": "The Fault Lines Under the AI Boom",
+      "url": "https://news.ycombinator.com/item?id=51084404",
+      "published_at": "2026-12-28T09:15:47Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "AI 热潮下的隐患",
+      "reply_hook": "可补充对比不同 AI 框架在资源受限环境下的性能差异",
       "score": 80
     },
     {
@@ -2081,6 +2126,20 @@
       "summary": "Greptile代码审查机器人",
       "reply_hook": "可补充Greptile机器人在不同项目中的准确率实测",
       "score": 80
+    },
+    {
+      "id": "580d1d38b242",
+      "source": "x",
+      "author": "@yucheng",
+      "title": "最近突然意识到，也许我们很快就会看到巨型公司之间出现热战 - 对，不仅仅是“商战”，而是动刀兵的热战",
+      "url": "https://x.com/yucheng/status/2137518174342176842",
+      "published_at": "2026-12-28T11:57:00Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "巨型公司可能爆发热战",
+      "reply_hook": "可补充各国法律对企业武装冲突的管制与历史先例",
+      "score": 60
     },
     {
       "id": "e9d4257b9f3b",
