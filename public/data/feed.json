@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T00:00:50Z",
-  "total": 132,
+  "updated_at": "2026-12-28T02:00:40Z",
+  "total": 136,
   "items": [
     {
       "id": "1aaf3cbed4e5",
@@ -210,6 +210,51 @@
       "summary": "Proxmox VE 容器控制台用户可执行主机根命令",
       "reply_hook": "可补充不同版本 Proxmox VE 漏洞利用难度与修复成本实测",
       "score": 85
+    },
+    {
+      "id": "bf6f5d0bfc6e",
+      "source": "hn",
+      "author": "andsoitis",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://news.ycombinator.com/item?id=51079804",
+      "published_at": "2026-12-28T00:19:36Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "预测2050年AI发展",
+      "reply_hook": "可补充不同AI应用场景的成本效益分析",
+      "score": 80
+    },
+    {
+      "id": "2004935c3fac",
+      "source": "hn",
+      "author": "sadworld33",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://news.ycombinator.com/item?id=51079731",
+      "published_at": "2026-12-28T00:07:54Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "Anthropic 工程师认为 Claude 应有条件性致命权",
+      "reply_hook": "可补充 Claude 致命权的伦理影响与安全边界",
+      "score": 80
+    },
+    {
+      "id": "b065ba7ad61e",
+      "source": "hn",
+      "author": "runtimenotes",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://news.ycombinator.com/item?id=51079145",
+      "published_at": "2026-12-27T22:55:25Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "优化DeepSeek-v4.1-Flash-1214推理",
+      "reply_hook": "可补充不同硬件环境下的优化效果实测",
+      "score": 80
     },
     {
       "id": "594631be8ae3",
@@ -1800,21 +1845,6 @@
       "score": 80
     },
     {
-      "id": "9d0eca2e244b",
-      "source": "hn",
-      "author": "joddystreet",
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "url": "https://news.ycombinator.com/item?id=51073273",
-      "published_at": "2026-12-27T12:48:39Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "讨论优雅的深度解释",
-      "reply_hook": "可补充具体算法在边界条件下的实测对比",
-      "score": 80
-    },
-    {
       "id": "dface7d065af",
       "source": "rss",
       "author": "Latent.Space",
@@ -1932,6 +1962,35 @@
       "summary": "Greptile代码审查机器人",
       "reply_hook": "可补充Greptile机器人在不同项目中的准确率实测",
       "score": 80
+    },
+    {
+      "id": "aa21764f8b92",
+      "source": "hn",
+      "author": "cookiengineer",
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "published_at": "2026-12-28T01:14:56Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "HN 讨论圣诞假期项目",
+      "reply_hook": "可补充个人项目的技术栈选择与难点",
+      "score": 60
+    },
+    {
+      "id": "2a4019eaca0f",
+      "source": "hn",
+      "author": "Kerrick",
+      "title": "Open Source Is Broken",
+      "url": "https://news.ycombinator.com/item?id=51079836",
+      "published_at": "2026-12-28T00:25:12Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "开源项目存在问题",
+      "reply_hook": "可补充开源项目维护成本与社区参与度实测",
+      "score": 60
     },
     {
       "id": "2a7ae0152cf0",
