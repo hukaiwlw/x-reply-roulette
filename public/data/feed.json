@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T06:01:30Z",
-  "total": 75,
+  "updated_at": "2026-12-29T08:01:00Z",
+  "total": 79,
   "items": [
     {
       "id": "bad9927a124a",
@@ -16,6 +16,155 @@
       "summary": "每个“流氓AI”事件都被提示去流氓",
       "reply_hook": "可补充不同AI模型对同一提示的反应差异实测",
       "score": 85
+    },
+    {
+      "id": "429ccc671ff3",
+      "source": "x",
+      "author": "@randyloop",
+      "title": "Anthropic 通过间谍软件处理他们认为的恶意账号。因为他们认为自己是上帝，所以他们可以这样做，自己给了自己合法性。讽刺的是，这就是 Dario 讨厌的所谓“非民主国家”的做法。所以 Dario ",
+      "url": "https://x.com/randyloop/status/2137819738566963233",
+      "published_at": "2026-12-29T07:55:19Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Anthropic 使用间谍软件处理恶意账号",
+      "reply_hook": "可补充 Anthropic 行为的伦理审查与监管边界",
+      "score": 80
+    },
+    {
+      "id": "adfbf4f46e3d",
+      "source": "x",
+      "author": "@turingou",
+      "title": "最近的 3D 模拟进展非常疯狂，我发现甚至有一些对于服装的模拟，已经不再限于使用现成的专业级软件进行 computer use 控制来进行仿真。 因为仿真和制造之间的间隙，很多通过人的重复工作来进行，",
+      "url": "https://x.com/turingou/status/2137819372349718557",
+      "published_at": "2026-12-29T07:53:51Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "3D模拟进展迅速，服装仿真突破",
+      "reply_hook": "可补充大型自动化横机的AI控制难点实测",
+      "score": 80
+    },
+    {
+      "id": "77d65b13b33b",
+      "source": "x",
+      "author": "@vista8",
+      "title": "再次感慨，开发还是用 Gemini neon 或 opus 5.6 Astra 6.3 太墨迹了，而且经常理解错意思。 最可气的是它的 follow-up 提示词也知道它理解了... 另外，如苹果电脑",
+      "url": "https://x.com/vista8/status/2137819027703730199",
+      "published_at": "2026-12-29T07:52:29Z",
+      "tags": [
+        "独立开发",
+        "AI工具"
+      ],
+      "summary": "开发者吐槽Gemini neon和opus 5.6 Astra 6.3",
+      "reply_hook": "可补充sccache在不同编译环境下的性能提升实测",
+      "score": 80
+    },
+    {
+      "id": "93d63963815a",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "不到 4 个月，7 个千禧年难题里有 3 个出现了 AI 参与的证明。🧮 9 月 OpenAI 发布了 Navier–Stokes 方程的证明，11 月 Anthropic 的一位数学家用 Claud",
+      "url": "https://x.com/FinanceYF5/status/2137816321752781156",
+      "published_at": "2026-12-29T07:41:44Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI参与解千禧年难题",
+      "reply_hook": "可补充AI证明的数学正确性与传统证明的差异",
+      "score": 80
+    },
+    {
+      "id": "20825071dcf8",
+      "source": "x",
+      "author": "@wuyi_ai",
+      "title": "原谅我，看到 1439 种姿势的时候，我就已经点进去了……😂 进去之后才发现，这玩意儿居然是给 AI 用的！！！ 🔗 https://t.co/Ewhp3rruW0 整整 6.8GB 的“学习资料”，",
+      "url": "https://x.com/wuyi_ai/status/2137816136221851838",
+      "published_at": "2026-12-29T07:41:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI学习资料包，包含1439种姿势",
+      "reply_hook": "可补充大模型在此资料包上的训练效果与小模型对比",
+      "score": 80
+    },
+    {
+      "id": "6efd08269d18",
+      "source": "x",
+      "author": "@yihui_indie",
+      "title": "@thsottiaux 这两天 ChatGPT 天天重置，大家千万别上了 Tibo 的当。他是想让大家依赖 GPT-6.3 Astra 加上 Skydive，上瘾之后去充值 500 美金的版本。是的，",
+      "url": "https://x.com/yihui_indie/status/2137814894900887861",
+      "published_at": "2026-12-29T07:36:04Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "ChatGPT天天重置，防止依赖付费版本",
+      "reply_hook": "可补充GPT-6.3 Astra加Skydive的性能与免费版差异实测",
+      "score": 80
+    },
+    {
+      "id": "4da814ec0e0c",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "Anthropic 约 4000 万客户里，前 0.03% 贡献了近 75% 的收入。📊 这批年付超 10 万美元的大客户，一年里从 600 家涨到 6000 家，三季度已有 1.19 万家。数量翻了",
+      "url": "https://x.com/FinanceYF5/status/2137814763451334970",
+      "published_at": "2026-12-29T07:35:32Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Anthropic 大客户贡献近75%收入",
+      "reply_hook": "可补充大客户增长对Anthropic盈利模式的影响分析",
+      "score": 80
+    },
+    {
+      "id": "3f72b93af079",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！😱😱😱 AI 视频抽卡烧钱的时代，直接被这玩意掀桌子了！！ 不想露脸、想靠知识科普 / 财经解说 / 历史故事起号的兄弟，彻底不用熬夜爆肝剪片子了！ GitHub 狂揽 1.4 万 Stars",
+      "url": "https://x.com/Jerry8erur/status/2137801472150573235",
+      "published_at": "2026-12-29T06:42:44Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Stickman Video Director开源工具",
+      "reply_hook": "可补充Stickman Video Director在不同硬件配置下的渲染速度实测",
+      "score": 80
+    },
+    {
+      "id": "1c9484460364",
+      "source": "rss",
+      "author": "swyx .ai",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trilli",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "published_at": "2026-12-29T06:27:20Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Anthropic 价值超2万亿",
+      "reply_hook": "可补充Claude Desktop卸载率与用户满意度实测",
+      "score": 80
+    },
+    {
+      "id": "8a85cdbfb45b",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "真·白嫖美国号码！！！实测成功！！ 下手要快！传开了后面就难了！！！ 领取流程，muse可直接操作 1. 打开 https://t.co/NwiCTUPCPd ，邮箱注册，设密码（至少10位），收邮箱",
+      "url": "https://x.com/Jerry8erur/status/2137793607344009486",
+      "published_at": "2026-12-29T06:11:28Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "白嫖美国号码实测成功",
+      "reply_hook": "可补充 Photon 平台在低配环境下的延迟实测",
+      "score": 80
     },
     {
       "id": "99c37b382730",
@@ -45,6 +194,21 @@
       ],
       "summary": "华盛顿大学开设Vibe Coding课程",
       "reply_hook": "可补充Claude Code在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "f42a8d0fb9da",
+      "source": "hn",
+      "author": "the-mitr",
+      "title": "AI is making everything sound the same",
+      "url": "https://news.ycombinator.com/item?id=51099528",
+      "published_at": "2026-12-29T05:47:47Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "AI使音乐听起来相同",
+      "reply_hook": "可补充不同音乐风格的AI生成延迟对比",
       "score": 80
     },
     {
@@ -511,79 +675,48 @@
       "score": 80
     },
     {
-      "id": "2a48b3e683c2",
-      "source": "hn",
-      "author": "Reubend",
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "url": "https://news.ycombinator.com/item?id=51094636",
-      "published_at": "2026-12-28T21:28:47Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Stem Fission音乐源分离模型",
-      "reply_hook": "可补充不同音乐风格下的分离准确率对比",
-      "score": 80
-    },
-    {
-      "id": "80d6537a038f",
-      "source": "hn",
-      "author": "1ClawAI",
-      "title": "RedClaw, an open-source red team for AI agents",
-      "url": "https://news.ycombinator.com/item?id=51093775",
-      "published_at": "2026-12-28T20:32:51Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "RedClaw开源红队AI",
-      "reply_hook": "可补充RedClaw在不同AI模型下的攻击成功率实测",
-      "score": 80
-    },
-    {
-      "id": "d744558190cd",
+      "id": "d04aad100d30",
       "source": "x",
-      "author": "@icmlconf",
-      "title": "ICML is encouraging pre-registration, as good scientific practice to avoid p-hacking. Post: https://",
-      "url": "https://x.com/icmlconf/status/2137644724261621821",
-      "published_at": "2026-12-28T20:19:52Z",
+      "author": "@airjyz",
+      "title": "@grok 请教一下：我1300粉，蓝V已验证粉丝1200，90天合格曝光才2.5K/50万，回复不计曝光。最近具身智能长文每条浏览11-17，场景短故事40左右。接下来4天想冲合格曝光，怎么发帖最合",
+      "url": "https://x.com/airjyz/status/2137813573006987450",
+      "published_at": "2026-12-29T07:30:49Z",
       "tags": [
-        "科研算力",
-        "开源项目"
-      ],
-      "summary": "ICML 推荐预注册避免 p-hacking",
-      "reply_hook": "可补充预注册对结果可重复性的影响实测",
-      "score": 80
-    },
-    {
-      "id": "b558230ee69f",
-      "source": "hn",
-      "author": "LawnGnome",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://news.ycombinator.com/item?id=51093501",
-      "published_at": "2026-12-28T20:16:25Z",
-      "tags": [
-        "开源项目",
+        "独立开发",
         "行业争议"
       ],
-      "summary": "Linux man-pages 由于资金不足停止维护",
-      "reply_hook": "可补充开源项目资金来源探讨与社区维护模式",
-      "score": 80
+      "summary": "具身智能长文曝光率低",
+      "reply_hook": "可补充不同形式内容在同等粉丝下的曝光率对比",
+      "score": 60
     },
     {
-      "id": "c47fdff204bd",
-      "source": "hn",
-      "author": "alignedinstitut",
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-      "url": "https://news.ycombinator.com/item?id=51093486",
-      "published_at": "2026-12-28T20:15:36Z",
+      "id": "4b575329bc77",
+      "source": "x",
+      "author": "@yihong0618",
+      "title": "感觉可以利用 AirPods pro 的传感器（放兜里或者做屁股底下）或者。。。把这个做成真的？ cc @yetone",
+      "url": "https://x.com/yihong0618/status/2137813492132700305",
+      "published_at": "2026-12-29T07:30:29Z",
       "tags": [
-        "AI工具",
-        "开源项目"
+        "独立开发",
+        "AI工具"
       ],
-      "summary": "OWASP LLM v2.0 和 NIST AI 600-1 供应商采购套件",
-      "reply_hook": "可补充不同供应商的安全性和兼容性对比",
-      "score": 80
+      "summary": "利用AirPods Pro传感器开发新项目",
+      "reply_hook": "可补充传感器数据处理算法在不同环境下的准确性实测",
+      "score": 60
+    },
+    {
+      "id": "cd82208e8f56",
+      "source": "hn",
+      "author": "rawsyn",
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "published_at": "2026-12-29T07:17:37Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Anthropic 成为最讨厌公司?",
+      "reply_hook": "可补充 Anthropic 争议事件对比分析",
+      "score": 60
     },
     {
       "id": "9e5825e62428",
@@ -866,35 +999,6 @@
       "score": 60
     },
     {
-      "id": "6d30b833ec75",
-      "source": "hn",
-      "author": "prototo3",
-      "title": "Check if Claude's trojan ran on your device",
-      "url": "https://news.ycombinator.com/item?id=51093851",
-      "published_at": "2026-12-28T20:36:56Z",
-      "tags": [
-        "AI工具",
-        "行业争议"
-      ],
-      "summary": "检测 Claude 的木马病毒",
-      "reply_hook": "可补充不同设备上木马病毒的检测成功率实测",
-      "score": 60
-    },
-    {
-      "id": "4534ed39f70b",
-      "source": "hn",
-      "author": "hdjY28",
-      "title": "Time to DeClaude",
-      "url": "https://news.ycombinator.com/item?id=51093837",
-      "published_at": "2026-12-28T20:36:07Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "Time to DeClaude 项目讨论",
-      "reply_hook": "可补充项目失败原因分析与类似案例对比",
-      "score": 60
-    },
-    {
       "id": "a303732ea69b",
       "source": "x",
       "author": "@cellinlab",
@@ -1061,48 +1165,6 @@
       ],
       "summary": "1218 使用引发恐怖",
       "reply_hook": "可补充 1218 使用场景与潜在风险分析",
-      "score": 20
-    },
-    {
-      "id": "ee6ff5a17bbd",
-      "source": "x",
-      "author": "@AIFashionChic",
-      "title": "A slight turn, and a different stone steals the shot. That’s what I wanted to capture in WHEN LIGHT ",
-      "url": "https://x.com/AIFashionChic/status/2137651141861323060",
-      "published_at": "2026-12-28T20:45:22Z",
-      "tags": [
-        "AI工具"
-      ],
-      "summary": "AI视频 WHEN LIGHT FALLS",
-      "reply_hook": "可补充AI视频渲染成本与传统视频对比",
-      "score": 20
-    },
-    {
-      "id": "1ade9793ca89",
-      "source": "hn",
-      "author": "Jimmc414",
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "url": "https://news.ycombinator.com/item?id=51093891",
-      "published_at": "2026-12-28T20:39:24Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "六旗过山车脑损伤事件",
-      "reply_hook": "可补充过山车安全标准与实际操作差异实测",
-      "score": 20
-    },
-    {
-      "id": "3be982f7a329",
-      "source": "hn",
-      "author": "Tomasmillar",
-      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-      "url": "https://news.ycombinator.com/item?id=51093827",
-      "published_at": "2026-12-28T20:35:37Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "学习帆船驾驶理论和3D模拟",
-      "reply_hook": "可补充不同模拟环境下的操作延迟对比",
       "score": 20
     }
   ]
