@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T02:38:34Z",
-  "total": 24,
+  "updated_at": "2026-12-29T02:42:20Z",
+  "total": 42,
   "items": [
     {
       "id": "9490666391e9",
@@ -123,6 +123,126 @@
       "score": 80
     },
     {
+      "id": "c313536a1ad3",
+      "source": "x",
+      "author": "@cellinlab",
+      "title": "本地大模型才是未来， 因为只有你自己才能控制不让模型降智！",
+      "url": "https://x.com/cellinlab/status/2137739497647571198",
+      "published_at": "2026-12-29T02:36:28Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "本地大模型是未来",
+      "reply_hook": "可补充本地大模型在资源占用和训练速度上的实测对比",
+      "score": 80
+    },
+    {
+      "id": "30dc92b9f877",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "TradingView 那些要订阅才给的东西，有人用 Go 写了个原生客户端全给做了出来，项目叫 OpenBar，看公开行情不用登录、不用注册、也不用填交易所的 API key。 它是 Go 加 My",
+      "url": "https://x.com/xqliu/status/2137737871159337168",
+      "published_at": "2026-12-29T02:30:00Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "OpenBar：Go编写的TradingView原生客户端",
+      "reply_hook": "可补充OpenBar在不同系统下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "747d33f8b275",
+      "source": "x",
+      "author": "@lxfater",
+      "title": "英伟达挤显存挤牙膏记得太厉害，现在连海外 AI 玩家都在蹲今天北京的国产显卡发布会🤣 摩尔线程今天发新显卡庐山，显存可能直接给到 64GB，是RTX 5090 的整整两倍 以前国产卡总被当亮机卡看，但",
+      "url": "https://x.com/lxfater/status/2137736940866683156",
+      "published_at": "2026-12-29T02:26:18Z",
+      "tags": [
+        "科研算力",
+        "独立开发"
+      ],
+      "summary": "国产显卡发布会，新卡庐山显存达64GB",
+      "reply_hook": "可补充新卡庐山在大模型训练中的实测性能与RTX 5090对比",
+      "score": 80
+    },
+    {
+      "id": "943f0ed5aa9e",
+      "source": "x",
+      "author": "@vista8",
+      "title": "发现个趋势，各本地模型越来越多，越来越小，越来越好用！ 昨天说的语音朗读 TTS 模型，只有不到一百兆，叫 NeuTTS 另外还发现一个叫 Pokka Mini 的模型，也超级强，而且 Rust 写的",
+      "url": "https://x.com/vista8/status/2137736564067451099",
+      "published_at": "2026-12-29T02:24:48Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "本地TTS模型NeuTTS和Pokka Mini",
+      "reply_hook": "可补充小模型结构化输出在低配环境下的失败率与延迟实测",
+      "score": 80
+    },
+    {
+      "id": "aa79a9db2192",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "过去一周，ChatGPT 重置了 N 次，Antigravity 也是，但是我的工作节奏没有被打乱，除了刚开始关心过余量，后面再也没看过了。 作为 $100 ChatGPT 和 $200 Antigr",
+      "url": "https://x.com/tualatrix/status/2137731409880219867",
+      "published_at": "2026-12-29T02:04:19Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "ChatGPT 和 Antigravity 重置对工作影响",
+      "reply_hook": "可补充不同重置频率对工作效率的实测比较",
+      "score": 80
+    },
+    {
+      "id": "0107e5954bab",
+      "source": "x",
+      "author": "@airjyz",
+      "title": "昨晚让 5 个 AI 智能体同时干活，我只做了一件事：验收。 以前我以为一人公司缺的是人手，现在发现缺的是“谁来判断做对了没有”。 执行可以外包，判断不能。谁把判断也交出去，谁最后连错在哪都看不出来。",
+      "url": "https://x.com/airjyz/status/2137726850193572056",
+      "published_at": "2026-12-29T01:46:12Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "一人公司用AI智能体验收",
+      "reply_hook": "可补充AI智能体验收的准确率与人工验收对比",
+      "score": 80
+    },
+    {
+      "id": "9ada833e83db",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "跑过几次 AI 视频换角就会发现，最烧钱的往往不是模型不行，而是整段素材直接丢进去盲抽。🤯🤯🤯 镜头一转头就变脸，两个人同框直接串脸，等全片跑完才发现说话和口型全错位——返工几次，额度基本就见底了。 ",
+      "url": "https://x.com/Jerry8erur/status/2137712113800106495",
+      "published_at": "2026-12-29T00:47:39Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Muse Swap 开源 Skill 解决 AI 视频换角问题",
+      "reply_hook": "可补充 Muse Swap 在不同视频格式下的处理效率和准确率实测",
+      "score": 80
+    },
+    {
+      "id": "c0473de5b466",
+      "source": "x",
+      "author": "@airjyz",
+      "title": "具身智能里，我越来越怀疑仿真榜单。仿真里地面是平的、光是稳的，线缆也不会突然挂住手腕，刷分当然快。一上真机，摩擦差一点、反光强一点、桌布被顺手带起来，动作就全变形了。所以 sim-to-real 真正",
+      "url": "https://x.com/airjyz/status/2137680332597927993",
+      "published_at": "2026-12-28T22:41:22Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "具身智能中仿真榜单的局限",
+      "reply_hook": "可补充真机环境下不同材质对具身智能的影响实测",
+      "score": 80
+    },
+    {
       "id": "2a48b3e683c2",
       "source": "hn",
       "author": "Reubend",
@@ -150,6 +270,21 @@
       ],
       "summary": "RedClaw开源红队AI",
       "reply_hook": "可补充RedClaw在不同AI模型下的攻击成功率实测",
+      "score": 80
+    },
+    {
+      "id": "d744558190cd",
+      "source": "x",
+      "author": "@icmlconf",
+      "title": "ICML is encouraging pre-registration, as good scientific practice to avoid p-hacking. Post: https://",
+      "url": "https://x.com/icmlconf/status/2137644724261621821",
+      "published_at": "2026-12-28T20:19:52Z",
+      "tags": [
+        "科研算力",
+        "开源项目"
+      ],
+      "summary": "ICML 推荐预注册避免 p-hacking",
+      "reply_hook": "可补充预注册对结果可重复性的影响实测",
       "score": 80
     },
     {
@@ -183,6 +318,35 @@
       "score": 80
     },
     {
+      "id": "0f00eeef95e5",
+      "source": "x",
+      "author": "@airjyz",
+      "title": "最近看具身演示，我越来越在意一个不起眼的细节：它拿东西时，到底知不知道自己用了多大劲。 视觉能告诉机器人杯子在哪、朝向如何，却很难告诉它杯壁正在变形、鸡蛋快裂了、纸箱里装的是空的还是满的。这些信息不在",
+      "url": "https://x.com/airjyz/status/2137635169032884308",
+      "published_at": "2026-12-28T19:41:54Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "机器人触觉感知研究",
+      "reply_hook": "可补充触觉传感器在不同材质下的准确性实测",
+      "score": 80
+    },
+    {
+      "id": "45cd1d7e3f6c",
+      "source": "x",
+      "author": "@gdb",
+      "title": "i’ve been programming for almost 20 years, but never actually built an iOS app. just built my first ",
+      "url": "https://x.com/gdb/status/2137635018843603293",
+      "published_at": "2026-12-28T19:41:18Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "20年编程经验者首次从手机上构建iOS应用",
+      "reply_hook": "可补充手机端开发工具在不同设备上的性能对比",
+      "score": 80
+    },
+    {
       "id": "9f189192657b",
       "source": "hn",
       "author": "pluc",
@@ -196,6 +360,66 @@
       "summary": "Mistral AI 数据泄露事件",
       "reply_hook": "可补充对比不同AI工具在数据安全上的差异",
       "score": 80
+    },
+    {
+      "id": "639034056b4f",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "未来会有越来越多的高品质 OPC 社区涌现出来",
+      "url": "https://x.com/Jackywine/status/2137740353197478035",
+      "published_at": "2026-12-29T02:39:52Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "未来会有越来越多的高品质OPC社区",
+      "reply_hook": "可补充OPC社区的技术门槛和参与成本实测",
+      "score": 60
+    },
+    {
+      "id": "52cdcc1a7e32",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "好文建议收藏，顺便聊聊我的感受： 1. 优质信息源只会越来越重要！ 2.找到什么东西可以被 AI 加速，交给 AI 3.审美积累很重要，且越来越重要 4.直接开始积累你的粉丝群吧，让你自己被喜欢你的人",
+      "url": "https://x.com/Jackywine/status/2137738543955050543",
+      "published_at": "2026-12-29T02:32:40Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI加速与审美积累",
+      "reply_hook": "可补充AI加速在内容创作中的成本和延迟对比",
+      "score": 60
+    },
+    {
+      "id": "aa0ebe55d72b",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "真好，推特上第一个把 3D 基础讲清楚的文章 建议收藏，和 Agent 对话过程中有问题随时查",
+      "url": "https://x.com/Jackywine/status/2137737354307944823",
+      "published_at": "2026-12-29T02:27:57Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "推特上3D基础讲解文章",
+      "reply_hook": "可补充Agent对话中3D基础应用实例",
+      "score": 60
+    },
+    {
+      "id": "15ba547e9357",
+      "source": "x",
+      "author": "@tangjinzhou",
+      "title": "鸿鹄汇的姊妹，A10 大佬的新“项目”，编圆艺术空间，艺术家+OPC 的最佳活动场所",
+      "url": "https://x.com/tangjinzhou/status/2137734983402078632",
+      "published_at": "2026-12-29T02:18:31Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "A10大佬新项目编圆艺术空间",
+      "reply_hook": "可补充编圆艺术空间的技术架构与成本对比",
+      "score": 60
     },
     {
       "id": "02098b1a61cb",
@@ -240,6 +464,21 @@
       ],
       "summary": "Inference Cooperative 开源项目讨论",
       "reply_hook": "可补充实测不同硬件环境下的性能差异",
+      "score": 60
+    },
+    {
+      "id": "9fd22008913d",
+      "source": "x",
+      "author": "@wuyi_ai",
+      "title": "7.42 亿次曝光，浓缩成一份 2027 年搞钱计划！🔥 精选 30 篇海内外 𝕏 爆文，直接喂给 AI，找到适合你的赚钱方向。 文章、干货、提示词，全打包了！👇 https://t.co/ob2OX",
+      "url": "https://x.com/wuyi_ai/status/2137704470167560447",
+      "published_at": "2026-12-29T00:17:16Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI赚钱计划",
+      "reply_hook": "可补充不同AI模型在实际应用中的成本对比",
       "score": 60
     },
     {
@@ -327,6 +566,34 @@
       "summary": "轮胎化学物质可能破坏人脑细胞",
       "reply_hook": "可补充轮胎化学物质对环境的影响实测",
       "score": 60
+    },
+    {
+      "id": "982d00212139",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "是不是用的 1218😂这太恐怖了",
+      "url": "https://x.com/Jackywine/status/2137738828073107595",
+      "published_at": "2026-12-29T02:33:48Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "1218 使用引发恐怖",
+      "reply_hook": "可补充 1218 使用场景与潜在风险分析",
+      "score": 20
+    },
+    {
+      "id": "ee6ff5a17bbd",
+      "source": "x",
+      "author": "@AIFashionChic",
+      "title": "A slight turn, and a different stone steals the shot. That’s what I wanted to capture in WHEN LIGHT ",
+      "url": "https://x.com/AIFashionChic/status/2137651141861323060",
+      "published_at": "2026-12-28T20:45:22Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "AI视频 WHEN LIGHT FALLS",
+      "reply_hook": "可补充AI视频渲染成本与传统视频对比",
+      "score": 20
     },
     {
       "id": "1ade9793ca89",

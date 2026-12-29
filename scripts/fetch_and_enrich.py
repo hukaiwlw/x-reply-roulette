@@ -149,7 +149,7 @@ def fetch_hn_official(src_cfg: dict[str, Any], max_items: int, timeout: int = 15
 
 
 def fetch_apify_x_lists(src_cfg: dict[str, Any], max_items: int, timeout: int = 90) -> list[dict[str, Any]]:
-    """Fetch tweets from public X Lists via Apify apidojo/twitter-list-scraper (zero X cookies needed)."""
+    """Fetch tweets from public X Lists via Apify scrape.badger/twitter-lists-scraper (zero X cookies needed)."""
     token = os.environ.get("APIFY_TOKEN", "").strip()
     if not token:
         raise RuntimeError("APIFY_TOKEN is not configured")
@@ -157,47 +157,69 @@ def fetch_apify_x_lists(src_cfg: dict[str, Any], max_items: int, timeout: int = 
     if not list_ids:
         return []
 
-    actor = src_cfg.get("actor", "apidojo~twitter-list-scraper")
+    actor = src_cfg.get("actor", "scrape.badger~twitter-lists-scraper")
     endpoint = f"https://api.apify.com/v2/acts/{actor}/run-sync-get-dataset-items?token={token}"
-    payload = json.dumps({"listIds": list_ids, "maxItems": max_items}).encode("utf-8")
-    req = urllib.request.Request(
-        endpoint,
-        data=payload,
-        headers={"Content-Type": "application/json", "User-Agent": USER_AGENT},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=max(timeout, 90)) as resp:
-        raw_items = json.loads(resp.read().decode("utf-8"))
-
+    per_list = max(10, max_items // len(list_ids))
     default_tags = [t for t in src_cfg.get("default_tags", []) if t in ALLOWED_TAGS] or ["AI工具"]
     items: list[dict[str, Any]] = []
-    for tw in raw_items:
-        if not isinstance(tw, dict):
-            continue
-        if tw.get("isRetweet") or tw.get("isReply"):
-            continue
-        url = (tw.get("url") or tw.get("twitterUrl") or "").strip()
-        text = strip_html(tw.get("fullText") or tw.get("text") or "")
-        text_no_links = re.sub(r"https?://\S+", "", text).strip()
-        if not url or len(text_no_links) < 15:
-            continue
-        author_obj = tw.get("author") or {}
-        handle = author_obj.get("userName") or author_obj.get("screen_name") or ""
-        author = f"@{handle}" if handle else strip_html(author_obj.get("name") or "@x_user")
-        pub_dt = parse_datetime(tw.get("createdAt"))
-        stats = f"likes={tw.get('likeCount', 0)}, replies={tw.get('replyCount', 0)}, views={tw.get('viewCount', 0)}"
-        items.append(
-            {
-                "id": make_id(url, text),
-                "source": "x",
-                "author": author[:48],
-                "title": text[:160],
-                "excerpt": f"{text[:320]} ({stats})",
-                "url": url,
-                "published_at": iso_z(pub_dt),
-                "default_tags": default_tags,
-            }
+
+    for list_id in list_ids:
+        payload = json.dumps(
+            {"mode": "Get List Tweets", "id": list_id, "max_results": per_list}
+        ).encode("utf-8")
+        req = urllib.request.Request(
+            endpoint,
+            data=payload,
+            headers={"Content-Type": "application/json", "User-Agent": USER_AGENT},
+            method="POST",
         )
+        with urllib.request.urlopen(req, timeout=max(timeout, 90)) as resp:
+            raw_items = json.loads(resp.read().decode("utf-8"))
+
+        for tw in raw_items:
+            if not isinstance(tw, dict) or tw.get("demo"):
+                continue
+            text = strip_html(tw.get("full_text") or tw.get("fullText") or tw.get("text") or "")
+            if tw.get("is_retweet") or tw.get("isRetweet") or text.startswith("RT @"):
+                continue
+            if tw.get("is_reply") or tw.get("isReply") or tw.get("in_reply_to_status_id"):
+                continue
+            text_no_links = re.sub(r"https?://\S+", "", text).strip()
+            if len(text_no_links) < 12:
+                continue
+
+            tw_id = str(tw.get("id") or "").strip()
+            author_obj = tw.get("author") if isinstance(tw.get("author"), dict) else {}
+            handle = (
+                tw.get("username")
+                or author_obj.get("userName")
+                or author_obj.get("screen_name")
+                or ""
+            ).strip()
+            url = (tw.get("url") or tw.get("twitterUrl") or "").strip()
+            if not url and handle and tw_id:
+                url = f"https://x.com/{handle}/status/{tw_id}"
+            if not url:
+                continue
+
+            author = f"@{handle}" if handle else strip_html(tw.get("user_name") or author_obj.get("name") or "@x_user")
+            pub_dt = parse_datetime(tw.get("created_at") or tw.get("createdAt"))
+            likes = tw.get("favorite_count", tw.get("likeCount", 0))
+            replies = tw.get("reply_count", tw.get("replyCount", 0))
+            followers = tw.get("user_followers_count", 0)
+            stats = f"likes={likes}, replies={replies}, followers={followers}"
+            items.append(
+                {
+                    "id": make_id(url, text),
+                    "source": "x",
+                    "author": author[:48],
+                    "title": text[:160],
+                    "excerpt": f"{text[:320]} ({stats})",
+                    "url": url,
+                    "published_at": iso_z(pub_dt),
+                    "default_tags": default_tags,
+                }
+            )
     return items
 
 
