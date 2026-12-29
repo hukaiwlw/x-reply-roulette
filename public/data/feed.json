@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T21:00:43Z",
-  "total": 178,
+  "updated_at": "2026-12-29T00:00:39Z",
+  "total": 180,
   "items": [
     {
       "id": "5837efec41d7",
@@ -242,6 +242,21 @@
       "score": 85
     },
     {
+      "id": "2a48b3e683c2",
+      "source": "hn",
+      "author": "Reubend",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://news.ycombinator.com/item?id=51094636",
+      "published_at": "2026-12-28T21:28:47Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Stem Fission音乐源分离模型",
+      "reply_hook": "可补充不同音乐风格下的分离准确率对比",
+      "score": 80
+    },
+    {
       "id": "80d6537a038f",
       "source": "hn",
       "author": "1ClawAI",
@@ -269,6 +284,21 @@
       ],
       "summary": "Linux man-pages 由于资金不足停止维护",
       "reply_hook": "可补充开源项目资金来源探讨与社区维护模式",
+      "score": 80
+    },
+    {
+      "id": "c47fdff204bd",
+      "source": "hn",
+      "author": "alignedinstitut",
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://news.ycombinator.com/item?id=51093486",
+      "published_at": "2026-12-28T20:15:36Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "OWASP LLM v2.0 和 NIST AI 600-1 供应商采购套件",
+      "reply_hook": "可补充不同供应商的安全性和兼容性对比",
       "score": 80
     },
     {
