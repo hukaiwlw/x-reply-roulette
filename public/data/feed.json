@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T10:01:15Z",
-  "total": 88,
+  "updated_at": "2026-12-29T11:02:22Z",
+  "total": 114,
   "items": [
     {
       "id": "3e447c3a65b9",
@@ -31,6 +31,96 @@
       "summary": "每个“流氓AI”事件都被提示去流氓",
       "reply_hook": "可补充不同AI模型对同一提示的反应差异实测",
       "score": 85
+    },
+    {
+      "id": "b50521ae915b",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "字节跳动的 deer-flow，GitHub 上已经 8.68 万星。你扔一个任务过去，它自己拆给底下一堆子 agent，配上记忆和沙箱，把活干完。 https://t.co/JaQixUgI97",
+      "url": "https://x.com/xqliu/status/2137866227066290503",
+      "published_at": "2026-12-29T11:00:02Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "deer-flow 拆解任务",
+      "reply_hook": "可补充 deer-flow 在大规模任务下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "4fc505a96675",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "把光速改成每秒 4 米，AI 推演出来的世界诡异得让人头皮发麻。 全片最绝的是最后 5 秒：主角走到水潭边低头看水，第一秒水面是空的，等了一拍，水里才慢悠悠浮出他刚低头那张脸——因为光从脸上跑到水面再",
+      "url": "https://x.com/wangdefou/status/2137863700019359961",
+      "published_at": "2026-12-29T10:50:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI模拟光速变为每秒4米的世界",
+      "reply_hook": "可补充Opus 5.6在不同物理常数下的渲染效率对比",
+      "score": 80
+    },
+    {
+      "id": "24ef65fa53ee",
+      "source": "hn",
+      "author": "tomnext",
+      "title": "UK jobs being 'devoured' by AI",
+      "url": "https://news.ycombinator.com/item?id=51101734",
+      "published_at": "2026-12-29T10:41:16Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "英国工作岗位被AI取代",
+      "reply_hook": "可补充不同行业AI替代率与失业率实测对比",
+      "score": 80
+    },
+    {
+      "id": "4879e8dd40c7",
+      "source": "x",
+      "author": "@jakevin",
+      "title": "都是吹 Claude Cloud 的，很少有吹 Codex 的，因为 Codex 的人类使用层一直做真的非常差，并且BUG非常多。 譬如 Codex App 里 Cloud 根本没法用，只能网页用。A",
+      "url": "https://x.com/jakevin/status/2137860803755757909",
+      "published_at": "2026-12-29T10:38:29Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Codex 人机界面差",
+      "reply_hook": "可补充 Codex 与 Claude Cloud 在移动端的交互体验差异实测",
+      "score": 80
+    },
+    {
+      "id": "a3a7e529a561",
+      "source": "x",
+      "author": "@lxfater",
+      "title": "我发现 Skydive 这类语音控电脑，看演示很炸，真干活却总觉得哪哪不得劲 因为 Skydive 速度再快，但还是会在前台和我鼠标的控制权，所以它干活时，我只能干等着🙁 而且它和后台写代码的 Cod",
+      "url": "https://x.com/lxfater/status/2137860487299608782",
+      "published_at": "2026-12-29T10:37:14Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Mira Live 语音控电脑提升用户效率",
+      "reply_hook": "可补充 Mira Live 与 Skydive 在多任务场景下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "d89ef61fea4e",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "顶尖大学的课、书和任务都免费挂在同一个网站上，点一所学校，它的课、书和资料就全出来。选个学科，这些课会排成一份四年的计划，可以直接丢给 AI 老师。",
+      "url": "https://x.com/xqliu/status/2137858672248123903",
+      "published_at": "2026-12-29T10:30:01Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "顶尖大学课程资料免费开放",
+      "reply_hook": "可补充不同学科四年计划在AI辅助下的实测效果",
+      "score": 80
     },
     {
       "id": "48e2323d9000",
@@ -359,6 +449,306 @@
       ],
       "summary": "微信禁止AI生态操作软件",
       "reply_hook": "可补充AI自动回复在微信中的识别率与用户体验实测",
+      "score": 80
+    },
+    {
+      "id": "e6c2de5bd1b2",
+      "source": "arxiv",
+      "author": "Apurba Prasad Padhy, Jinhyeok Park, Han Cho, Fer",
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "url": "https://arxiv.org/abs/2612.41482",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "ReBound优化Mamba语言模型",
+      "reply_hook": "可补充ReBound在低配环境下的延迟实测",
+      "score": 80
+    },
+    {
+      "id": "792fc088c9bd",
+      "source": "arxiv",
+      "author": "Kostas Chalkias, Georgios Kryptos Chalkias, Phil",
+      "title": "Penelope Chess: Two Paths to Victory",
+      "url": "https://arxiv.org/abs/2612.41516",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Penelope Chess棋类变体",
+      "reply_hook": "可补充Penelope Chess与传统棋类在AI算法适应上的差异",
+      "score": 80
+    },
+    {
+      "id": "c1ff53bb4874",
+      "source": "arxiv",
+      "author": "Yue Zhang",
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyc",
+      "url": "https://arxiv.org/abs/2612.41536",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "科研算力",
+        "开源项目"
+      ],
+      "summary": "证明了循环不等式的严格证明",
+      "reply_hook": "可补充不同算力环境下证明的时间复杂度对比",
+      "score": 80
+    },
+    {
+      "id": "0d36e3f97662",
+      "source": "arxiv",
+      "author": "Biplav Srivastava, Hari Prabhat Gupta, Himanshu ",
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and P",
+      "url": "https://arxiv.org/abs/2612.41541",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI辅助个性化瑜伽",
+      "reply_hook": "可补充不同AI模型在瑜伽姿势识别中的准确率比较",
+      "score": 80
+    },
+    {
+      "id": "6f8d34156f95",
+      "source": "arxiv",
+      "author": "Elmira Ahmadinedamani, Zhuqi Miao, Abdulaziz Ahm",
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-",
+      "url": "https://arxiv.org/abs/2612.41563",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "大语言模型用于非酒精性脂肪肝病文献筛选",
+      "reply_hook": "可补充不同LLM模型在低配环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "f7892b0cf391",
+      "source": "arxiv",
+      "author": "David Kahdian, Oliver Broadrick, Guy Van den Bro",
+      "title": "A Tractable Circuit Zoo",
+      "url": "https://arxiv.org/abs/2612.41599",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "开源项目",
+        "科研算力"
+      ],
+      "summary": "提出可处理电路的新表示法",
+      "reply_hook": "可补充新表示法在大规模电路中的计算复杂度对比",
+      "score": 80
+    },
+    {
+      "id": "44fa3f1731e7",
+      "source": "arxiv",
+      "author": "Ayush Vyas, Sagar Tamang",
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device ",
+      "url": "https://arxiv.org/abs/2612.41603",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "CPUTalks 实现语音和语言管道在 CPU 上运行",
+      "reply_hook": "可补充 CPU 与 GPU 在语音识别任务上的延迟和准确率对比",
+      "score": 80
+    },
+    {
+      "id": "130468aa5cc2",
+      "source": "arxiv",
+      "author": "Ming Zhu",
+      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "url": "https://arxiv.org/abs/2612.41617",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "图优化问题的课程学习方法",
+      "reply_hook": "可补充K-spin Ising模型在大规模图优化中的计算成本实测",
+      "score": 80
+    },
+    {
+      "id": "41a196a487cf",
+      "source": "arxiv",
+      "author": "Yang Song (University of Copenhagen), Lingfa Men",
+      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic In",
+      "url": "https://arxiv.org/abs/2612.41627",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "PhyloBandits：上下文多臂带子算法用于证据自适应的系统发育推断",
+      "reply_hook": "可补充不同带宽条件下 PhyloBandits 算法的延迟与准确率实测",
+      "score": 80
+    },
+    {
+      "id": "102905b8c031",
+      "source": "arxiv",
+      "author": "Ming Zhu",
+      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel E",
+      "url": "https://arxiv.org/abs/2612.41642",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "大规模组合优化使用强化学习",
+      "reply_hook": "可补充GPU并行环境下的强化学习训练时间与传统方法对比",
+      "score": 80
+    },
+    {
+      "id": "b4e45ba79025",
+      "source": "arxiv",
+      "author": "Hasini Jasthi, Chahat Raj, Anjishnu Mukherjee, Z",
+      "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+      "url": "https://arxiv.org/abs/2612.41478",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "研究南亚和东南亚英语口音在ASR中的偏差",
+      "reply_hook": "可补充不同ASR模型在多种口音下的识别率实测",
+      "score": 80
+    },
+    {
+      "id": "30c3c92a7253",
+      "source": "arxiv",
+      "author": "Haotian Ma",
+      "title": "Compositional Gender Associations in Language Models",
+      "url": "https://arxiv.org/abs/2612.41493",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "语言模型的组合性别关联研究",
+      "reply_hook": "可补充不同语言模型的组合关联实测对比",
+      "score": 80
+    },
+    {
+      "id": "d9de6819c0e0",
+      "source": "arxiv",
+      "author": "Rongguang Wang, Zheng Wang, Yewen Wang, Tao Shen",
+      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "url": "https://arxiv.org/abs/2612.41495",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AutoResearch-SQL 评估 LLM",
+      "reply_hook": "可补充不同预算下 LLM 与传统方法的性能对比",
+      "score": 80
+    },
+    {
+      "id": "856f902c138c",
+      "source": "arxiv",
+      "author": "Kourosh Shahnazari",
+      "title": "Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition",
+      "url": "https://arxiv.org/abs/2612.41526",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "GeoMeter识别波斯诗歌节奏",
+      "reply_hook": "可补充GeoMeter在不同语料库下的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "88d5ef5f6f1f",
+      "source": "arxiv",
+      "author": "Sherzod Hakimov",
+      "title": "TurkicLex: A Lexical Knowledge Graph for the Turkic Languages",
+      "url": "https://arxiv.org/abs/2612.41561",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "TurkicLex 项目发布",
+      "reply_hook": "可补充不同语言环境下 TurkicLex 的查询延迟对比",
+      "score": 80
+    },
+    {
+      "id": "82984e108b84",
+      "source": "arxiv",
+      "author": "Amir Homayounirad, Tong Wang, Catholijn M. Jonke",
+      "title": "Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exempla",
+      "url": "https://arxiv.org/abs/2612.41598",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "预测注释者对不良内容的判断",
+      "reply_hook": "可补充不同文化背景下模型预测偏差实测",
+      "score": 80
+    },
+    {
+      "id": "abb70e268aca",
+      "source": "arxiv",
+      "author": "Nuoya Xiong, Aarti Singh",
+      "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+      "url": "https://arxiv.org/abs/2612.41622",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "TAMD：适应性最大最小解码",
+      "reply_hook": "可补充TAMD在多目标优化下的实测性能",
+      "score": 80
+    },
+    {
+      "id": "fac8a27dd3c3",
+      "source": "arxiv",
+      "author": "Chanuka Algama",
+      "title": "When and Why Gating Helps Attention",
+      "url": "https://arxiv.org/abs/2612.41667",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Transformer 中 G1 门控机制与 sink logit 对比",
+      "reply_hook": "可补充 G1 门控在大规模数据集上的训练时间与准确率对比",
+      "score": 80
+    },
+    {
+      "id": "509cf7353f4e",
+      "source": "arxiv",
+      "author": "Xingdi Yuan, Zhengyan Shi",
+      "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+      "url": "https://arxiv.org/abs/2612.41716",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "研究编码代理是否在有利时委托工作",
+      "reply_hook": "可补充不同规模项目中委托工作的成本效益分析",
+      "score": 80
+    },
+    {
+      "id": "0a3336b2670d",
+      "source": "arxiv",
+      "author": "Chiwun Yang, Xiaoyu Li",
+      "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffus",
+      "url": "https://arxiv.org/abs/2612.41789",
+      "published_at": "2026-12-29T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Masked Diffusion Language Models 并行解码优化",
+      "reply_hook": "可补充不同并行度下的解码延迟和准确率对比",
       "score": 80
     },
     {
@@ -765,19 +1155,32 @@
       "score": 80
     },
     {
-      "id": "9ada833e83db",
+      "id": "fb7d06b6ed43",
       "source": "x",
-      "author": "@Jerry8erur",
-      "title": "跑过几次 AI 视频换角就会发现，最烧钱的往往不是模型不行，而是整段素材直接丢进去盲抽。🤯🤯🤯 镜头一转头就变脸，两个人同框直接串脸，等全片跑完才发现说话和口型全错位——返工几次，额度基本就见底了。 ",
-      "url": "https://x.com/Jerry8erur/status/2137712113800106495",
-      "published_at": "2026-12-29T00:47:39Z",
+      "author": "@AlchainHust",
+      "title": "已经整了一大堆东西了，发现电路板可以实现的硬件范围比想象的广多了。 https://t.co/P1WSCl3pd6",
+      "url": "https://x.com/AlchainHust/status/2137859108711833632",
+      "published_at": "2026-12-29T10:31:45Z",
       "tags": [
-        "AI工具",
-        "开源项目"
+        "独立开发"
       ],
-      "summary": "Muse Swap 开源 Skill 解决 AI 视频换角问题",
-      "reply_hook": "可补充 Muse Swap 在不同视频格式下的处理效率和准确率实测",
-      "score": 80
+      "summary": "电路板硬件范围广",
+      "reply_hook": "可补充电路板在不同项目中的成本和性能对比",
+      "score": 60
+    },
+    {
+      "id": "6844f06f221f",
+      "source": "x",
+      "author": "@AlchainHust",
+      "title": "昨天答应过的vibe电路板的教程来了！ https://t.co/w3Jdp49ZDm",
+      "url": "https://x.com/AlchainHust/status/2137858712916398382",
+      "published_at": "2026-12-29T10:30:11Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "vibe电路板教程发布",
+      "reply_hook": "可补充vibe电路板在不同硬件环境下的兼容性测试",
+      "score": 60
     },
     {
       "id": "75bab3c684d8",
@@ -1059,49 +1462,32 @@
       "score": 60
     },
     {
-      "id": "1b9eed0ad1a7",
-      "source": "hn",
-      "author": "omalled",
-      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://news.ycombinator.com/item?id=51096951",
-      "published_at": "2026-12-29T00:28:19Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Uncraq：AI浏览器工具",
-      "reply_hook": "可补充Uncraq在不同浏览器下的兼容性测试",
-      "score": 60
-    },
-    {
-      "id": "7a2c01255566",
-      "source": "hn",
-      "author": "jruohonen",
-      "title": "Inference Cooperative",
-      "url": "https://news.ycombinator.com/item?id=51096845",
-      "published_at": "2026-12-29T00:18:46Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Inference Cooperative 开源项目讨论",
-      "reply_hook": "可补充实测不同硬件环境下的性能差异",
-      "score": 60
-    },
-    {
-      "id": "9fd22008913d",
+      "id": "e150f0985754",
       "source": "x",
-      "author": "@wuyi_ai",
-      "title": "7.42 亿次曝光，浓缩成一份 2027 年搞钱计划！🔥 精选 30 篇海内外 𝕏 爆文，直接喂给 AI，找到适合你的赚钱方向。 文章、干货、提示词，全打包了！👇 https://t.co/ob2OX",
-      "url": "https://x.com/wuyi_ai/status/2137704470167560447",
-      "published_at": "2026-12-29T00:17:16Z",
+      "author": "@xiangyuli",
+      "title": "据说要迎接我们的PR轰炸了😭😭",
+      "url": "https://x.com/xiangyuli/status/2137863469592695197",
+      "published_at": "2026-12-29T10:49:05Z",
       "tags": [
-        "AI工具",
+        "行业争议"
+      ],
+      "summary": "迎接PR轰炸",
+      "reply_hook": "可补充轰炸的具体内容和潜在影响",
+      "score": 20
+    },
+    {
+      "id": "d118b538aedb",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "下午和女儿在暖村晒太阳，顺便跳了个「探戈舞」。 https://t.co/0YFLwlVlbX",
+      "url": "https://x.com/tualatrix/status/2137862870960611650",
+      "published_at": "2026-12-29T10:46:42Z",
+      "tags": [
         "独立开发"
       ],
-      "summary": "AI赚钱计划",
-      "reply_hook": "可补充不同AI模型在实际应用中的成本对比",
-      "score": 60
+      "summary": "暖村晒太阳跳探戈舞",
+      "reply_hook": "可补充舞蹈动作识别算法在户外环境下的识别率实测",
+      "score": 20
     },
     {
       "id": "098572beb36f",
