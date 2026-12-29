@@ -1,7 +1,96 @@
 {
-  "updated_at": "2026-12-29T02:42:20Z",
-  "total": 42,
+  "updated_at": "2026-12-29T03:00:46Z",
+  "total": 54,
   "items": [
+    {
+      "id": "e95aef09b854",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Mac 上还在用 llama.cpp 跑本地模型的话，现在可以看看 konyok，一个 Rust 写的推理引擎，专门给 Apple silicon 做的，同一台 Mac Studio 上拿 Qwen4",
+      "url": "https://x.com/xqliu/status/2137745424425328880",
+      "published_at": "2026-12-29T03:00:01Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "konyok推理引擎在Mac上跑本地模型",
+      "reply_hook": "可补充konyok与llama.cpp在不同路数下的延迟对比",
+      "score": 80
+    },
+    {
+      "id": "6e92c76e098c",
+      "source": "x",
+      "author": "@berryxia",
+      "title": "Cuimao 我现在变成大学生还来得及么！！ 真正的赛博算力菩萨CuiMao来了，如果你满足如下条件大学生、独立开发者等，怀揣着梦想，却没有足够的算力做你想做的事儿，可以找CuiMao申请免费toke",
+      "url": "https://x.com/berryxia/status/2137745267457941891",
+      "published_at": "2026-12-29T02:59:23Z",
+      "tags": [
+        "科研算力",
+        "独立开发"
+      ],
+      "summary": "CuiMao 免费token计划",
+      "reply_hook": "可补充CuiMao token计划在不同算力需求下的实测效果",
+      "score": 80
+    },
+    {
+      "id": "f7ce39667273",
+      "source": "x",
+      "author": "@berryxia",
+      "title": "尼玛！！终于可以摆脱巨占体积，巨难用的Xcode了！ OpenAI 在 Codex Cloud 上线了 iPhone 和 iPad 应用实时预览功能，开发者可以直接在手机或桌面端边聊边改、即时试玩 i",
+      "url": "https://x.com/berryxia/status/2137744617407996330",
+      "published_at": "2026-12-29T02:56:48Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "OpenAI Codex Cloud 实时预览 iOS 应用",
+      "reply_hook": "可补充 Codex Cloud 在低配环境下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "850ba516a57b",
+      "source": "x",
+      "author": "@cellinlab",
+      "title": "F*CK！！！ 永远不要完全相信 AI！ 你以为你用的是 SOTA GPT 6.3 Astra， 实际上特么的可能是降智的口水垃圾🤤 https://t.co/mVJmRPdhY6",
+      "url": "https://x.com/cellinlab/status/2137744575993413976",
+      "published_at": "2026-12-29T02:56:38Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "警惕AI降智风险",
+      "reply_hook": "可补充不同AI模型在特定任务下的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "555ac6ae050a",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "过去一年，Google Cloud 季度收入多了 156 亿美元，增量已经超过 AWS 的 130 亿。☁️ 照这个增速外推，它下季度将追平 Azure，2027 年底季度收入约 740 亿美元，超过",
+      "url": "https://x.com/FinanceYF5/status/2137743276111548920",
+      "published_at": "2026-12-29T02:51:29Z",
+      "tags": [
+        "科研算力",
+        "独立开发"
+      ],
+      "summary": "Google Cloud 收入增速超过 AWS",
+      "reply_hook": "可补充不同云服务在大规模计算任务中的延迟对比",
+      "score": 80
+    },
+    {
+      "id": "e3f059538226",
+      "source": "x",
+      "author": "@ai",
+      "title": "Gray-market peptides are the memecoins of biotech. 3 letter tickers, Telegram alpha groups, influenc",
+      "url": "https://x.com/ai/status/2137742400294383647",
+      "published_at": "2026-12-29T02:48:00Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "生物技术领域的灰市肽",
+      "reply_hook": "可补充灰市肽的监管现状与合法性分析",
+      "score": 80
+    },
     {
       "id": "9490666391e9",
       "source": "github",
@@ -213,6 +302,21 @@
       "score": 80
     },
     {
+      "id": "58f657657cdd",
+      "source": "hn",
+      "author": "mmh0000",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://news.ycombinator.com/item?id=51097527",
+      "published_at": "2026-12-29T01:30:04Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "OpenRouter 开源项目",
+      "reply_hook": "可补充实测 OpenRouter 在不同硬件上的性能差异",
+      "score": 80
+    },
+    {
       "id": "9ada833e83db",
       "source": "x",
       "author": "@Jerry8erur",
@@ -360,6 +464,35 @@
       "summary": "Mistral AI 数据泄露事件",
       "reply_hook": "可补充对比不同AI工具在数据安全上的差异",
       "score": 80
+    },
+    {
+      "id": "33cf89de77f2",
+      "source": "x",
+      "author": "@lxfater",
+      "title": "Neon 彻底失望了，为啥降智这么快呀！！！",
+      "url": "https://x.com/lxfater/status/2137744946069467613",
+      "published_at": "2026-12-29T02:58:07Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "Neon 降智太快",
+      "reply_hook": "可补充 Neon 降智的具体场景和对比基准",
+      "score": 60
+    },
+    {
+      "id": "bb848837e6e0",
+      "source": "x",
+      "author": "@ZaynHao",
+      "title": "Minttr 的 macOS 客户端还是一个 Electron 的版本，但这个内存占用是不是已经比很多原生应用都好了。 https://t.co/XHG2RJ4fPk https://t.co/eFU",
+      "url": "https://x.com/ZaynHao/status/2137744252272840914",
+      "published_at": "2026-12-29T02:55:21Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Minttr macOS 客户端内存占用优化",
+      "reply_hook": "可补充 Electron 应用在不同系统环境下的内存占用实测",
+      "score": 60
     },
     {
       "id": "639034056b4f",
@@ -566,6 +699,48 @@
       "summary": "轮胎化学物质可能破坏人脑细胞",
       "reply_hook": "可补充轮胎化学物质对环境的影响实测",
       "score": 60
+    },
+    {
+      "id": "a0b0d8e85d0d",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "还是港企牛逼点，年底直接给员工发金锁。。。 对了，这是一家锁具厂 🤣🤣🤣🤣 https://t.co/jZy1nk9EvK",
+      "url": "https://x.com/imwsl90/status/2137744689554215191",
+      "published_at": "2026-12-29T02:57:06Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "港企年底发金锁",
+      "reply_hook": "可补充类似激励员工的其他行业实例",
+      "score": 20
+    },
+    {
+      "id": "fc6dd2aa47c4",
+      "source": "x",
+      "author": "@bearliu",
+      "title": "今天填完今年最后一张 invoice，发给客户，收工。今年的工作告一段落了。2026年我觉得还挺不错的：工作时间减少，收入增加，设计的生意走上正轨，也有自己的产品在同步。 明年的话，这些继续，但可能会",
+      "url": "https://x.com/bearliu/status/2137744590496997794",
+      "published_at": "2026-12-29T02:56:42Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "设计师2026年工作总结",
+      "reply_hook": "可补充内容型产品的开发成本与传统产品的对比",
+      "score": 20
+    },
+    {
+      "id": "28f2cb446359",
+      "source": "x",
+      "author": "@ZaynHao",
+      "title": "点击网页中的 Logo 有惊喜 👀 https://t.co/vSEAbAv6H7",
+      "url": "https://x.com/ZaynHao/status/2137744534226546789",
+      "published_at": "2026-12-29T02:56:28Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "点击Logo有惊喜",
+      "reply_hook": "可补充交互动画在不同设备上的兼容性测试",
+      "score": 20
     },
     {
       "id": "982d00212139",
