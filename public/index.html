@@ -17,7 +17,7 @@
           <div class="brand-row">
             <span class="logo-mark" aria-hidden="true">🎲</span>
             <h1>X-Reply-Roulette</h1>
-            <span class="badge-v">v0.2</span>
+            <span class="badge-v">v0.2.1</span>
             <button id="btn-open-bip" class="bip-pill" type="button" title="查看 Build in Public 迭代日志">
               <span class="live-dot"></span>
               Build in Public
@@ -45,7 +45,7 @@
         </div>
 
         <div class="topbar-sub">
-          <p class="subtitle">每天 3 分钟，抽一条值得真人认真回复的 AI 好帖 · 绝不做 AI 水评</p>
+          <p class="subtitle">每天 3 分钟，抽一条值得真人认真回复的 AI 好帖 · 北京时间 07:00–20:00 每日 11 次刷新</p>
           <div class="meta-stats-row">
             <span id="feed-stats" class="meta-text">加载中...</span>
             <span id="visitor-stats" class="visitor-badge hidden" title="实时独立访客与总访问次数"></span>
@@ -162,6 +162,21 @@
         <div class="timeline">
           <div class="timeline-item">
             <div class="tl-dot active"></div>
+            <div class="tl-body">
+              <div class="tl-meta">
+                <span class="tl-tag">v0.2.1 · 时段调度优化</span>
+                <span>2026-12-29</span>
+              </div>
+              <h3>对齐北京时间：07:00–20:00 每日 11 次高密度刷新</h3>
+              <ul>
+                <li><strong>告别凌晨空跑</strong>：把原先 24 小时均匀每 3 小时 1 次（每天 8 次），改为精准对齐简体中文区活跃时段（北京时间 <code>07 / 08 / 09 / 10 / 11 / 12 / 14 / 16 / 18 / 19 / 20</code> 点，共 11 次/天）。</li>
+                <li><strong>成本依然为零</strong>：11 次/天 × 30 条 ≈ 9,900 条/月（约 $3.96），稳稳压在 Apify 每月 $5 免费循环额度内，把每一分免费额度都花在白天抢前排的黄金窗口。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="tl-dot"></div>
             <div class="tl-body">
               <div class="tl-meta">
                 <span class="tl-tag">Day 2.5 · 诈尸复活</span>
