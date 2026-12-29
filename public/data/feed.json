@@ -1,7 +1,81 @@
 {
-  "updated_at": "2026-12-29T03:00:46Z",
-  "total": 54,
+  "updated_at": "2026-12-29T04:01:17Z",
+  "total": 63,
   "items": [
+    {
+      "id": "0796e92d2524",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Hacker News 上一条问 Anthropic 是否一边拿走研究者的成果、一边封他们账号的帖子，被顶到 1560 票。",
+      "url": "https://x.com/xqliu/status/2137760519909933320",
+      "published_at": "2026-12-29T04:00:00Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Anthropic 研究者成果被拿走账号被封",
+      "reply_hook": "可补充 Anthropic 封号的具体案例与研究者损失",
+      "score": 80
+    },
+    {
+      "id": "1cffcff88d5b",
+      "source": "x",
+      "author": "@turingou",
+      "title": "Codex 终于开始发力它的云端环境了吗",
+      "url": "https://x.com/turingou/status/2137758573086257629",
+      "published_at": "2026-12-29T03:52:16Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Codex 云端环境发力",
+      "reply_hook": "可补充 Codex 云端环境的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "6322a0b7914b",
+      "source": "x",
+      "author": "@himself65",
+      "title": "I've been quietly finding auth bugs with TLA+ ~30 bugs so far, across open source and my company's i",
+      "url": "https://x.com/himself65/status/2137758028371775926",
+      "published_at": "2026-12-29T03:50:06Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "TLA+ 发现 30 个 auth bugs",
+      "reply_hook": "可补充 TLA+ 在不同项目中的漏洞发现率实测",
+      "score": 80
+    },
+    {
+      "id": "9e1dbb9bd154",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽❗️ 还要啥自行车啊！ 别再忍受 AI 那股播音腔和人机味了 如果你正在折腾本地 Agent 或个人 AI 助手，完全可以给它换副你喜欢的嗓子——温柔御姐、低沉男声，甚至带四川口音的东北大哥，全都",
+      "url": "https://x.com/Jerry8erur/status/2137755349088162190",
+      "published_at": "2026-12-29T03:39:27Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "开源语音项目",
+      "reply_hook": "可补充不同语音项目在资源占用和兼容性上的差异",
+      "score": 80
+    },
+    {
+      "id": "d5323018b5da",
+      "source": "x",
+      "author": "@leeoxiang",
+      "title": "我自己也做了一个开源的 skydive 实现，说一个可能的非共识：大家可能需要的不是 skydive，需要的是一个更快的 computer use。 目前的 computer use 都太慢了。",
+      "url": "https://x.com/leeoxiang/status/2137747985262133648",
+      "published_at": "2026-12-29T03:10:11Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "开源skydive实现，讨论计算机使用速度",
+      "reply_hook": "可补充不同硬件环境下计算机使用速度实测对比",
+      "score": 80
+    },
     {
       "id": "e95aef09b854",
       "source": "x",
@@ -466,6 +540,50 @@
       "score": 80
     },
     {
+      "id": "54cbdc0014ea",
+      "source": "x",
+      "author": "@Gorden_Sun",
+      "title": "我发现，AI领域能火的低粉爆款内容，还是关于提示词，像下面这种随便引用一个文章，然后让AI根据记忆分析你的缺点。实际没什么技术含量，但大多数人也就能看懂这种级别的内容。 https://t.co/DZ",
+      "url": "https://x.com/Gorden_Sun/status/2137758875604660248",
+      "published_at": "2026-12-29T03:53:28Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI提示词分析爆款内容",
+      "reply_hook": "可补充低粉爆款内容的点击率与转发率实测",
+      "score": 60
+    },
+    {
+      "id": "6b5829240991",
+      "source": "x",
+      "author": "@yihong0618",
+      "title": "最新的 https://t.co/YRDMUZOT0f 一部分就用 kimi 3.2 flash 做的",
+      "url": "https://x.com/yihong0618/status/2137757266329923914",
+      "published_at": "2026-12-29T03:47:04Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "kimi 3.2 flash 应用",
+      "reply_hook": "可补充 kimi 3.2 在不同场景下的性能对比",
+      "score": 60
+    },
+    {
+      "id": "008fc879ebd1",
+      "source": "x",
+      "author": "@AI_Jasonyu",
+      "title": "还别说以前了，就说现在的落后农村的留守儿童，哪个不是这样子的？可能你们都是城里人，根本没有体会也不敢想这样的场景… 我是九零后，陕南农村的，我上学的时候还不存在什么幼儿园，甚至连学前班都没有，直到我上",
+      "url": "https://x.com/AI_Jasonyu/status/2137747115191238742",
+      "published_at": "2026-12-29T03:06:44Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "九零后农村留守儿童的成长经历",
+      "reply_hook": "可补充农村教育资源匮乏的实测数据",
+      "score": 60
+    },
+    {
       "id": "33cf89de77f2",
       "source": "x",
       "author": "@lxfater",
@@ -699,6 +817,20 @@
       "summary": "轮胎化学物质可能破坏人脑细胞",
       "reply_hook": "可补充轮胎化学物质对环境的影响实测",
       "score": 60
+    },
+    {
+      "id": "874db123315a",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "又一年过去了，电池循环计数达到了 1551 次，最大容量还剩 82%。 https://t.co/qz40UdwoSb",
+      "url": "https://x.com/tualatrix/status/2137757170271936938",
+      "published_at": "2026-12-29T03:46:41Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "电池循环计数达1551次",
+      "reply_hook": "可补充不同环境下电池老化速度实测",
+      "score": 20
     },
     {
       "id": "a0b0d8e85d0d",
