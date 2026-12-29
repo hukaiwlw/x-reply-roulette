@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T11:02:22Z",
-  "total": 114,
+  "updated_at": "2026-12-29T12:01:07Z",
+  "total": 120,
   "items": [
     {
       "id": "3e447c3a65b9",
@@ -31,6 +31,111 @@
       "summary": "每个“流氓AI”事件都被提示去流氓",
       "reply_hook": "可补充不同AI模型对同一提示的反应差异实测",
       "score": 85
+    },
+    {
+      "id": "648157c96f38",
+      "source": "x",
+      "author": "@vikingmute",
+      "title": "今日阅读：https://t.co/rQZLAreXJq Fred Gao 翻译并介绍 DeepSeek 工程师刘胜与的年终总结。 非常真挚充满感情的文章，围绕着面对 AI 的飞速发展所带来的自己的思",
+      "url": "https://x.com/vikingmute/status/2137880394888601823",
+      "published_at": "2026-12-29T11:56:20Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "DeepSeek 工程师刘胜与的年终总结",
+      "reply_hook": "可补充 DeepSeek 在低配环境下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "bfea63fb3a3c",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "以后我们的课堂应该是像视频中这样的，重在理解，而不是抽象的计算。 像我们以前老师在黑板上用数学代数公式、几何图形描述的静止的、极度抽象的世界， 我真的难以理解， 对于没有能学好物理，我一直耿耿于怀。 ",
+      "url": "https://x.com/PandaTalk8/status/2137880146313199734",
+      "published_at": "2026-12-29T11:55:21Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "用AI呈现物理概念",
+      "reply_hook": "可补充AI辅助教学在不同学科的实测效果",
+      "score": 80
+    },
+    {
+      "id": "09f8c6d325fd",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "为了能让自己重学物理，我用AI花了不计其数的token 制作了整套可以交互的学习物理的课程——《重新理解世界》 这是 Kerr 旋转黑洞与第一人称自由落体模拟，可以亲自穿越事件视界 。 看效果太神奇、",
+      "url": "https://x.com/PandaTalk8/status/2137879504890872005",
+      "published_at": "2026-12-29T11:52:48Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI制作交互物理课程",
+      "reply_hook": "可补充不同AI模型在物理模拟中的准确性对比",
+      "score": 80
+    },
+    {
+      "id": "fa7b838bb9d0",
+      "source": "x",
+      "author": "@SaitoWu",
+      "title": "虽然收款很早就从 Lemon Squeezy 迁移到了 Stripe，但是联盟伙伴分佣的部分之前还一直没下决心迁移，说实话还挺好用的。 但再过几个月 Lemon Squeezy 就彻底关闭了，今天终于",
+      "url": "https://x.com/SaitoWu/status/2137879219942330510",
+      "published_at": "2026-12-29T11:51:40Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "迁移Lemon Squeezy联盟分佣至Better Rewards",
+      "reply_hook": "可补充迁移前后系统延迟对比实测",
+      "score": 80
+    },
+    {
+      "id": "cd103dbeb6bf",
+      "source": "hn",
+      "author": "g0xA52A2A",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://news.ycombinator.com/item?id=51102198",
+      "published_at": "2026-12-29T11:37:46Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "索尼更新PlayStation隐私政策，新增AI规则",
+      "reply_hook": "可补充对比不同游戏平台的AI隐私政策差异",
+      "score": 80
+    },
+    {
+      "id": "f1fc6493957c",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "7 天 6.7 万并行 Agent、4654 次直推 main 仅 1 次回滚：Lauren 公开无 PR 工程架构 接着早些时候刷屏的「3 个基础 Skills」帖子，SpaceX SI 团队的 @",
+      "url": "https://x.com/shao__meng/status/2137874812320309583",
+      "published_at": "2026-12-29T11:34:09Z",
+      "tags": [
+        "开源项目",
+        "科研算力"
+      ],
+      "summary": "Lauren 公开无 PR 工程架构",
+      "reply_hook": "可补充 Grok Build 在大规模并行下的资源占用实测",
+      "score": 80
+    },
+    {
+      "id": "711573dcb633",
+      "source": "hn",
+      "author": "frabjoused",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://news.ycombinator.com/item?id=51101985",
+      "published_at": "2026-12-29T11:12:53Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Anthropic移除Claude默扫设备功能",
+      "reply_hook": "可补充Claude功能移除对用户隐私影响的实测",
+      "score": 80
     },
     {
       "id": "b50521ae915b",
@@ -1125,34 +1230,63 @@
       "score": 80
     },
     {
-      "id": "0107e5954bab",
+      "id": "f1bed0f7e5ba",
       "source": "x",
-      "author": "@airjyz",
-      "title": "昨晚让 5 个 AI 智能体同时干活，我只做了一件事：验收。 以前我以为一人公司缺的是人手，现在发现缺的是“谁来判断做对了没有”。 执行可以外包，判断不能。谁把判断也交出去，谁最后连错在哪都看不出来。",
-      "url": "https://x.com/airjyz/status/2137726850193572056",
-      "published_at": "2026-12-29T01:46:12Z",
+      "author": "@xiangyuli",
+      "title": "！！！！快来 MiniMax 呀！",
+      "url": "https://x.com/xiangyuli/status/2137877918990934193",
+      "published_at": "2026-12-29T11:46:30Z",
       "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "一人公司用AI智能体验收",
-      "reply_hook": "可补充AI智能体验收的准确率与人工验收对比",
-      "score": 80
-    },
-    {
-      "id": "58f657657cdd",
-      "source": "hn",
-      "author": "mmh0000",
-      "title": "OpenRouter for Uncensored Models",
-      "url": "https://news.ycombinator.com/item?id=51097527",
-      "published_at": "2026-12-29T01:30:04Z",
-      "tags": [
-        "开源项目",
         "AI工具"
       ],
-      "summary": "OpenRouter 开源项目",
-      "reply_hook": "可补充实测 OpenRouter 在不同硬件上的性能差异",
-      "score": 80
+      "summary": "MiniMax",
+      "reply_hook": "可补充MiniMax在不同游戏中的胜率实测",
+      "score": 60
+    },
+    {
+      "id": "a2eb8d5586c1",
+      "source": "x",
+      "author": "@kevinzhow",
+      "title": "可能是 Mili-tts 的第一位用户 https://t.co/cT4tk3nqga 是小朋友的动画版百科全书 效果挺好，内容设计的也很有意思，我自己玩了半天😄",
+      "url": "https://x.com/kevinzhow/status/2137877885423907076",
+      "published_at": "2026-12-29T11:46:22Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Mili-tts 动画百科全书效果好",
+      "reply_hook": "可补充不同年龄段用户体验与互动数据",
+      "score": 60
+    },
+    {
+      "id": "dae1bf761a75",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "现在没有个128GB 内存是真的不够用啊。 https://t.co/JocWqvvQVD",
+      "url": "https://x.com/PandaTalk8/status/2137875036665229587",
+      "published_at": "2026-12-29T11:35:03Z",
+      "tags": [
+        "科研算力",
+        "独立开发"
+      ],
+      "summary": "128GB内存不够用",
+      "reply_hook": "可补充不同内存配置下模型训练的速度差异",
+      "score": 60
+    },
+    {
+      "id": "d62da980d2a1",
+      "source": "x",
+      "author": "@cellinlab",
+      "title": "你现在在 Twitter 上发布的帖子， 本质上只是你人生的一小部分外显信息。 大量真正有价值的东西， 可能都存在于你的聊天记录、笔记、草稿、经历， 以及那些从来没有表达出来的思考之中。 https:",
+      "url": "https://x.com/cellinlab/status/2137875024589762944",
+      "published_at": "2026-12-29T11:35:00Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Twitter帖子只是人生的一小部分",
+      "reply_hook": "可补充隐私保护在信息挖掘中的重要性实测",
+      "score": 60
     },
     {
       "id": "fb7d06b6ed43",
@@ -1447,19 +1581,32 @@
       "score": 60
     },
     {
-      "id": "02098b1a61cb",
-      "source": "hn",
-      "author": "matthieu_bl",
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://news.ycombinator.com/item?id=51097445",
-      "published_at": "2026-12-29T01:18:53Z",
+      "id": "ad3529a34091",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "刚看了个同学聚会的视频 感觉 现在在家同学聚会的 都不是什么正经人啊 🌚🌚🌚",
+      "url": "https://x.com/imwsl90/status/2137877177182163180",
+      "published_at": "2026-12-29T11:43:33Z",
       "tags": [
-        "AI工具",
         "行业争议"
       ],
-      "summary": "Claude 去除欺诈防护测试",
-      "reply_hook": "可补充 Claude 去除防护测试对安全性的影响实测",
-      "score": 60
+      "summary": "同学聚会视频引发质疑",
+      "reply_hook": "可补充线下活动与线上互动的比较实测",
+      "score": 20
+    },
+    {
+      "id": "695719d7598e",
+      "source": "x",
+      "author": "@AlchainHust",
+      "title": "ChatGPT发布以来，算了下，我在当地旅居居住时间超过一个月的好像有10个国际城市：巴黎、悉尼、伦敦、墨尔本、京都、东京、巴厘岛、日惹、曼谷、吉隆坡。 达到100个可能会是个不错的人生体验目标～",
+      "url": "https://x.com/AlchainHust/status/2137875035520127051",
+      "published_at": "2026-12-29T11:35:02Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "ChatGPT发布后旅居10个国际城市",
+      "reply_hook": "可补充不同城市的生活成本和居住体验对比",
+      "score": 20
     },
     {
       "id": "e150f0985754",
@@ -1628,62 +1775,6 @@
       ],
       "summary": "电池循环计数达1551次",
       "reply_hook": "可补充不同环境下电池老化速度实测",
-      "score": 20
-    },
-    {
-      "id": "a0b0d8e85d0d",
-      "source": "x",
-      "author": "@imwsl90",
-      "title": "还是港企牛逼点，年底直接给员工发金锁。。。 对了，这是一家锁具厂 🤣🤣🤣🤣 https://t.co/jZy1nk9EvK",
-      "url": "https://x.com/imwsl90/status/2137744689554215191",
-      "published_at": "2026-12-29T02:57:06Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "港企年底发金锁",
-      "reply_hook": "可补充类似激励员工的其他行业实例",
-      "score": 20
-    },
-    {
-      "id": "fc6dd2aa47c4",
-      "source": "x",
-      "author": "@bearliu",
-      "title": "今天填完今年最后一张 invoice，发给客户，收工。今年的工作告一段落了。2026年我觉得还挺不错的：工作时间减少，收入增加，设计的生意走上正轨，也有自己的产品在同步。 明年的话，这些继续，但可能会",
-      "url": "https://x.com/bearliu/status/2137744590496997794",
-      "published_at": "2026-12-29T02:56:42Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "设计师2026年工作总结",
-      "reply_hook": "可补充内容型产品的开发成本与传统产品的对比",
-      "score": 20
-    },
-    {
-      "id": "28f2cb446359",
-      "source": "x",
-      "author": "@ZaynHao",
-      "title": "点击网页中的 Logo 有惊喜 👀 https://t.co/vSEAbAv6H7",
-      "url": "https://x.com/ZaynHao/status/2137744534226546789",
-      "published_at": "2026-12-29T02:56:28Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "点击Logo有惊喜",
-      "reply_hook": "可补充交互动画在不同设备上的兼容性测试",
-      "score": 20
-    },
-    {
-      "id": "982d00212139",
-      "source": "x",
-      "author": "@Jackywine",
-      "title": "是不是用的 1218😂这太恐怖了",
-      "url": "https://x.com/Jackywine/status/2137738828073107595",
-      "published_at": "2026-12-29T02:33:48Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "1218 使用引发恐怖",
-      "reply_hook": "可补充 1218 使用场景与潜在风险分析",
       "score": 20
     }
   ]
