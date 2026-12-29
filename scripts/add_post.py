@@ -171,7 +171,7 @@ def main() -> int:
     existing_items.append(enriched)
     final_items = retain_and_cap(
         existing_items,
-        retention_days=env_int("RETENTION_DAYS", 7),
+        retention_hours=env_int("RETENTION_HOURS", 10),
         max_per_day=env_int("MAX_ITEMS_PER_DAY", 120),
     )
     write_feed_atomic(final_items, OUTPUT_PATH)

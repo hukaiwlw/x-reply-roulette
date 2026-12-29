@@ -516,9 +516,9 @@ def build_mock_items(seeds: dict[str, Any]) -> list[dict[str, Any]]:
     return items
 
 
-def retain_and_cap(items: list[dict[str, Any]], retention_days: int, max_per_day: int) -> list[dict[str, Any]]:
+def retain_and_cap(items: list[dict[str, Any]], retention_hours: int, max_per_day: int) -> list[dict[str, Any]]:
     now = datetime.now(timezone.utc)
-    cutoff = now - timedelta(days=retention_days)
+    cutoff = now - timedelta(hours=retention_hours)
 
     dedup_by_url: dict[str, dict[str, Any]] = {}
     for item in items:
@@ -574,17 +574,17 @@ def main() -> int:
         return 1
 
     seeds = json.loads(SEEDS_PATH.read_text(encoding="utf-8"))
-    retention_days = env_int("RETENTION_DAYS", 7)
-    max_per_day = env_int("MAX_ITEMS_PER_DAY", 30)
+    retention_hours = env_int("RETENTION_HOURS", env_int("RETENTION_DAYS", 7) * 24)
+    max_per_day = env_int("MAX_ITEMS_PER_DAY", 120)
 
     if args.mock:
         mock_items = build_mock_items(seeds)
-        final_items = retain_and_cap(mock_items, retention_days, max_per_day)
+        final_items = retain_and_cap(mock_items, retention_hours, max_per_day)
         write_feed_atomic(final_items, OUTPUT_PATH)
         print(f"[MOCK] Wrote {len(final_items)} items to {OUTPUT_PATH}")
         return 0
 
-    lookback_hours = env_int("LOOKBACK_HOURS", 48)
+    lookback_hours = env_int("LOOKBACK_HOURS", retention_hours)
     max_per_source = env_int("MAX_ITEMS_PER_SOURCE", 10)
     req_timeout = env_int("REQUEST_TIMEOUT", 15)
     llm_base_url = os.environ.get("LLM_BASE_URL", "https://api.openai.com/v1").strip()
@@ -661,7 +661,7 @@ def main() -> int:
         merged_items.append(enriched)
         new_count += 1
 
-    final_items = retain_and_cap(merged_items, retention_days, max_per_day)
+    final_items = retain_and_cap(merged_items, retention_hours, max_per_day)
     write_feed_atomic(final_items, OUTPUT_PATH)
     print(f"[DONE] Added {new_count} new items. Total retained: {len(final_items)} -> {OUTPUT_PATH}")
     return 0

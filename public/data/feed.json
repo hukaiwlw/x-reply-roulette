@@ -1,7 +1,127 @@
 {
-  "updated_at": "2026-12-29T02:00:23Z",
-  "total": 15,
+  "updated_at": "2026-12-29T02:38:34Z",
+  "total": 24,
   "items": [
+    {
+      "id": "9490666391e9",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "published_at": "2026-12-29T02:38:21Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Horizon 项目：AI 新闻雷达",
+      "reply_hook": "可补充 Horizon 在不同新闻源下的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "89c956ab1bb3",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "published_at": "2026-12-29T02:38:21Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agent Sprite Forge 生成 2D 游戏艺术",
+      "reply_hook": "可补充不同输入请求对生成游戏艺术的成功率与细节差异",
+      "score": 80
+    },
+    {
+      "id": "d00d272b2b99",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "published_at": "2026-12-29T02:38:21Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agent Reach让AI读懂多平台内容",
+      "reply_hook": "可补充Agent Reach在不同平台的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "59cf31811ff8",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "published_at": "2026-12-29T02:38:21Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Claude技能生成LinkedIn帖子",
+      "reply_hook": "可补充不同AI模型生成内容的可读性对比",
+      "score": 80
+    },
+    {
+      "id": "5169a99ac7af",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "published_at": "2026-12-29T02:38:21Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Pi Web：本地浏览器UI用于pi编码代理",
+      "reply_hook": "可补充Pi Web在不同浏览器下的兼容性测试",
+      "score": 80
+    },
+    {
+      "id": "57ab4b0422e2",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "published_at": "2026-12-29T02:38:21Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Lusor AI 将智能体带到移动设备",
+      "reply_hook": "可补充不同云端部署方案的成本和延迟对比",
+      "score": 80
+    },
+    {
+      "id": "7c38bcc0e238",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "published_at": "2026-12-29T02:38:21Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "AI角色参考与合成工作台",
+      "reply_hook": "可补充不同AI模型在角色生成中的差异性实测",
+      "score": 80
+    },
+    {
+      "id": "3def475be658",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "published_at": "2026-12-29T02:38:21Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "OpenUI开源项目",
+      "reply_hook": "可补充OpenUI在不同框架下的性能对比",
+      "score": 80
+    },
     {
       "id": "2a48b3e683c2",
       "source": "hn",
@@ -120,6 +240,21 @@
       ],
       "summary": "Inference Cooperative 开源项目讨论",
       "reply_hook": "可补充实测不同硬件环境下的性能差异",
+      "score": 60
+    },
+    {
+      "id": "85d71fbcc7e8",
+      "source": "hn",
+      "author": "ibash",
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://news.ycombinator.com/item?id=51096430",
+      "published_at": "2026-12-28T23:38:45Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "美国公司应保护开源AI",
+      "reply_hook": "可补充开源AI在监管环境下的成本对比实测",
       "score": 60
     },
     {
