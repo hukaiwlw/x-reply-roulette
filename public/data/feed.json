@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T08:01:00Z",
-  "total": 79,
+  "updated_at": "2026-12-29T10:01:15Z",
+  "total": 88,
   "items": [
+    {
+      "id": "3e447c3a65b9",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！😱😱😱 不会画画、不会剪辑，也能一个人狂产动画短视频了！！ GitHub 这套开源狠StickmanVideoDirector，直接把导演、编剧、配音、剪辑打包塞进了 AI 里！！ 丢个主题、",
+      "url": "https://x.com/Jerry8erur/status/2137838565182538140",
+      "published_at": "2026-12-29T09:10:07Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "StickmanVideoDirector开源工具",
+      "reply_hook": "可补充不同画风在低配环境下的渲染速度实测",
+      "score": 90
+    },
     {
       "id": "bad9927a124a",
       "source": "hn",
@@ -16,6 +31,111 @@
       "summary": "每个“流氓AI”事件都被提示去流氓",
       "reply_hook": "可补充不同AI模型对同一提示的反应差异实测",
       "score": 85
+    },
+    {
+      "id": "48e2323d9000",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "published_at": "2026-12-29T10:00:48Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Decepticon 自主红队代理",
+      "reply_hook": "可补充 Decepticon 在不同环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "e58161aef9b2",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "published_at": "2026-12-29T10:00:48Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "NVIDIA Warp框架实现GPU加速",
+      "reply_hook": "可补充Warp在不同GPU硬件下的性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "8898dc1fb352",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "published_at": "2026-12-29T10:00:48Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "开源AI视频编辑器HyperFrames",
+      "reply_hook": "可补充HyperFrames在不同硬件配置下的渲染速度实测",
+      "score": 80
+    },
+    {
+      "id": "48dcfb2de7a7",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "中国护照的签发证书里，有 20 张的 RSA 密钥用费马分解就能直接破掉，私钥也能跟着算出来。这批证书是用 badkeys 找出来的。",
+      "url": "https://x.com/xqliu/status/2137851123901882717",
+      "published_at": "2026-12-29T10:00:01Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "中国护照签发证书RSA密钥可破",
+      "reply_hook": "可补充badkeys工具在不同环境下的检测效率实测",
+      "score": 80
+    },
+    {
+      "id": "ee3ff3dc3a4d",
+      "source": "x",
+      "author": "@abskoop",
+      "title": "AirPods Pro 3 的固件目录版本号写错了，写成 91 开头的超大数字，导致 iPhone 每次连接都误以为有新固件、反复下载并堆积在 系统数据 里，最多能吃掉几十甚至上百 GB，而且目前苹果",
+      "url": "https://x.com/abskoop/status/2137850518408249551",
+      "published_at": "2026-12-29T09:57:37Z",
+      "tags": [
+        "独立开发",
+        "行业争议"
+      ],
+      "summary": "AirPods Pro 3 固件版本号错误",
+      "reply_hook": "可补充不同固件版本号对系统数据占用空间的实测比较",
+      "score": 80
+    },
+    {
+      "id": "96cf400f777f",
+      "source": "x",
+      "author": "@Gorden_Sun",
+      "title": "Harbor 85：一个字体就是一个扩散模型 非常有脑洞的项目，用一个字体文件来画画，每张画由6144个色块（对应一个文字）组成，每行96个色块，共64行。 虽然只能画有限数量的主题，但是画出来的内容",
+      "url": "https://x.com/Gorden_Sun/status/2137847755041350141",
+      "published_at": "2026-12-29T09:46:38Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Harbor 85：字体文件画画",
+      "reply_hook": "可补充不同字体风格对输出画质的影响实测",
+      "score": 80
+    },
+    {
+      "id": "2bc5a114147e",
+      "source": "x",
+      "author": "@app_sail",
+      "title": "看到 Claude 各种木马收集各种信息，真恶心 再次安利之前提到过的，国人使用Claude 的最佳实践就是 VPS + Tailscale + Orca + Claude Code",
+      "url": "https://x.com/app_sail/status/2137845918447899123",
+      "published_at": "2026-12-29T09:39:20Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Claude 木马收集信息问题",
+      "reply_hook": "可补充 Claude Code 在不同 VPS 环境下的性能对比",
+      "score": 80
     },
     {
       "id": "429ccc671ff3",
@@ -660,19 +780,19 @@
       "score": 80
     },
     {
-      "id": "c0473de5b466",
+      "id": "75bab3c684d8",
       "source": "x",
-      "author": "@airjyz",
-      "title": "具身智能里，我越来越怀疑仿真榜单。仿真里地面是平的、光是稳的，线缆也不会突然挂住手腕，刷分当然快。一上真机，摩擦差一点、反光强一点、桌布被顺手带起来，动作就全变形了。所以 sim-to-real 真正",
-      "url": "https://x.com/airjyz/status/2137680332597927993",
-      "published_at": "2026-12-28T22:41:22Z",
+      "author": "@cellinlab",
+      "title": "智能的终极效率，或许是让越来越多的事情不再需要思考。",
+      "url": "https://x.com/cellinlab/status/2137845945513762979",
+      "published_at": "2026-12-29T09:39:27Z",
       "tags": [
         "AI工具",
-        "科研算力"
+        "独立开发"
       ],
-      "summary": "具身智能中仿真榜单的局限",
-      "reply_hook": "可补充真机环境下不同材质对具身智能的影响实测",
-      "score": 80
+      "summary": "智能终极效率让事情不需思考",
+      "reply_hook": "可补充不同智能工具在自动化决策中的准确率比较",
+      "score": 60
     },
     {
       "id": "d04aad100d30",
@@ -984,19 +1104,32 @@
       "score": 60
     },
     {
-      "id": "85d71fbcc7e8",
-      "source": "hn",
-      "author": "ibash",
-      "title": "American companies must protect 'open-weight' AI from regulatory capture",
-      "url": "https://news.ycombinator.com/item?id=51096430",
-      "published_at": "2026-12-28T23:38:45Z",
+      "id": "098572beb36f",
+      "source": "x",
+      "author": "@xiangyuli",
+      "title": "祝诸位朋友马上新年快乐！ 🥇 @sujingshen 🥈 @StephanieLEE_30 @Edison_aware 🥉 @Wujizhuzhu @yinmin1987 @yihui_indie ✨",
+      "url": "https://x.com/xiangyuli/status/2137849531824033939",
+      "published_at": "2026-12-29T09:53:42Z",
       "tags": [
-        "AI工具",
+        "独立开发"
+      ],
+      "summary": "祝朋友们新年快乐",
+      "reply_hook": "可补充开发者新年愿望与目标实测",
+      "score": 20
+    },
+    {
+      "id": "592afee7cda0",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "下班了 2026 年很难，2027 年会更难! 努力吧，朋友们",
+      "url": "https://x.com/imwsl90/status/2137843937742364861",
+      "published_at": "2026-12-29T09:31:28Z",
+      "tags": [
         "行业争议"
       ],
-      "summary": "美国公司应保护开源AI",
-      "reply_hook": "可补充开源AI在监管环境下的成本对比实测",
-      "score": 60
+      "summary": "2027年会更难",
+      "reply_hook": "可补充对比不同行业的就业压力",
+      "score": 20
     },
     {
       "id": "a303732ea69b",
