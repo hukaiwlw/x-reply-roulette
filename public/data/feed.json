@@ -1,7 +1,97 @@
 {
-  "updated_at": "2026-12-29T04:01:17Z",
-  "total": 63,
+  "updated_at": "2026-12-29T06:01:30Z",
+  "total": 75,
   "items": [
+    {
+      "id": "bad9927a124a",
+      "source": "hn",
+      "author": "razorbeamz",
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "url": "https://news.ycombinator.com/item?id=51098769",
+      "published_at": "2026-12-29T04:13:21Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "每个“流氓AI”事件都被提示去流氓",
+      "reply_hook": "可补充不同AI模型对同一提示的反应差异实测",
+      "score": 85
+    },
+    {
+      "id": "99c37b382730",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Meta 放出来的 DeFormer，一首立体声歌丢进去能拆成 12 条 stem，人声、鼓、贝斯之外还给你钢琴、木吉他、电吉他、弦乐，连西塔琴和音效都单独一条出来，顺序是 drums、bass、vo",
+      "url": "https://x.com/xqliu/status/2137790727967133903",
+      "published_at": "2026-12-29T06:00:02Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Meta DeFormer拆解立体声歌",
+      "reply_hook": "可补充DeFormer在不同音频格式下的拆解准确率实测",
+      "score": 80
+    },
+    {
+      "id": "5b0dd857dfb6",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "华盛顿大学 CSE 490 A2「Vibe Coding」课程：10 周手写自己的 Claude Code、全 10 讲 PPT 公开 CSE 490 A2: Vibe Coding 是华盛顿大学 (",
+      "url": "https://x.com/shao__meng/status/2137787673301643624",
+      "published_at": "2026-12-29T05:47:54Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "华盛顿大学开设Vibe Coding课程",
+      "reply_hook": "可补充Claude Code在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "f5696e9be2ce",
+      "source": "x",
+      "author": "@cellinlab",
+      "title": "人类用了数万年发明语言，让思想能够离开大脑。 用了数千年发展文字，让思想能够穿越时间。 用了几百年发展印刷术，让思想能够大规模复制。 用了几十年建设互联网，让思想能够跨越空间。 而现在，我们正在发明一",
+      "url": "https://x.com/cellinlab/status/2137787605509104044",
+      "published_at": "2026-12-29T05:47:37Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "人类发明语言、文字、印刷术、互联网",
+      "reply_hook": "可补充神经系统与人工智能的技术对比",
+      "score": 80
+    },
+    {
+      "id": "c37d74e223ea",
+      "source": "x",
+      "author": "@chunxiangai",
+      "title": "微信竭尽全力禁止、防止 AI 生态操作微信软件。这背后的原因非常简单：一旦有人成功这样做了，并带起了风气。就会逐渐瓦解微信赖以为生的 “hand-on 共识”。 这个共识，是熟人、或半熟人社会关系 I",
+      "url": "https://x.com/chunxiangai/status/2137781752714432810",
+      "published_at": "2026-12-29T05:24:22Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "微信禁止AI生态操作软件",
+      "reply_hook": "可补充AI自动回复在微信中的识别率与用户体验实测",
+      "score": 80
+    },
+    {
+      "id": "b6dc2f811c96",
+      "source": "x",
+      "author": "@airjyz",
+      "title": "AI 工具越用越多，效率反而越低的人，问题通常不在工具。 是没有沉淀：每次都从零解释背景、从零试错、从零验收。 真正拉开差距的不是谁订阅了哪个模型，是谁把踩过的坑写成了下次能直接复用的东西。",
+      "url": "https://x.com/airjyz/status/2137770680519401661",
+      "published_at": "2026-12-29T04:40:22Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI 工具使用效率低下",
+      "reply_hook": "可补充沉淀经验在不同项目中的复用率实测",
+      "score": 80
+    },
     {
       "id": "0796e92d2524",
       "source": "x",
@@ -496,48 +586,76 @@
       "score": 80
     },
     {
-      "id": "0f00eeef95e5",
+      "id": "9e5825e62428",
       "source": "x",
-      "author": "@airjyz",
-      "title": "最近看具身演示，我越来越在意一个不起眼的细节：它拿东西时，到底知不知道自己用了多大劲。 视觉能告诉机器人杯子在哪、朝向如何，却很难告诉它杯壁正在变形、鸡蛋快裂了、纸箱里装的是空的还是满的。这些信息不在",
-      "url": "https://x.com/airjyz/status/2137635169032884308",
-      "published_at": "2026-12-28T19:41:54Z",
+      "author": "@idoubicc",
+      "title": "A new version of https://t.co/6XkmUOsnVb is out. https://t.co/3VR1g57Id0",
+      "url": "https://x.com/idoubicc/status/2137789969485943191",
+      "published_at": "2026-12-29T05:57:01Z",
       "tags": [
-        "AI工具",
-        "独立开发"
+        "开源项目"
       ],
-      "summary": "机器人触觉感知研究",
-      "reply_hook": "可补充触觉传感器在不同材质下的准确性实测",
-      "score": 80
+      "summary": "新版本开源项目发布",
+      "reply_hook": "可补充新版本性能提升实测",
+      "score": 60
     },
     {
-      "id": "45cd1d7e3f6c",
+      "id": "489d405b41ed",
       "source": "x",
-      "author": "@gdb",
-      "title": "i’ve been programming for almost 20 years, but never actually built an iOS app. just built my first ",
-      "url": "https://x.com/gdb/status/2137635018843603293",
-      "published_at": "2026-12-28T19:41:18Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "20年编程经验者首次从手机上构建iOS应用",
-      "reply_hook": "可补充手机端开发工具在不同设备上的性能对比",
-      "score": 80
-    },
-    {
-      "id": "9f189192657b",
-      "source": "hn",
-      "author": "pluc",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://news.ycombinator.com/item?id=51091536",
-      "published_at": "2026-12-28T18:06:20Z",
+      "author": "@wangdefou",
+      "title": "AI 时代朴实无华的商战 - 给用户发 Token， 爽歪歪😍",
+      "url": "https://x.com/wangdefou/status/2137788682203713815",
+      "published_at": "2026-12-29T05:51:54Z",
       "tags": [
         "AI工具",
         "行业争议"
       ],
-      "summary": "Mistral AI 数据泄露事件",
-      "reply_hook": "可补充对比不同AI工具在数据安全上的差异",
-      "score": 80
+      "summary": "AI 时代商战：给用户发 Token",
+      "reply_hook": "可补充 Token 在不同商业模式下的实测效果",
+      "score": 60
+    },
+    {
+      "id": "8faff5c98edf",
+      "source": "x",
+      "author": "@lipeng0820",
+      "title": "@YTJiaFF 贾总你好，他想退个定金。因为咱那汽车不生产了。（帮忙传个话） 另外行的话能不能把我股票也退给我？亏了 99.97% 了🥲 $FFAI 要是不能退的话能不能送个纪念品当礼物？ 乐视电视",
+      "url": "https://x.com/lipeng0820/status/2137788085836640456",
+      "published_at": "2026-12-29T05:49:32Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "投资者要求退定金和股票",
+      "reply_hook": "可补充类似投资案例的法律依据和赔偿比例",
+      "score": 60
+    },
+    {
+      "id": "9c8e4b93a876",
+      "source": "x",
+      "author": "@HiTw93",
+      "title": "假如你的朋友需要更新简历，一定要让他试试我的 Kami 里面简历能力和 Waza 里面 write 能力，我用这个帮助不少小伙伴改了简历拿到了不错工作，欢迎试试！ https://t.co/XB5mf",
+      "url": "https://x.com/HiTw93/status/2137787241598734654",
+      "published_at": "2026-12-29T05:46:11Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Kami和Waza工具帮助更新简历",
+      "reply_hook": "可补充Kami和Waza工具在不同简历类型下的效果实测",
+      "score": 60
+    },
+    {
+      "id": "96125703252a",
+      "source": "x",
+      "author": "@wuyi_ai",
+      "title": "一个专治眼馋的好东西…… https://t.co/ZxvJNpS3Bh 21.2K Stars，完全开源。 兄弟们，低调收藏!!!🤫",
+      "url": "https://x.com/wuyi_ai/status/2137776781684007343",
+      "published_at": "2026-12-29T05:04:37Z",
+      "tags": [
+        "开源项目"
+      ],
+      "summary": "开源项目收藏",
+      "reply_hook": "可补充开源项目在不同场景下的实测性能",
+      "score": 60
     },
     {
       "id": "54cbdc0014ea",
@@ -777,46 +895,103 @@
       "score": 60
     },
     {
-      "id": "4c5082050828",
-      "source": "hn",
-      "author": "ChrisArchitect",
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://news.ycombinator.com/item?id=51092981",
-      "published_at": "2026-12-28T19:39:32Z",
+      "id": "a303732ea69b",
+      "source": "x",
+      "author": "@cellinlab",
+      "title": "我今年 30岁，刚刚刷到这条， 我正在写一篇令人热血沸腾的长文， 我准备现在就 All in 了！去做让你热血沸腾的事！",
+      "url": "https://x.com/cellinlab/status/2137786480240280018",
+      "published_at": "2026-12-29T05:43:09Z",
       "tags": [
-        "行业争议"
+        "独立开发"
       ],
-      "summary": "2027年版权到期作品",
-      "reply_hook": "可补充对版权到期作品的数字化保护实践",
-      "score": 60
+      "summary": "30岁全职写长文",
+      "reply_hook": "可补充全职写作对收入的影响实测",
+      "score": 20
     },
     {
-      "id": "9a6ee3437346",
-      "source": "hn",
-      "author": "CharlesW",
-      "title": "Claude Desktop ran hidden system checks on users' PCs",
-      "url": "https://news.ycombinator.com/item?id=51092266",
-      "published_at": "2026-12-28T18:51:26Z",
+      "id": "74071e58524e",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "2019 年的 One Switch 就有的「屏幕清洁」功能，在 2026 年依然能打😄 https://t.co/UXAmaeDo6o",
+      "url": "https://x.com/tualatrix/status/2137784151105585276",
+      "published_at": "2026-12-29T05:33:54Z",
       "tags": [
-        "行业争议"
+        "AI工具"
       ],
-      "summary": "Claude Desktop 运行隐藏系统检查",
-      "reply_hook": "可补充隐私检查对比与用户同意流程",
-      "score": 60
+      "summary": "One Switch 的屏幕清洁功能",
+      "reply_hook": "可补充不同环境下的屏幕清洁功能对比",
+      "score": 20
     },
     {
-      "id": "b3ac25d174ad",
-      "source": "hn",
-      "author": "lonelyasacloud",
-      "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
-      "url": "https://news.ycombinator.com/item?id=51091554",
-      "published_at": "2026-12-28T18:07:30Z",
+      "id": "bc02ddf9a38d",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "手慢无啊！！ 错过就真错过了🤯🤯🤯 https://t.co/BpKTYL6ucG",
+      "url": "https://x.com/Jerry8erur/status/2137776189230231662",
+      "published_at": "2026-12-29T05:02:16Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "手慢无啊",
+      "reply_hook": "可补充项目开发进度与技术栈",
+      "score": 20
+    },
+    {
+      "id": "065ffd623538",
+      "source": "x",
+      "author": "@airjyz",
+      "title": "说句实在的：Premium 没剩几天了，我的原创收益合格曝光才 2.5K / 50万，离门槛还很远。 蓝V的朋友们如果刷到这条，麻烦点进主页翻翻置顶和最近几条，内容对你有用就点个赞、转一下；没用划走也",
+      "url": "https://x.com/airjyz/status/2137771196884357515",
+      "published_at": "2026-12-29T04:42:25Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "Premium 门槛曝光不足",
+      "reply_hook": "可补充不同平台曝光门槛差异实测",
+      "score": 20
+    },
+    {
+      "id": "b68fe626b16a",
+      "source": "x",
+      "author": "@airjyz",
+      "title": "兄弟们帮个忙🙏离原创收益还差最后一项：50万合格曝光，现在才2.5K。刷到这条的蓝V兄弟，点进主页随便看看置顶和最近几条，觉得有用就留个言。曝光这关过了，后面持续分享AI工作流干货回报大家。 http",
+      "url": "https://x.com/airjyz/status/2137770835930656885",
+      "published_at": "2026-12-29T04:40:59Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "求助增加曝光量",
+      "reply_hook": "可补充社交媒体算法对曝光量的影响实测",
+      "score": 20
+    },
+    {
+      "id": "84737df1a3ad",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "重要的事情说三遍！！ 明天还会再次重置❗️❗️ 明天还会再次重置❗️ 明天还会再次重置❗️❗️ 抓紧时间蹬啊！！！ 我都不知道要干啥活了，有没有好项目分享！！ https://t.co/wSKm8sM",
+      "url": "https://x.com/Jerry8erur/status/2137770029391196460",
+      "published_at": "2026-12-29T04:37:47Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "分享好项目",
+      "reply_hook": "可补充项目难度与时间成本对比",
+      "score": 20
+    },
+    {
+      "id": "0e75b5fed9e7",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "先是育儿补贴！ 现在连结婚都有补贴了！！ 抓紧结婚！ 我好久没吃席了😏😏",
+      "url": "https://x.com/Jerry8erur/status/2137768327707795939",
+      "published_at": "2026-12-29T04:31:01Z",
       "tags": [
         "行业争议"
       ],
-      "summary": "轮胎化学物质可能破坏人脑细胞",
-      "reply_hook": "可补充轮胎化学物质对环境的影响实测",
-      "score": 60
+      "summary": "结婚补贴政策出台",
+      "reply_hook": "可补充不同地区结婚补贴金额差异",
+      "score": 20
     },
     {
       "id": "874db123315a",
