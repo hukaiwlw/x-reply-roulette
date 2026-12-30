@@ -327,13 +327,14 @@
       if (a.joined_at === b.joined_at) return a.handle.localeCompare(b.handle);
       return a.joined_at < b.joined_at ? 1 : -1;
     });
-    return members.slice(0, 3);
+    return members;
   }
 
-  function formatJoinDate(ymd) {
-    const parts = String(ymd || "").split("-");
-    if (parts.length !== 3) return ymd || "";
-    return `${parts[0]}-${parts[1]}-${parts[2]} 入池`;
+  function closeNewMemberTips() {
+    if (!elNewMembersList) return;
+    elNewMembersList.querySelectorAll(".new-member-avatar-link.is-open").forEach((el) => {
+      el.classList.remove("is-open");
+    });
   }
 
   function renderNewMembers(rawMembers) {
@@ -345,38 +346,48 @@
       return;
     }
 
-    elNewMembersList.innerHTML = members
+    const visible = members.slice(0, 3);
+    const extra = members.length - visible.length;
+    const avatarHtml = visible
       .map((member) => {
         const initial = escapeHtml((member.name || member.handle).slice(0, 1).toUpperCase());
         const profileUrl = `https://x.com/${encodeURIComponent(member.handle)}`;
         const avatarUrl = `https://unavatar.io/x/${encodeURIComponent(member.handle)}?fallback=false`;
-        const noteBits = [];
-        if (member.note) noteBits.push(member.note);
-        if (member.recommended_by) noteBits.push(`推荐人 @${member.recommended_by}`);
-        const noteHtml = noteBits.length
-          ? `<span class="new-member-note">${escapeHtml(noteBits.join(" · "))}</span>`
-          : "";
         return `
-          <a class="new-member-card" href="${escapeHtml(profileUrl)}" target="_blank" rel="noopener noreferrer">
+          <a class="new-member-avatar-link" href="${escapeHtml(profileUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(member.name)} @${escapeHtml(member.handle)}">
             <span class="new-member-avatar">
               <img src="${escapeHtml(avatarUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" />
               <span class="new-member-fallback" aria-hidden="true">${initial}</span>
             </span>
-            <span class="new-member-meta">
-              <span class="new-member-name">${escapeHtml(member.name)}</span>
-              <span class="new-member-handle">@${escapeHtml(member.handle)}</span>
-              <span class="new-member-date">${escapeHtml(formatJoinDate(member.joined_at))}</span>
-              ${noteHtml}
+            <span class="new-member-tip" role="tooltip">
+              <strong>${escapeHtml(member.name)}</strong>
+              <span>@${escapeHtml(member.handle)}</span>
             </span>
           </a>
         `;
       })
       .join("");
+    const moreHtml = extra > 0
+      ? `<span class="new-members-more" title="还有 ${extra} 位新入池博主">+${extra}</span>`
+      : "";
+
+    elNewMembersList.innerHTML = avatarHtml + moreHtml;
 
     elNewMembersList.querySelectorAll(".new-member-avatar img").forEach((img) => {
       const markBroken = () => img.classList.add("is-broken");
       img.addEventListener("error", markBroken);
       if (img.complete && img.naturalWidth === 0) markBroken();
+    });
+
+    elNewMembersList.querySelectorAll(".new-member-avatar-link").forEach((link) => {
+      link.addEventListener("click", (e) => {
+        const coarse = window.matchMedia("(hover: none), (pointer: coarse)").matches;
+        if (coarse && !link.classList.contains("is-open")) {
+          e.preventDefault();
+          closeNewMemberTips();
+          link.classList.add("is-open");
+        }
+      });
     });
 
     elNewMembers.classList.remove("hidden");
@@ -637,6 +648,13 @@
     elThemeBtn.addEventListener("click", () => {
       const cur = document.documentElement.getAttribute("data-theme") || "dark";
       applyTheme(cur === "dark" ? "light" : "dark");
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".new-member-avatar-link")) closeNewMemberTips();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeNewMemberTips();
     });
 
     elOpenBip.addEventListener("click", openBipModal);
