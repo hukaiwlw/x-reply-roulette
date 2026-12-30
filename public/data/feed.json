@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T10:01:02Z",
-  "total": 120,
+  "updated_at": "2026-12-30T11:01:23Z",
+  "total": 119,
   "items": [
+    {
+      "id": "fdc65edef182",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "Telegram 开源端侧语音模型 TinyASR 登顶 Hugging Face：单包 34 MB 覆盖 75 语种，性能比肩 GB 级模型 Telegram CEO @durov 宣布，团队为自家",
+      "url": "https://x.com/shao__meng/status/2138223849942692114",
+      "published_at": "2026-12-30T10:41:06Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Telegram 开源 TinyASR 语音模型",
+      "reply_hook": "可补充 TinyASR 在不同硬件环境下的延迟对比",
+      "score": 90
+    },
     {
       "id": "f680cfc55f42",
       "source": "x",
@@ -18,19 +33,34 @@
       "score": 90
     },
     {
-      "id": "f13b7bc46851",
+      "id": "7f41f81077e6",
       "source": "x",
-      "author": "@Jerry8erur",
-      "title": "卧槽！！这么猛😱😱😱 硬件工程师和 3D 打印玩家直接原地起飞！！ Google 官方刚在 Antigravity 上架了个核弹级插件，直接把整套工业设计院塞进了 AI 里！！ 刚刚挖到官方狠活 CA",
-      "url": "https://x.com/Jerry8erur/status/2138067012668870781",
-      "published_at": "2026-12-30T00:17:53Z",
+      "author": "@wangdefou",
+      "title": "给 AI 喂 1.28 万亿 token 的网络安全资料，它能学会干嘛？ 学会当黑客。不过是拿了授权、专门帮你找漏洞的那种。 GCSA 刚发了个网络安全大模型叫 MANTA，底子是 DeepSeek。",
+      "url": "https://x.com/wangdefou/status/2138226675754377531",
+      "published_at": "2026-12-30T10:52:20Z",
       "tags": [
         "AI工具",
-        "开源项目"
+        "科研算力"
       ],
-      "summary": "Google 发布 CAD 和 Simulation 插件",
-      "reply_hook": "可补充大型装配体性能测试与传统 CAD 软件对比",
-      "score": 90
+      "summary": "MANTA网络安全大模型",
+      "reply_hook": "可补充MANTA与GPT-6.2 Cyber在不同漏洞场景下的实测对比",
+      "score": 85
+    },
+    {
+      "id": "a5127859b2db",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！🤯🤯🤯 想找副业干的来了❗️❗️ 还在靠普通搜索找海外信息差？GitHub 这套开源狠活 last30days-skill，直接把全网 15+ 顶级社区掀桌子了！！ 做海外副业、追 AI 热点",
+      "url": "https://x.com/Jerry8erur/status/2138219796290482635",
+      "published_at": "2026-12-30T10:25:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "GitHub 开源社交搜索引擎v5.1.2",
+      "reply_hook": "可补充社交搜索引擎在不同社区数据质量上的差异",
+      "score": 85
     },
     {
       "id": "a946b5d65236",
@@ -108,19 +138,49 @@
       "score": 85
     },
     {
-      "id": "e58161aef9b2",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "NVIDIA/warp",
-      "url": "https://github.com/NVIDIA/warp",
-      "published_at": "2026-12-30T00:01:13Z",
+      "id": "e745e0e8d66b",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Wireshark 什么包都拆得开，问题是凌晨两点 ERP 挂着、变更窗口刚关掉，别人甩给你一个三十万个包的 PCAP，你没时间一条条翻。devzeroo 写的 PacketTriage 就是插在这一",
+      "url": "https://x.com/xqliu/status/2138228605037789598",
+      "published_at": "2026-12-30T11:00:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "PacketTriage 解析 PCAP 文件",
+      "reply_hook": "可补充 PacketTriage 在大规模 PCAP 文件中的性能测试",
+      "score": 80
+    },
+    {
+      "id": "849c9d1d394a",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！🥵 Muse 现在连「赛博女友」都能安排上了？！ 有人直接用一个 GitHub 开源项目，把 Muse 改造成了完整的 AI 陪伴系统！ 不只是聊天，还能主动发自拍、发语音，甚至会主动找你互动",
+      "url": "https://x.com/Jerry8erur/status/2138227053614829584",
+      "published_at": "2026-12-30T10:53:50Z",
       "tags": [
         "AI工具",
-        "科研算力"
+        "开源项目"
       ],
-      "summary": "NVIDIA Warp框架实现GPU加速",
-      "reply_hook": "可补充Warp框架在不同GPU型号下的性能对比实测",
-      "score": 85
+      "summary": "Muse变身AI陪伴系统",
+      "reply_hook": "可补充自定义AI陪伴系统在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "a22bcbbbd98a",
+      "source": "x",
+      "author": "@bearliu",
+      "title": "看了三款 AI 产品，一直在问同一个问题：我已经在付 ChatGPT 和 Claude 的钱了，为什么还要用你的？ Wishbar 一句话做出 Mac 菜单栏小组件。我没装，让 Codex 做了同一个",
+      "url": "https://x.com/bearliu/status/2138223053930901567",
+      "published_at": "2026-12-30T10:37:56Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "评测三款AI产品",
+      "reply_hook": "可补充Thanor设计提示词在不同场景下的实测效果",
+      "score": 80
     },
     {
       "id": "eb0e08f74e54",
@@ -195,6 +255,21 @@
       ],
       "summary": "Muse 赛博女友系统搭建完成",
       "reply_hook": "可补充不同粘人度下的用户体验与系统资源占用对比",
+      "score": 80
+    },
+    {
+      "id": "3a3e947a01f1",
+      "source": "x",
+      "author": "@manateelazycat",
+      "title": "HuggingFace 上的 Gemini 都是假的， 我已经帮你们下载了，全是随机生成的字符串 https://t.co/qz9m3uzHWC",
+      "url": "https://x.com/manateelazycat/status/2138197495473983834",
+      "published_at": "2026-12-30T08:56:23Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "HuggingFace Gemini 模型疑似随机生成",
+      "reply_hook": "可补充 Gemini 模型在实际任务中的表现差异实测",
       "score": 80
     },
     {
@@ -1097,199 +1172,47 @@
       "score": 80
     },
     {
-      "id": "b6efa4428f54",
+      "id": "c39d703f27da",
       "source": "x",
-      "author": "@tonychuhai",
-      "title": "Anthropic 偷偷往用户电脑里塞加密扫描模块被抓包。惹众怒。 这家骨子里坏透的公司掌握 AGI 是人类的危险。",
-      "url": "https://x.com/tonychuhai/status/2138075546366193864",
-      "published_at": "2026-12-30T00:51:48Z",
+      "author": "@AlchainHust",
+      "title": "这个视频动效的表达方式好棒，已经丢给agent学习了",
+      "url": "https://x.com/AlchainHust/status/2138224968702058540",
+      "published_at": "2026-12-30T10:45:33Z",
       "tags": [
-        "行业争议",
         "AI工具"
       ],
-      "summary": "Anthropic 公司被抓包偷塞加密扫描模块",
-      "reply_hook": "可补充 Anthropic 公司此举对用户隐私的影响实测",
-      "score": 80
+      "summary": "视频动效表达方式被AI学习",
+      "reply_hook": "可补充agent学习后输出效果与原视频的差异对比",
+      "score": 60
     },
     {
-      "id": "6ddb6fcdfd65",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "卧槽！！🤯🤯🤯 赶紧去薅这波超级大羊毛！！Muse 居然能白嫖 $400 搜索额度！！ 刚刷到一位博主的薅羊毛狠活，立马亲自上号实测——结果居然真成了，钱包一分钱没动！！ 直接看有多变态： 💰 白送 ",
-      "url": "https://x.com/Jerry8erur/status/2138074363832225817",
-      "published_at": "2026-12-30T00:47:06Z",
+      "id": "965f2e280b62",
+      "source": "rss",
+      "author": "swyx .ai",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "published_at": "2026-12-30T10:40:07Z",
       "tags": [
         "AI工具",
         "独立开发"
       ],
-      "summary": "Muse 白嫖 $400 搜索额度",
-      "reply_hook": "可补充 Muse 搜索额度在不同网络环境下的实测延迟",
-      "score": 80
+      "summary": "AI Engineer Europe 2027 大会征稿",
+      "reply_hook": "可补充大会主题与近年AI发展趋势对比",
+      "score": 60
     },
     {
-      "id": "efda86a14076",
-      "source": "x",
-      "author": "@xicilion",
-      "title": "ai 负责规划，并对机器人编程，并处理异常。要是人体做什么动作都要想一遍，大脑早就烧冒烟了。",
-      "url": "https://x.com/xicilion/status/2138073903738290670",
-      "published_at": "2026-12-30T00:45:16Z",
+      "id": "783824bab575",
+      "source": "hn",
+      "author": "hubraumhugo",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://news.ycombinator.com/item?id=51117176",
+      "published_at": "2026-12-30T10:37:45Z",
       "tags": [
-        "AI工具",
-        "独立开发"
+        "行业争议"
       ],
-      "summary": "AI规划机器人编程",
-      "reply_hook": "可补充AI规划在复杂环境下的实测延迟",
-      "score": 80
-    },
-    {
-      "id": "541999bb9200",
-      "source": "x",
-      "author": "@rsalakhu",
-      "title": "@mustafasuleyman published 15 excellent predictions addressing some of the most important questions ",
-      "url": "https://x.com/rsalakhu/status/2138073836813779094",
-      "published_at": "2026-12-30T00:45:00Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "预测引擎对AI领域提问",
-      "reply_hook": "可补充预测准确率与实际结果的实测对比",
-      "score": 80
-    },
-    {
-      "id": "5ba2afb3f919",
-      "source": "x",
-      "author": "@Jackywine",
-      "title": "这么厉害？？？该试试了 最近在研究端侧 tts 和 asr 感觉很有趣，就是还不知道怎么商业化",
-      "url": "https://x.com/Jackywine/status/2138071757944947050",
-      "published_at": "2026-12-30T00:36:45Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "研究端侧TTS和ASR",
-      "reply_hook": "可补充端侧TTS和ASR在不同硬件环境下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "2d50dd3f907b",
-      "source": "x",
-      "author": "@gdb",
-      "title": "build your own soundscape for your virtual world:",
-      "url": "https://x.com/gdb/status/2138065276310896829",
-      "published_at": "2026-12-30T00:10:59Z",
-      "tags": [
-        "独立开发",
-        "开源项目"
-      ],
-      "summary": "构建虚拟世界的音景",
-      "reply_hook": "可补充不同音频引擎在虚拟环境中的性能对比",
-      "score": 80
-    },
-    {
-      "id": "89c956ab1bb3",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "published_at": "2026-12-30T00:01:13Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Agent Sprite Forge 生成 2D 游戏艺术",
-      "reply_hook": "可补充 Agent Sprite Forge 在不同硬件配置下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "9490666391e9",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "published_at": "2026-12-30T00:01:13Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Horizon：AI新闻雷达项目",
-      "reply_hook": "可补充Horizon在不同语言环境下的准确率实测",
-      "score": 80
-    },
-    {
-      "id": "48e2323d9000",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "published_at": "2026-12-30T00:01:13Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Decepticon 自主红队代理",
-      "reply_hook": "可补充 Decepticon 在不同网络环境下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "57ab4b0422e2",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "lusor-ai/lusor",
-      "url": "https://github.com/lusor-ai/lusor",
-      "published_at": "2026-12-30T00:01:13Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "Lusor AI 将代理部署到移动设备",
-      "reply_hook": "可补充不同云环境下部署延迟和成本对比",
-      "score": 80
-    },
-    {
-      "id": "3def475be658",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "published_at": "2026-12-30T00:01:13Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "OpenUI开源项目",
-      "reply_hook": "可补充OpenUI在不同框架下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "7c38bcc0e238",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "published_at": "2026-12-30T00:01:13Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "AI角色参考与合成工作台",
-      "reply_hook": "可补充不同AI模型在角色生成中的差异性实测",
-      "score": 80
-    },
-    {
-      "id": "8898dc1fb352",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "published_at": "2026-12-30T00:01:13Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "开源AI视频编辑器HyperFrames",
-      "reply_hook": "可补充不同AI模型在视频编辑任务中的延迟对比",
-      "score": 80
+      "summary": "网站因安全原因关闭假期",
+      "reply_hook": "可补充不同安全措施对网站性能的影响实测",
+      "score": 60
     },
     {
       "id": "0cf4c4d92b11",
@@ -1392,6 +1315,21 @@
       ],
       "summary": "高学历并非万能",
       "reply_hook": "可补充高学历在不同行业的就业竞争力实测",
+      "score": 60
+    },
+    {
+      "id": "463b106160c9",
+      "source": "hn",
+      "author": "hadiaminiv",
+      "title": "Show HN:Immortal Chess",
+      "url": "https://news.ycombinator.com/item?id=51115721",
+      "published_at": "2026-12-30T07:42:03Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Immortal Chess 开源项目",
+      "reply_hook": "可补充 Immortal Chess 在不同硬件配置下的性能对比",
       "score": 60
     },
     {
@@ -1540,6 +1478,48 @@
       "summary": "Simon Willison 讨论代码编写",
       "reply_hook": "可补充手写代码与 IDE 效率对比实测",
       "score": 60
+    },
+    {
+      "id": "0a7539f39ef9",
+      "source": "x",
+      "author": "@ZaynHao",
+      "title": "看到了一个大为震惊的东西。 https://t.co/ZQ5O20zTJo",
+      "url": "https://x.com/ZaynHao/status/2138228176165941590",
+      "published_at": "2026-12-30T10:58:18Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "震惊的AI发现",
+      "reply_hook": "可补充对比分析其性能与已有模型",
+      "score": 20
+    },
+    {
+      "id": "85bc2d121440",
+      "source": "x",
+      "author": "@AlchainHust",
+      "title": "B站的跨年晚会确实顶... 才发现b站居然在x有号",
+      "url": "https://x.com/AlchainHust/status/2138224423027266021",
+      "published_at": "2026-12-30T10:43:23Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "B站跨年晚会",
+      "reply_hook": "可补充B站跨年晚会的收视率和用户参与度实测",
+      "score": 20
+    },
+    {
+      "id": "4b6a87805dbb",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "今天杭州雾霾，于是没出门遛娃。 这个快要能走路的小孩，我真的是 harness 不住，非要去厨房看妈妈炒菜。 https://t.co/f6C35RS0eU",
+      "url": "https://x.com/tualatrix/status/2138223385092239797",
+      "published_at": "2026-12-30T10:39:15Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "杭州雾霾小孩看妈妈炒菜",
+      "reply_hook": "可补充雾霾天气对儿童活动空间的影响实测",
+      "score": 20
     },
     {
       "id": "8bcb6fd438ff",
