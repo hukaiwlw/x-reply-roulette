@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T06:01:48Z",
-  "total": 111,
+  "updated_at": "2026-12-30T08:01:21Z",
+  "total": 121,
   "items": [
     {
       "id": "f680cfc55f42",
@@ -31,6 +31,21 @@
       "summary": "Google 发布 CAD 和 Simulation 插件",
       "reply_hook": "可补充大型装配体性能测试与传统 CAD 软件对比",
       "score": 90
+    },
+    {
+      "id": "a47b73ca4252",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽❗️❗️ 我他妈终于找到我需要的了！🤯 你是不是也遇到过这种情况：AI 美女图片明明很漂亮，一生成视频就变成塑料脸，动作僵硬、眼神空洞，怎么看都像 CG 假人？ 这次挖到一个专门解决这个问题的开源",
+      "url": "https://x.com/Jerry8erur/status/2138155617638285632",
+      "published_at": "2026-12-30T06:09:58Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "muse-real-person-skill 解决 AI 生成视频真人质感问题",
+      "reply_hook": "可补充真人质感算法在不同硬件环境下的性能对比",
+      "score": 85
     },
     {
       "id": "e0aae653d20d",
@@ -106,6 +121,81 @@
       "summary": "MAGI-2 开源，社区玩转",
       "reply_hook": "可补充 MAGI-2 在低配环境下的性能实测",
       "score": 85
+    },
+    {
+      "id": "d00d272b2b99",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "published_at": "2026-12-30T08:00:40Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agent Reach让AI读懂多平台内容",
+      "reply_hook": "可补充Agent Reach在不同平台下的准确率与延迟对比",
+      "score": 80
+    },
+    {
+      "id": "8b9c66e00bd0",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "published_at": "2026-12-30T08:00:40Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Render Anything Engine：AI渲染引擎",
+      "reply_hook": "可补充不同硬件环境下渲染延迟与质量对比",
+      "score": 80
+    },
+    {
+      "id": "0110eaacb423",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "published_at": "2026-12-30T08:00:40Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "MiniMax Code 开源项目",
+      "reply_hook": "可补充 MiniMax Code 在不同硬件环境下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "e01d89d4eab9",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "桌面右下角那种会跟着你键鼠动的小宠，PawMuse 一次给了 40 款，3D 和 2D 都有，macOS、Windows 和浏览器里都能跑，GitHub 上八百多星。 仓库里配了 47 首 Yamah",
+      "url": "https://x.com/xqliu/status/2138183316209566027",
+      "published_at": "2026-12-30T08:00:02Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "PawMuse 桌面宠物项目",
+      "reply_hook": "可补充小宠物在不同系统环境下的兼容性测试",
+      "score": 80
+    },
+    {
+      "id": "1b6c6804d624",
+      "source": "x",
+      "author": "@ccllccllcl",
+      "title": "AI 配音最浪费钱的一种返工，是两句话之间少停了半拍，你把整条视频重新配了一遍。 我拿 3 个主流多模态模型做了 15 轮音频盲听。不给稿子，不看波形，也不提前告诉它们音频有什么问题。 结论很明确。听",
+      "url": "https://x.com/ccllccllcl/status/2138181991564443785",
+      "published_at": "2026-12-30T07:54:46Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI 配音模型盲听评测",
+      "reply_hook": "可补充不同模型在长视频中的延迟和失败率实测",
+      "score": 80
     },
     {
       "id": "300f592917cf",
@@ -1172,62 +1262,48 @@
       "score": 80
     },
     {
-      "id": "7413416011aa",
-      "source": "rss",
-      "author": "Latent.Space",
-      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-      "url": "https://latent.space/p/dailygram/",
-      "published_at": "2026-12-29T21:57:06Z",
+      "id": "e4e222ebc66e",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "收到了 238 份有效问卷，差不多有 38.7% 的朋友处于失业状态 申明下，这个只是个人统计，不代表任何口径 https://t.co/n77EE1c7g6",
+      "url": "https://x.com/imwsl90/status/2138181395201884262",
+      "published_at": "2026-12-30T07:52:24Z",
+      "tags": [
+        "独立开发",
+        "行业争议"
+      ],
+      "summary": "调查显示38.7%受访者失业",
+      "reply_hook": "可补充失业原因与职业分布实测",
+      "score": 60
+    },
+    {
+      "id": "8ca29cccbc06",
+      "source": "x",
+      "author": "@jesselaunz",
+      "title": "我经常让claude处理我的视频没有任何问题 博主应该没有用过claude in Chrome或者用browser use去访问自己频道的studio",
+      "url": "https://x.com/jesselaunz/status/2138179584944447519",
+      "published_at": "2026-12-30T07:45:13Z",
       "tags": [
         "AI工具",
-        "开源项目"
-      ],
-      "summary": "Deepgram 开源项目实现语音交互",
-      "reply_hook": "可补充语音识别在不同环境下的准确率实测",
-      "score": 80
-    },
-    {
-      "id": "81e160dd4034",
-      "source": "hn",
-      "author": "ex-aws-dude",
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "published_at": "2026-12-29T20:50:58Z",
-      "tags": [
         "独立开发"
       ],
-      "summary": "推荐信息密集书籍",
-      "reply_hook": "可补充不同书籍在不同领域实用性对比",
-      "score": 80
+      "summary": "Claude处理视频无问题",
+      "reply_hook": "可补充Claude在不同浏览器环境下的兼容性测试",
+      "score": 60
     },
     {
-      "id": "1f1acd691f07",
-      "source": "rss",
-      "author": "Simon Willison's Weblog",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "published_at": "2026-12-29T20:24:35Z",
+      "id": "d66afa31ec87",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "刷 X 久了，发现大家有个认知误区 就是 总觉得高学历是“万能的” 其实高学历只能证明这个人读书厉害之外，别的都无法证明 高学历者也要会和普通人一样面临糟糕的就业环境，并没有太多的区别 高学历者能避免",
+      "url": "https://x.com/imwsl90/status/2138179561108197841",
+      "published_at": "2026-12-30T07:45:07Z",
       "tags": [
-        "开源项目",
-        "AI工具"
+        "行业争议"
       ],
-      "summary": "Datasette 生态工具发布 25 天短视频",
-      "reply_hook": "可补充 Datasette 在不同数据集下的性能实测",
-      "score": 80
-    },
-    {
-      "id": "8d67147f55b6",
-      "source": "hn",
-      "author": "craigkerstiens",
-      "title": "How Postgres Gets Developed",
-      "url": "https://news.ycombinator.com/item?id=51109285",
-      "published_at": "2026-12-29T20:16:18Z",
-      "tags": [
-        "开源项目"
-      ],
-      "summary": "Postgres 开发流程",
-      "reply_hook": "可补充开源数据库项目的开发模式比较",
-      "score": 80
+      "summary": "高学历并非万能",
+      "reply_hook": "可补充高学历在不同行业的就业竞争力实测",
+      "score": 60
     },
     {
       "id": "d0bb0cfd866b",
@@ -1271,6 +1347,21 @@
       ],
       "summary": "实测 SenseVoiceSmall",
       "reply_hook": "可补充 SenseVoiceSmall 在不同硬件环境下的性能对比",
+      "score": 60
+    },
+    {
+      "id": "a8cb6b6e91f8",
+      "source": "hn",
+      "author": "nlch",
+      "title": "X sends cease and desist to open-source project XActions",
+      "url": "https://news.ycombinator.com/item?id=51113674",
+      "published_at": "2026-12-30T02:53:44Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "X 向开源项目 XActions 发送停止侵权函",
+      "reply_hook": "可补充开源项目在类似情况下的法律边界实例",
       "score": 60
     },
     {
@@ -1376,19 +1467,75 @@
       "score": 60
     },
     {
-      "id": "da624fc44295",
+      "id": "70b8e6ab6d1e",
       "source": "x",
-      "author": "@himself65",
-      "title": "slash-trade skill v1.4.0 - Small update on 0dte command - Customize news source - Add news on the ta",
-      "url": "https://x.com/himself65/status/2138031020368597406",
-      "published_at": "2026-12-29T21:54:52Z",
+      "author": "@Jerry8erur",
+      "title": "这要有多少的实战经验！！！ 才能复刻到完美至极🥵🥵 双手打字以示清白👇👇 https://t.co/NlQOg4hmuN",
+      "url": "https://x.com/Jerry8erur/status/2138182814285869060",
+      "published_at": "2026-12-30T07:58:03Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "复刻项目需要实战经验",
+      "reply_hook": "可补充项目复刻过程中的技术难点和解决方案",
+      "score": 20
+    },
+    {
+      "id": "c72823baadb9",
+      "source": "x",
+      "author": "@tangjinzhou",
+      "title": "最后一次 reset 了，任务还没结束，200刀的还是不耐用，一天刚好造完等 reset 造火箭(https://t.co/XdgiQooQyh)呢 https://t.co/Q5GzvmGpKf",
+      "url": "https://x.com/tangjinzhou/status/2138181437291651314",
+      "published_at": "2026-12-30T07:52:34Z",
       "tags": [
         "独立开发",
-        "开源项目"
+        "科研算力"
       ],
-      "summary": "slash-trade skill v1.4.0 更新",
-      "reply_hook": "可补充不同新闻源对模型预测准确性的影响",
-      "score": 60
+      "summary": "200刀设备不耐用",
+      "reply_hook": "可补充不同价格设备的耐用性比较",
+      "score": 20
+    },
+    {
+      "id": "5f3bd5668464",
+      "source": "x",
+      "author": "@xiangyuli",
+      "title": "！！！哈哈！！竞品+1 Vibe42 要加油努力啦！",
+      "url": "https://x.com/xiangyuli/status/2138180108561392114",
+      "published_at": "2026-12-30T07:47:18Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Vibe42 面临竞品加剧",
+      "reply_hook": "可补充Vibe42在市场份额和用户满意度方面的变化实测",
+      "score": 20
+    },
+    {
+      "id": "2c85e74f0c4c",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "本来住酒店每次都要拉窗帘，用手机检查红外线🥵🥵🥵 这他妈魔高一尺道高一丈啊！！ 不会被我喝肚子里吧。 真怕兄弟们国产区刷到我🥵🥵🥵 https://t.co/TVypV0Leqd",
+      "url": "https://x.com/Jerry8erur/status/2138174254755782740",
+      "published_at": "2026-12-30T07:24:02Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "酒店红外线检查",
+      "reply_hook": "可补充红外线检查的技术原理和隐私保护措施",
+      "score": 20
+    },
+    {
+      "id": "81576bdf1ff8",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "请佩戴耳机！ 声音开到最大！！！ 请佩戴耳机！ 声音开到最大！！！ 请佩戴耳机！ 声音开到最大！！！ 请佩戴耳机！ 声音开到最大！！！ 请佩戴耳机！ 声音开到最大！！！🥵🥵🥵 https://t.co",
+      "url": "https://x.com/Jerry8erur/status/2138161159731847527",
+      "published_at": "2026-12-30T06:32:00Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "声音实验",
+      "reply_hook": "可补充不同音频设备的响应延迟实测",
+      "score": 20
     },
     {
       "id": "1dfcf0db2067",
@@ -1573,6 +1720,20 @@
       "score": 20
     },
     {
+      "id": "db85cf7c83b1",
+      "source": "x",
+      "author": "@wshuyi",
+      "title": "儿时的梦想也算是实现了吧😂 https://t.co/yAjQP1PqGZ",
+      "url": "https://x.com/wshuyi/status/2138070895797420141",
+      "published_at": "2026-12-30T00:33:19Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "实现儿时梦想",
+      "reply_hook": "可补充实现梦想的技术细节",
+      "score": 20
+    },
+    {
       "id": "b79a684c7302",
       "source": "hn",
       "author": "ndmrs",
@@ -1612,20 +1773,6 @@
       ],
       "summary": "加州男回中国农村老家",
       "reply_hook": "可补充不同身份背景下回乡政策差异",
-      "score": 20
-    },
-    {
-      "id": "2026dfbfef7c",
-      "source": "x",
-      "author": "@rsalakhu",
-      "title": "Interesting.",
-      "url": "https://x.com/rsalakhu/status/2138009397150326866",
-      "published_at": "2026-12-29T20:28:57Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "分享有趣内容",
-      "reply_hook": "可补充具体项目技术细节",
       "score": 20
     },
     {
