@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-29T23:01:26Z",
-  "total": 21,
+  "updated_at": "2026-12-30T00:01:49Z",
+  "total": 34,
   "items": [
+    {
+      "id": "e58161aef9b2",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "published_at": "2026-12-30T00:01:13Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "NVIDIA Warp框架实现GPU加速",
+      "reply_hook": "可补充Warp框架在不同GPU型号下的性能对比实测",
+      "score": 85
+    },
     {
       "id": "cbca44bf800c",
       "source": "x",
@@ -46,6 +61,156 @@
       "summary": "Kanti TTS：开源神经语音合成模型",
       "reply_hook": "可补充小模型在低配环境下的延迟实测",
       "score": 85
+    },
+    {
+      "id": "89c956ab1bb3",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "published_at": "2026-12-30T00:01:13Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agent Sprite Forge 生成 2D 游戏艺术",
+      "reply_hook": "可补充 Agent Sprite Forge 在不同硬件配置下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "9490666391e9",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "published_at": "2026-12-30T00:01:13Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Horizon：AI新闻雷达项目",
+      "reply_hook": "可补充Horizon在不同语言环境下的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "48e2323d9000",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "published_at": "2026-12-30T00:01:13Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Decepticon 自主红队代理",
+      "reply_hook": "可补充 Decepticon 在不同网络环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "57ab4b0422e2",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "published_at": "2026-12-30T00:01:13Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Lusor AI 将代理部署到移动设备",
+      "reply_hook": "可补充不同云环境下部署延迟和成本对比",
+      "score": 80
+    },
+    {
+      "id": "3def475be658",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "published_at": "2026-12-30T00:01:13Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "OpenUI开源项目",
+      "reply_hook": "可补充OpenUI在不同框架下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "7c38bcc0e238",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "published_at": "2026-12-30T00:01:13Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "AI角色参考与合成工作台",
+      "reply_hook": "可补充不同AI模型在角色生成中的差异性实测",
+      "score": 80
+    },
+    {
+      "id": "8898dc1fb352",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "published_at": "2026-12-30T00:01:13Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "开源AI视频编辑器HyperFrames",
+      "reply_hook": "可补充不同AI模型在视频编辑任务中的延迟对比",
+      "score": 80
+    },
+    {
+      "id": "36c2fb886c79",
+      "source": "x",
+      "author": "@yucheng",
+      "title": "@grok explain why this is or is not a form of hard-coding solution",
+      "url": "https://x.com/yucheng/status/2138057292977512941",
+      "published_at": "2026-12-29T23:39:16Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Grok 解释硬编码解决方案",
+      "reply_hook": "可补充 Grok 在特定场景下的实测性能与传统方法对比",
+      "score": 80
+    },
+    {
+      "id": "4f963a057bc2",
+      "source": "x",
+      "author": "@wuyi_ai",
+      "title": "卧槽，海外同行的底裤都快被扒光了……😂 有人把近 3 万条海外爆款短视频，整理成了一个免费的抄作业网站！！！ 🔗 https://t.co/8sBgw6BSU3 → 543 个品牌 → 6,417 位",
+      "url": "https://x.com/wuyi_ai/status/2138056721683849381",
+      "published_at": "2026-12-29T23:37:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "海外短视频数据整理网站",
+      "reply_hook": "可补充AI拆解视频脚本在不同产品上的效果实测",
+      "score": 80
+    },
+    {
+      "id": "c0c794a279e4",
+      "source": "x",
+      "author": "@dotey",
+      "title": "推荐关注翁家翌，在 X 上活跃跟大家这么互动的大神不多。 翁家翌最近提出了一个观点，就是启发式学习（Heuristic Learning，简称 HL），简单来说就是让代码不停的进化，从而能解决很多之前",
+      "url": "https://x.com/dotey/status/2138054552997798119",
+      "published_at": "2026-12-29T23:28:23Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "翁家翌提出启发式学习",
+      "reply_hook": "可补充启发式学习在边缘设备上的实测性能",
+      "score": 80
     },
     {
       "id": "83b004028a1b",
@@ -283,6 +448,34 @@
       "summary": "Muse 提示词大全",
       "reply_hook": "可补充 Muse 在不同场景下的实测效果",
       "score": 60
+    },
+    {
+      "id": "f28d7b9636f2",
+      "source": "x",
+      "author": "@jesselaunz",
+      "title": "我看《复活》是因为《我所认识的太极拳》作者蔡肇祺推荐了6本，我记忆里以为有红楼梦和西游记，结果GPT复核一下没有（截图为他推荐的6本） 如果我来推荐的话，3部道书 1.红楼梦 ---修性 2.西游记 ",
+      "url": "https://x.com/jesselaunz/status/2138058242060378228",
+      "published_at": "2026-12-29T23:43:02Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "蔡肇祺推荐6本书",
+      "reply_hook": "可补充GPT推荐书籍的准确率实测",
+      "score": 20
+    },
+    {
+      "id": "745c4944604b",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "加州男可以回中国农村老家吗？",
+      "url": "https://x.com/imwsl90/status/2138058064133837207",
+      "published_at": "2026-12-29T23:42:20Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "加州男回中国农村老家",
+      "reply_hook": "可补充不同身份背景下回乡政策差异",
+      "score": 20
     },
     {
       "id": "2026dfbfef7c",
