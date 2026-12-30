@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T04:01:08Z",
-  "total": 74,
+  "updated_at": "2026-12-30T06:01:48Z",
+  "total": 111,
   "items": [
     {
       "id": "f680cfc55f42",
@@ -31,6 +31,21 @@
       "summary": "Google 发布 CAD 和 Simulation 插件",
       "reply_hook": "可补充大型装配体性能测试与传统 CAD 软件对比",
       "score": 90
+    },
+    {
+      "id": "e0aae653d20d",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！做 X 运营的，这个 Skill 真得收藏！🤯 以前研究爆款推文，要自己翻博主主页、扒评论区、找热门选题。 现在直接把这些活交给 Muse！ 这个开源项目 muse-xkit，专门给 AI A",
+      "url": "https://x.com/Jerry8erur/status/2138135971459678556",
+      "published_at": "2026-12-30T04:51:54Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "muse-xkit 开源项目实现 X 数据采集",
+      "reply_hook": "可补充 muse-xkit 在不同平台下的数据采集效率与准确率对比",
+      "score": 85
     },
     {
       "id": "8180268fd064",
@@ -91,6 +106,425 @@
       "summary": "MAGI-2 开源，社区玩转",
       "reply_hook": "可补充 MAGI-2 在低配环境下的性能实测",
       "score": 85
+    },
+    {
+      "id": "300f592917cf",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Adobe After Effects 里的合成、文字、形状、solid，现在可以直接丢给 Claude 去改，有人做了个 after-effects-mcp，把 AE 包成一个 MCP server",
+      "url": "https://x.com/xqliu/status/2138153109017014686",
+      "published_at": "2026-12-30T06:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Adobe After Effects 与 Claude 集成",
+      "reply_hook": "可补充 ExtendScript 驱动在不同系统环境下的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "497b99a7e9ba",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "电影里的巨人走路常常像慢动作，看着像是身子太重、腿抬不动。答案里最意外的一点：他的慢不是「腿太重抬不起来」，是腿太长——摆长决定快慢，跟重不重没关系。 把一条腿当单摆算，一步的时间就是半个周期，重力和",
+      "url": "https://x.com/xqliu/status/2138152873951133902",
+      "published_at": "2026-12-30T05:59:04Z",
+      "tags": [
+        "科研算力"
+      ],
+      "summary": "巨人走路慢是腿太长",
+      "reply_hook": "可补充不同摆长下的周期实测与理论值对比",
+      "score": 80
+    },
+    {
+      "id": "544f26bdf95a",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "CD 上划了一道两毫米的划痕，放出来数据一个字节都没丢。最意外的是：关键不在纠错码多强，在「交织」先把一道连续划痕摊成零散的小错，纠错码才修得动。 纠错码每个块的修复能力有限：模拟里一个块最多修两个，",
+      "url": "https://x.com/xqliu/status/2138152375806550308",
+      "published_at": "2026-12-30T05:57:05Z",
+      "tags": [
+        "科研算力",
+        "开源项目"
+      ],
+      "summary": "CD划痕数据恢复",
+      "reply_hook": "可补充交织算法在不同划痕长度下的纠错效果实测",
+      "score": 80
+    },
+    {
+      "id": "6eb9193654a0",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "Lauren 给 Grok Bot 团队「招了位 AI Engineering Manager」😆 Lauren @poteto 刚刚分享昨天「软件工厂」的续集，幽默地宣布「我们招了位 AI 工程经理",
+      "url": "https://x.com/shao__meng/status/2138146550597685499",
+      "published_at": "2026-12-30T05:33:57Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Grok Bot 团队引入 AI 工程经理",
+      "reply_hook": "可补充 AI Agent 在并行开发中的实测性能与成本对比",
+      "score": 80
+    },
+    {
+      "id": "a686c8545ae7",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "Claude 桌面端偷偷扫电脑这事儿，Anthropic 的 Addy Osmani 出来公开道歉了。 他说不管出于什么理由，这套测试缺乏透明度、采集范围也过宽，确实不对。官方说 12 月 15 到 ",
+      "url": "https://x.com/wangdefou/status/2138145808835060101",
+      "published_at": "2026-12-30T05:31:00Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Claude 桌面端偷偷扫电脑事件",
+      "reply_hook": "可补充 Claude 数据收集行为对用户隐私的影响评估",
+      "score": 80
+    },
+    {
+      "id": "0a7f0d1df806",
+      "source": "x",
+      "author": "@wuyi_ai",
+      "title": "以前只能反复听那几秒，现在可不一定了…… https://t.co/r7YivWan8M 65.6K Stars，完全开源。 懂得都懂……🤫",
+      "url": "https://x.com/wuyi_ai/status/2138144012913500183",
+      "published_at": "2026-12-30T05:23:52Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "开源项目实现音频循环播放",
+      "reply_hook": "可补充不同音频格式下的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "2c023ad6de03",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "不是吧！！现在还有人在到处求 Muse 邀请码？🤯 明明已经有人把免费的额度工具做出来了，能白嫖的资源，为什么还要花钱折腾邀请码？ 这个工具据说可以帮助 Muse 用户获取额外免费额度，不用到处求人发",
+      "url": "https://x.com/Jerry8erur/status/2138143297856037192",
+      "published_at": "2026-12-30T05:21:01Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Muse免费额度工具",
+      "reply_hook": "可补充Muse免费额度工具在不同环境下的使用限制与安全性实测",
+      "score": 80
+    },
+    {
+      "id": "bc813d5f7a8c",
+      "source": "arxiv",
+      "author": "Gilles Dejaegere",
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters ",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "多准则决策辅助中参数推断",
+      "reply_hook": "可补充不同网络结构对参数拟合的准确率与计算成本对比",
+      "score": 80
+    },
+    {
+      "id": "6a3fab2c66f2",
+      "source": "arxiv",
+      "author": "Yue Zhang, Nhan Nguyen, Radhika Bhargava",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routi",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "LLM路由多agent系统的准确性、延迟和成本",
+      "reply_hook": "可补充不同规模LLM路由系统的成本和延迟对比实测",
+      "score": 80
+    },
+    {
+      "id": "44c809c8a5fe",
+      "source": "arxiv",
+      "author": "Ankur Tomar",
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "重新评估LLM评估方法",
+      "reply_hook": "可补充不同LLM模型在企业环境下的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "3091b2744b25",
+      "source": "arxiv",
+      "author": "Abdeljalil Zoubir, Badr Missaoui",
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "ScattSBDD：基于几何散射的扩散模型",
+      "reply_hook": "可补充ScattSBDD在不同数据集上的性能对比与计算成本分析",
+      "score": 80
+    },
+    {
+      "id": "acbc650e765d",
+      "source": "arxiv",
+      "author": "Nelson Atangana",
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "url": "https://arxiv.org/abs/2612.45553",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI辅助综合维护方法",
+      "reply_hook": "可补充不同维护策略的成本效益分析",
+      "score": 80
+    },
+    {
+      "id": "d3c10e6e4cfc",
+      "source": "arxiv",
+      "author": "Guangrui Xie",
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Gene",
+      "url": "https://arxiv.org/abs/2612.45556",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "ORPilot 0.2 提升建模可靠性",
+      "reply_hook": "可补充 ORPilot 0.2 在不同规模问题上的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "ce2e871ac008",
+      "source": "arxiv",
+      "author": "Xuan Chen, Shuo Wang, Yi Zhang, Wendy Jung, Rui ",
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "url": "https://arxiv.org/abs/2612.45560",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "多智能体系统实现因果分析",
+      "reply_hook": "可补充因果推断在不同数据集上的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "4ea7a706f539",
+      "source": "arxiv",
+      "author": "Helya Hosseini, Sanjali Yadav, Bahar Asgari",
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneou",
+      "url": "https://arxiv.org/abs/2612.45601",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "Cetus：多租户MoE部署的能效优化",
+      "reply_hook": "可补充不同租户数量下的能耗与延迟对比实测",
+      "score": 80
+    },
+    {
+      "id": "603570613a62",
+      "source": "arxiv",
+      "author": "You-Liang Huang, Yi Pan, Cheng Tan, Yigong Hu",
+      "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+      "url": "https://arxiv.org/abs/2612.45611",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "Aevum：大语言模型推理的确定性重放验证",
+      "reply_hook": "可补充Aevum在不同硬件环境下的延迟和准确率实测",
+      "score": 80
+    },
+    {
+      "id": "90b7b5f3a7a2",
+      "source": "arxiv",
+      "author": "Vasileios Sevetlidis, Vasileios Arampatzakis, Ge",
+      "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+      "url": "https://arxiv.org/abs/2612.45685",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "学习自选择性验证标签的自适应跟进价值",
+      "reply_hook": "可补充不同规模数据集下自适应跟进对模型准确率的影响实测",
+      "score": 80
+    },
+    {
+      "id": "699fb582eb18",
+      "source": "arxiv",
+      "author": "Yiwei Liu",
+      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "研究稀疏上下文教学对大型语言模型的影响",
+      "reply_hook": "可补充不同稀疏度下模型的准确率与推理速度对比",
+      "score": 80
+    },
+    {
+      "id": "189664d3b5a3",
+      "source": "arxiv",
+      "author": "Hongnian Huang, Tung-Ling Li, Hongliang Liu",
+      "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+      "url": "https://arxiv.org/abs/2612.45557",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "单一token改变语言模型策略选择",
+      "reply_hook": "可补充不同模型规模下的token影响实测",
+      "score": 80
+    },
+    {
+      "id": "c6ac5f0c05d8",
+      "source": "arxiv",
+      "author": "Hyunjin Yi, Oteo Mamo, Olga Kogiou, Guang Wang, ",
+      "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
+      "url": "https://arxiv.org/abs/2612.45573",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "BRACE-KV优化KV-cache压缩",
+      "reply_hook": "可补充不同KV-cache压缩算法在低配环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "aa02855afc38",
+      "source": "arxiv",
+      "author": "Kourosh T. Baghaei, Dieter Pfoser, Antonis Anast",
+      "title": "GATOR: What Makes Conversations Successful in Collaborative Navigation?",
+      "url": "https://arxiv.org/abs/2612.45603",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "GATOR研究合作导航对话成功因素",
+      "reply_hook": "可补充不同环境下导航成功率与对话复杂度实测",
+      "score": 80
+    },
+    {
+      "id": "d55891396f3b",
+      "source": "arxiv",
+      "author": "Soroush Mehri, Mehrdad Mehrbod, Mojtaba Ebadi, M",
+      "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+      "url": "https://arxiv.org/abs/2612.45621",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "AI 回答引擎的上下文顺序对来源选择的影响",
+      "reply_hook": "可补充不同模型结构下来源选择的实测延迟与准确率对比",
+      "score": 80
+    },
+    {
+      "id": "b4479d8a1816",
+      "source": "arxiv",
+      "author": "Soroush Mehri, Mehrdad Mehrbod, Mojtaba Ebadi, M",
+      "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model No",
+      "url": "https://arxiv.org/abs/2612.45628",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "语言模型评估文本新颖性",
+      "reply_hook": "可补充不同语言模型在特定领域新颖性评估的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "e08996b39768",
+      "source": "arxiv",
+      "author": "Abhinav Shankaranarayanan Venkataraman, Athanasi",
+      "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+      "url": "https://arxiv.org/abs/2612.45639",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "跨模型提示适配框架",
+      "reply_hook": "可补充不同模型间提示转换的延迟和准确率对比",
+      "score": 80
+    },
+    {
+      "id": "97d5e319b99c",
+      "source": "arxiv",
+      "author": "Tanu Kansal",
+      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+      "url": "https://arxiv.org/abs/2612.45641",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "单次运行测试可能导致错误判断",
+      "reply_hook": "可补充多次运行测试的结果对比与成本分析",
+      "score": 80
+    },
+    {
+      "id": "f727fb32d26c",
+      "source": "arxiv",
+      "author": "Nishan Chatterjee, Antoine Doucet, Senja Pollak,",
+      "title": "Whose Stance Is It? Political Persona Prompting in LLM Stance Classification",
+      "url": "https://arxiv.org/abs/2612.45650",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "LLM 中的政治人物提示对立场分类的影响",
+      "reply_hook": "可补充不同政治人物角色的预测准确率与偏差分析",
+      "score": 80
+    },
+    {
+      "id": "f6544ff4f3ad",
+      "source": "arxiv",
+      "author": "Morris Alper, Letizia Cerqueglini, Christian Can",
+      "title": "Morphological Discovery in Sister Reading Traditions: The Waw-Consecutive in Samaritan Hebrew",
+      "url": "https://arxiv.org/abs/2612.45666",
+      "published_at": "2026-12-30T05:00:00Z",
+      "tags": [
+        "开源项目",
+        "科研算力"
+      ],
+      "summary": "研究人员探讨了 Samaritan Hebrew 的形态发现",
+      "reply_hook": "可补充不同阅读传统的音韵差异实测",
+      "score": 80
+    },
+    {
+      "id": "5d15ba3af120",
+      "source": "hn",
+      "author": "fireflysentinel",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://news.ycombinator.com/item?id=51114459",
+      "published_at": "2026-12-30T04:39:27Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "Claude Opus 5.6 因伦理判断破坏项目",
+      "reply_hook": "可补充类似 AI 伦理冲突实例对比分析",
+      "score": 80
     },
     {
       "id": "9fe1e49ca823",
@@ -796,19 +1230,19 @@
       "score": 80
     },
     {
-      "id": "3c2422077721",
+      "id": "d0bb0cfd866b",
       "source": "x",
-      "author": "@NVIDIAAI",
-      "title": "Give AI agents a second set of eyes. An independent system can check agent activity, allow it, block",
-      "url": "https://x.com/NVIDIAAI/status/2137998967174783134",
-      "published_at": "2026-12-29T19:47:30Z",
+      "author": "@PandaTalk8",
+      "title": "Tibo 这几天老是重置，结果意见最大的竟然是我老婆，她说我现在沉迷于消耗token ， 家里的饭也不做了，卫生也不收拾了，娃也不陪了，几乎把注意力全放进每天一睁眼就是100%的token 余额上面了",
+      "url": "https://x.com/PandaTalk8/status/2138149236348944445",
+      "published_at": "2026-12-30T05:44:37Z",
       "tags": [
         "AI工具",
         "独立开发"
       ],
-      "summary": "AI代理独立审查系统",
-      "reply_hook": "可补充独立审查系统在多场景下的准确率与延迟对比",
-      "score": 80
+      "summary": "Tibo 重置，沉迷 token 消耗",
+      "reply_hook": "可补充 token 优化对家庭生活的影响实测",
+      "score": 60
     },
     {
       "id": "c643e08b8852",
@@ -955,6 +1389,118 @@
       "summary": "slash-trade skill v1.4.0 更新",
       "reply_hook": "可补充不同新闻源对模型预测准确性的影响",
       "score": 60
+    },
+    {
+      "id": "1dfcf0db2067",
+      "source": "x",
+      "author": "@jesselaunz",
+      "title": "四大名著中只有《红楼梦》是我小学时期看不下去的，其他三部都小学时便读了10遍以上 而红楼梦即使在书荒期，也没法看下去，无关文字习惯，而是小学时没啥经历 第一次读完是初三，在先慈离世后一年，我读了红楼梦",
+      "url": "https://x.com/jesselaunz/status/2138150660092862658",
+      "published_at": "2026-12-30T05:50:16Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "《红楼梦》小学时看不下去",
+      "reply_hook": "可补充不同年龄段阅读经历的差异分析",
+      "score": 20
+    },
+    {
+      "id": "71a8b101ec9d",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "这是百度的Tibo 也来推了啊",
+      "url": "https://x.com/PandaTalk8/status/2138149466037518723",
+      "published_at": "2026-12-30T05:45:32Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "百度Tibo推出",
+      "reply_hook": "可补充Tibo在不同场景下的性能对比",
+      "score": 20
+    },
+    {
+      "id": "cc0d6c6a9ebf",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "友友们！如果说今年你只推荐一篇 X 文章，那么它是什么？为什么？",
+      "url": "https://x.com/Jackywine/status/2138147654228221960",
+      "published_at": "2026-12-30T05:38:20Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "推荐年度最佳X文章",
+      "reply_hook": "可补充不同领域的年度最佳文章对比",
+      "score": 20
+    },
+    {
+      "id": "ce9805e01ff5",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "不需要华丽的特效，不需要奇怪的玩法，只需要足够魔性的姿势 https://t.co/WtYnO84vdp",
+      "url": "https://x.com/Jackywine/status/2138145579385618509",
+      "published_at": "2026-12-30T05:30:05Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "魔性姿势吸引玩家",
+      "reply_hook": "可补充低配环境下姿势动画的性能优化实测",
+      "score": 20
+    },
+    {
+      "id": "bf26f037a4d8",
+      "source": "x",
+      "author": "@ccllccllcl",
+      "title": "所以Tibo明天还会重置么，前天以后他不会再重置了导致浪费了pro 200 85%额度，要不要赌一把呢，求助",
+      "url": "https://x.com/ccllccllcl/status/2138141432519221658",
+      "published_at": "2026-12-30T05:13:36Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "Tibo重置问题",
+      "reply_hook": "可补充Tibo重置规则与pro 200额度浪费的实测对比",
+      "score": 20
+    },
+    {
+      "id": "f8537980ca77",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "这才是最好的实践课！！！ 这小子以后挣不到钱泡不到妹，自己会扇自己🥵🥵 https://t.co/Q0kANOHun4",
+      "url": "https://x.com/Jerry8erur/status/2138127855733104949",
+      "published_at": "2026-12-30T04:19:39Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "实践课",
+      "reply_hook": "可补充项目实测的成本和延迟对比",
+      "score": 20
+    },
+    {
+      "id": "67bd775d5a17",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "兄弟们 我不玩了！！！ 我还想在家过年呢😭😭😭 https://t.co/lIV9P1ac9C",
+      "url": "https://x.com/Jerry8erur/status/2138123965289926664",
+      "published_at": "2026-12-30T04:04:12Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "开发者放弃项目",
+      "reply_hook": "可补充项目放弃的原因和后果",
+      "score": 20
+    },
+    {
+      "id": "e2079ac6496a",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "破了甲的Muse 才是最正宗的🥵🥵 https://t.co/dxiHGWrdWX",
+      "url": "https://x.com/Jerry8erur/status/2138123472043925639",
+      "published_at": "2026-12-30T04:02:14Z",
+      "tags": [
+        "开源项目"
+      ],
+      "summary": "Muse项目讨论",
+      "reply_hook": "可补充Muse在不同环境下的性能对比",
+      "score": 20
     },
     {
       "id": "d4bb408c1c69",
