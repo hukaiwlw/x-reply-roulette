@@ -76,6 +76,10 @@
           <button class="tag-btn" data-tag="独立开发" type="button">独立开发</button>
           <button class="tag-btn" data-tag="开源项目" type="button">开源项目</button>
           <button class="tag-btn" data-tag="行业争议" type="button">行业争议</button>
+          <div id="new-members" class="new-members-stack hidden" aria-label="最新入池博主">
+            <span class="new-members-label">🆕 新入池</span>
+            <div id="new-members-list" class="new-members-avatars"></div>
+          </div>
         </div>
 
         <label class="x-toggle">
@@ -93,15 +97,6 @@
 
         <div id="list-container" class="list-wrap hidden"></div>
       </main>
-
-      <!-- 最新入池博主：仅展示 seeds.json 中人工维护的 new_members，不影响抓取 -->
-      <section id="new-members" class="new-members hidden" aria-label="最新入池博主">
-        <div class="new-members-head">
-          <h2>🆕 最新入池博主</h2>
-          <p>在评论区自荐或提 Issue，审核后入池</p>
-        </div>
-        <div id="new-members-list" class="new-members-list"></div>
-      </section>
 
       <!-- 社区众包共建卡片（提升 Issue / PR / Star 转化） -->
       <section class="community-banner" aria-label="社区推荐与共建">

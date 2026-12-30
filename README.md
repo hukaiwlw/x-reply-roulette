@@ -44,7 +44,7 @@ cd public && python3 -m http.server 8080
 浏览器打开 `http://localhost:8080`。
 
 ### 4. 新增「最新入池博主」
-页面底部「🆕 最新入池博主」只做展示，**不会**改变抓取名单，也不需要新的 API / 密钥。
+分类筛选条上的「🆕 新入池」头像组只做展示，**不会**改变抓取名单，也不需要新的 API / 密钥。
 
 在 `seeds.json` 的 `new_members` 数组里追加一条即可：
 
@@ -63,7 +63,7 @@ cd public && python3 -m http.server 8080
 - `joined_at`：入池日期，格式 `YYYY-MM-DD`
 - `note` / `recommended_by`：可选
 
-页面最多展示按日期排序的 **3** 位最新入池博主。改完后运行下面任一命令，把名单同步到静态页：
+页面在筛选条右侧展示按日期排序的最多 **3** 位最新入池博主头像；超过 3 位时显示 `+N`。改完后运行下面任一命令，把名单同步到静态页：
 
 ```bash
 # 只同步展示名单，不抓取、不改 feed.json
@@ -73,7 +73,7 @@ python3 scripts/fetch_and_enrich.py --sync-members
 python3 scripts/fetch_and_enrich.py
 ```
 
-数组为空时，该区块会自动隐藏。
+数组为空时，该头像组会自动隐藏。
 
 ---
 
