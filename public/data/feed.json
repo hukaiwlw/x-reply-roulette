@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T02:01:17Z",
-  "total": 48,
+  "updated_at": "2026-12-30T03:01:40Z",
+  "total": 62,
   "items": [
+    {
+      "id": "f680cfc55f42",
+      "source": "x",
+      "author": "@wuyi_ai",
+      "title": "这玩意儿千万别让老板看到…… 😂 不然他真敢把公司裁成一人公司！！！ 字节跳动直接把一整支 AI 团队给开源了，GitHub 已经狂揽 87.4K Stars！ 项目叫 DeerFlow，你只管提需求",
+      "url": "https://x.com/wuyi_ai/status/2138093464047042936",
+      "published_at": "2026-12-30T02:03:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "字节跳动开源AI团队DeerFlow",
+      "reply_hook": "可补充DeerFlow在低配环境下的任务拆解效率实测",
+      "score": 90
+    },
     {
       "id": "f13b7bc46851",
       "source": "x",
@@ -61,6 +76,141 @@
       "summary": "MAGI-2 开源，社区玩转",
       "reply_hook": "可补充 MAGI-2 在低配环境下的性能实测",
       "score": 85
+    },
+    {
+      "id": "2ab2f81e2cf2",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "本地跑模型的话，Mistral 24B 和 Gemma 12B 这个档位以前基本就是能用的下限，现在 Marlin-4B 用 2.6 GB 权重、115 tok/s 的解码速度把 Devstral S",
+      "url": "https://x.com/xqliu/status/2138107809363382734",
+      "published_at": "2026-12-30T03:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Marlin-4B 模型仅 4B 参数",
+      "reply_hook": "可补充 Marlin-4B 在低配环境下的实测性能",
+      "score": 80
+    },
+    {
+      "id": "78e1bedea15b",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "还在用muse只是聊聊天嘛！！ 角色卡 1000、姿势 1439、服装 3224、人像 1499 千万别选泳池派对🥵🥵🥵 直接原话复制给muse 给我搭一个 Muse 生图空间「姿势搭配合成台」： 1",
+      "url": "https://x.com/Jerry8erur/status/2138106126189158876",
+      "published_at": "2026-12-30T02:53:19Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Muse生图空间搭建",
+      "reply_hook": "可补充Muse生成图像在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "b2d244cddd42",
+      "source": "x",
+      "author": "@vista8",
+      "title": "这三天抽了 6 包烟，每天睡不到 6 个小时！ 终于把 AllinOne 阅读软件 Sip 所有端都开发好了，虽都很粗糙。 列出来我都震惊： iPhone / iPad / Mac / Windows",
+      "url": "https://x.com/vista8/status/2138106016579682753",
+      "published_at": "2026-12-30T02:52:53Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "开发完成AllinOne阅读软件Sip",
+      "reply_hook": "可补充不同端对比测试结果与开发难度",
+      "score": 80
+    },
+    {
+      "id": "677072b70fbe",
+      "source": "hn",
+      "author": "graylien",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://news.ycombinator.com/item?id=51113632",
+      "published_at": "2026-12-30T02:47:06Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "AI音乐艺术家失去68%听众",
+      "reply_hook": "可补充AI音乐算法对听众忠诚度的影响分析",
+      "score": 80
+    },
+    {
+      "id": "3cb6b569b159",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "Devin 团队的一位成员，给 2027 年的 AI 编程画了张\"组织架构图\"。🌳 人在最上面，下面是一层层 Agent：上级拆任务派给下级，下级还能接着往下派。每个 Agent 可以用不同的模型、跑",
+      "url": "https://x.com/FinanceYF5/status/2138104457678512402",
+      "published_at": "2026-12-30T02:46:41Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Devin团队AI编程组织架构图",
+      "reply_hook": "可补充多Agent协同工作的实测性能与成本对比",
+      "score": 80
+    },
+    {
+      "id": "4e5ff0880a29",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "很多哥们问，怎么在给Muse搭建一个私人衣橱🥵🥵 话不多说直接展示，原话发给你的muse即可❗️ 给我搭一套内置在 Muse 的换装空间： 1️⃣ 接入参考库 MCP：端点 https://t.co/",
+      "url": "https://x.com/Jerry8erur/status/2138099828827533695",
+      "published_at": "2026-12-30T02:28:17Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Muse搭建私人衣橱空间",
+      "reply_hook": "可补充不同模型在Muse私人衣橱中的生成延迟和成功率对比",
+      "score": 80
+    },
+    {
+      "id": "43f7c994abc0",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "坏了！ 有人在muse上养小老婆了🤯🤯 14022 张姿势、服装、人像素材全部免费开放，Muse 接上这个 MCP，连提示词都不用自己写了！ 想要什么姿势、穿什么衣服，直接开口，AI 自己找素材、搭配",
+      "url": "https://x.com/Jerry8erur/status/2138093650978521134",
+      "published_at": "2026-12-30T02:03:44Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Muse 上免费开放 14022 张姿势、服装、人像素材",
+      "reply_hook": "可补充小模型结构化输出在低配环境下的失败率与延迟实测",
+      "score": 80
+    },
+    {
+      "id": "a59838737271",
+      "source": "x",
+      "author": "@StanfordHAI",
+      "title": "Most-read of 2026: Applying to many jobs may mean facing the same AI screener. In 4M applications, B",
+      "url": "https://x.com/StanfordHAI/status/2138092962944827649",
+      "published_at": "2026-12-30T02:01:00Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "AI招聘筛选器可能存在偏见",
+      "reply_hook": "可补充不同AI模型在多样化招聘场景下的推荐公平性实测",
+      "score": 80
+    },
+    {
+      "id": "84d3c944d6fb",
+      "source": "hn",
+      "author": "virtualkyrie",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "url": "https://news.ycombinator.com/item?id=51113247",
+      "published_at": "2026-12-30T02:00:08Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "VG语言支持CPU和GPU异构并行",
+      "reply_hook": "可补充VG语言在大规模数据集上的性能对比实测",
+      "score": 80
     },
     {
       "id": "970657481189",
@@ -511,19 +661,48 @@
       "score": 80
     },
     {
-      "id": "c1761349393f",
-      "source": "hn",
-      "author": "freelaptops",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://news.ycombinator.com/item?id=51106023",
-      "published_at": "2026-12-29T16:30:26Z",
+      "id": "1b062e2125e3",
+      "source": "x",
+      "author": "@xicilion",
+      "title": "实测了一下，还是打算继续用 SenseVoiceSmall。 https://t.co/Qx2P6xTZXS",
+      "url": "https://x.com/xicilion/status/2138106681376874618",
+      "published_at": "2026-12-30T02:55:31Z",
       "tags": [
         "AI工具",
+        "独立开发"
+      ],
+      "summary": "实测 SenseVoiceSmall",
+      "reply_hook": "可补充 SenseVoiceSmall 在不同硬件环境下的性能对比",
+      "score": 60
+    },
+    {
+      "id": "e94d0fa00037",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "Eric S Raymond 现在快 80 了吧 ？ 当年读过《大教堂与市集》",
+      "url": "https://x.com/imwsl90/status/2138103831817077120",
+      "published_at": "2026-12-30T02:44:12Z",
+      "tags": [
         "开源项目"
       ],
-      "summary": "从零开始构建语言模型",
-      "reply_hook": "可补充小模型训练成本与大模型的对比实测",
-      "score": 80
+      "summary": "Eric S Raymond 80 岁，《大教堂与市集》",
+      "reply_hook": "可补充开源项目对软件开发的影响实例",
+      "score": 60
+    },
+    {
+      "id": "4badbf6ef2db",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "现在是大迷茫时代 干什么都觉得没前途 学什么都觉得会过时 可时间在一天天消耗",
+      "url": "https://x.com/imwsl90/status/2138102710759297234",
+      "published_at": "2026-12-30T02:39:44Z",
+      "tags": [
+        "独立开发",
+        "行业争议"
+      ],
+      "summary": "大迷茫时代的职业选择困境",
+      "reply_hook": "可补充新兴技术的学习曲线与就业市场需求对比",
+      "score": 60
     },
     {
       "id": "5b4f30a7c1e2",
@@ -612,6 +791,20 @@
       "summary": "slash-trade skill v1.4.0 更新",
       "reply_hook": "可补充不同新闻源对模型预测准确性的影响",
       "score": 60
+    },
+    {
+      "id": "c6649c029f43",
+      "source": "x",
+      "author": "@xiangyuli",
+      "title": "我去！！ 谢谢哥哥推荐！！！ 欢迎大家使用呀！",
+      "url": "https://x.com/xiangyuli/status/2138105846576140315",
+      "published_at": "2026-12-30T02:52:12Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "推荐工具",
+      "reply_hook": "可补充推荐工具的性能对比",
+      "score": 20
     },
     {
       "id": "e3587323ee7e",
@@ -710,6 +903,20 @@
       "summary": "分享有趣内容",
       "reply_hook": "可补充具体项目技术细节",
       "score": 20
+    },
+    {
+      "id": "a2e5f95bd5c8",
+      "source": "x",
+      "author": "@xbanboo",
+      "title": "把院子里最后一块空地打理出来种个小草坪，明年推友们来大理可以到我这边办公停留了。明年好好养养这个院子，带我儿子做做生意😅 https://t.co/zmvnXzpoMu",
+      "url": "https://x.com/xbanboo/status/2138104471591010549",
+      "published_at": "2026-12-30T02:46:44Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "个人打理院子",
+      "reply_hook": "可补充院子维护成本与时间投入实测",
+      "score": 10
     }
   ]
 }
