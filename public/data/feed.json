@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T01:00:44Z",
-  "total": 40,
+  "updated_at": "2026-12-30T02:01:17Z",
+  "total": 48,
   "items": [
     {
       "id": "f13b7bc46851",
@@ -16,6 +16,21 @@
       "summary": "Google 发布 CAD 和 Simulation 插件",
       "reply_hook": "可补充大型装配体性能测试与传统 CAD 软件对比",
       "score": 90
+    },
+    {
+      "id": "31f61153a6dc",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Android Studio 那个模拟器打开一个笔记应用要吃将近 3GB 内存，有人在 Tinydroid 里跑同一个应用只用了 6MB。项目叫 tinydroid，整个 Android 环境加起来 ",
+      "url": "https://x.com/xqliu/status/2138092714772377947",
+      "published_at": "2026-12-30T02:00:01Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Tinydroid 运行 Android 应用仅需 6MB 内存",
+      "reply_hook": "可补充 Tinydroid 与 Android Studio 模拟器在不同应用下的内存占用对比",
+      "score": 85
     },
     {
       "id": "e58161aef9b2",
@@ -48,19 +63,109 @@
       "score": 85
     },
     {
-      "id": "ba1488b8e819",
-      "source": "hn",
-      "author": "CostasSarantino",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://news.ycombinator.com/item?id=51105330",
-      "published_at": "2026-12-29T15:45:09Z",
+      "id": "970657481189",
+      "source": "x",
+      "author": "@cellinlab",
+      "title": "今天不同平台有不同的基本信息单位。 Twitter 的基本单位是 Post。 微信的基本单位是 Message。 抖音的基本单位是 Video。 GitHub 的基本单位之一是 Repository。",
+      "url": "https://x.com/cellinlab/status/2138092720392450413",
+      "published_at": "2026-12-30T02:00:03Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "A2A 社交网络的基本单位可能是 Intent",
+      "reply_hook": "可补充 Intent 在不同社交场景下的实测应用与效果对比",
+      "score": 80
+    },
+    {
+      "id": "9109c8fe4d66",
+      "source": "x",
+      "author": "@xiaohu",
+      "title": "Google 称 ：Gemini 测试环境遭入侵 攻击者借员工凭证漏洞，拷走 Hydrogen 和 Carbon 模型代码 🤣 Google 没有说明模型权重是否被盗，也没否认！情况不太明了... h",
+      "url": "https://x.com/xiaohu/status/2138092235250122864",
+      "published_at": "2026-12-30T01:58:07Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Google Gemini 测试环境遭入侵",
+      "reply_hook": "可补充 Hydrogen 和 Carbon 模型代码泄露对 AI 安全的影响实测",
+      "score": 80
+    },
+    {
+      "id": "4f5c16ae08a5",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "养了半年的 Muse，一夜之间失忆是什么体验？😭 兄弟们，赶紧给 Muse 做个备份！不然哪天它突然失忆，你几个月的心血可能全部白费🤯 GitHub 上发现一个开源项目 Muse Backup Kit",
+      "url": "https://x.com/Jerry8erur/status/2138089648891056158",
+      "published_at": "2026-12-30T01:47:50Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Muse 失忆体验，开源备份工具",
+      "reply_hook": "可补充 Muse 备份恢复在不同环境下的成功率实测",
+      "score": 80
+    },
+    {
+      "id": "acdfc1288ff7",
+      "source": "x",
+      "author": "@xicilion",
+      "title": "NeuTTS 太棒了，纯 cpu 下生成速度都很快，还支持学习音色。不过我看了一下没有好的 npm 包，于是就发了一个。欢迎 pr，不限 ai。 https://t.co/II3dfuAaez",
+      "url": "https://x.com/xicilion/status/2138088682028462551",
+      "published_at": "2026-12-30T01:44:00Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "Marlin-4B 模型超越 Mistral 24B 和 Gemma 12B",
-      "reply_hook": "可补充 Marlin-4B 在不同硬件上的性能对比实测",
-      "score": 85
+      "summary": "NeuTTS 生成速度快，支持学习音色",
+      "reply_hook": "可补充 NeuTTS 在不同 CPU 架构下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "808354aedcca",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！🤯🤯🤯 谷歌这波操作直接掀桌子了！！ 网页版要开 Ultra 才给用的 Gemini Carbon，换个入口登录，Pro 会员直接白嫖——还顺手白送隔壁两款 Claude 顶流模型！！ 开了 ",
+      "url": "https://x.com/Jerry8erur/status/2138084853534834790",
+      "published_at": "2026-12-30T01:28:47Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "谷歌AI Pro会员可白嫖Gemini Carbon和Claude模型",
+      "reply_hook": "可补充不同入口登录对模型性能的影响实测",
+      "score": 80
+    },
+    {
+      "id": "1651f3127d97",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "published_at": "2026-12-30T01:28:11Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "使用OpenAI的Skydive实现语音控制3D打印",
+      "reply_hook": "可补充Skydive在不同硬件环境下的延迟实测",
+      "score": 80
+    },
+    {
+      "id": "3935416eb397",
+      "source": "hn",
+      "author": "ykgoon",
+      "title": "ChatGPT is not your friend",
+      "url": "https://news.ycombinator.com/item?id=51112813",
+      "published_at": "2026-12-30T01:09:28Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "ChatGPT 不是你的朋友",
+      "reply_hook": "可补充 ChatGPT 在特定场景下的伦理边界实测",
+      "score": 80
     },
     {
       "id": "b6efa4428f54",
@@ -421,49 +526,63 @@
       "score": 80
     },
     {
-      "id": "a2a1b4eb5669",
-      "source": "github",
-      "author": "Pamela Fox",
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "published_at": "2026-12-29T16:00:00Z",
+      "id": "5b4f30a7c1e2",
+      "source": "x",
+      "author": "@vikingmute",
+      "title": "Grok4.8 是不是最难产的模型 狼来了喊了多少遍了 每天都说要发布了 翘首期盼半天 最后啥都没有 我是在乎我那个年付的 cursor pro+ plan 已经搁灰太久了 4.7 现在几乎啥创意相关",
+      "url": "https://x.com/vikingmute/status/2138092012553605472",
+      "published_at": "2026-12-30T01:57:14Z",
       "tags": [
         "AI工具",
-        "科研算力"
+        "独立开发"
       ],
-      "summary": "bcrypt 创始人谈安全",
-      "reply_hook": "可补充 bcrypt 在不同环境下的安全性能实测",
-      "score": 80
+      "summary": "Grok4.8发布延迟",
+      "reply_hook": "可补充Grok4.7与4.8在创意任务上的性能差异实测",
+      "score": 60
     },
     {
-      "id": "48e01467d680",
-      "source": "hn",
-      "author": "isoprophlex",
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-      "url": "https://news.ycombinator.com/item?id=51104907",
-      "published_at": "2026-12-29T15:18:47Z",
+      "id": "8ca3ae50427c",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "乐天卡实体卡/esim - 海外网站接码 - 已验证主流几十个网站的短信接码 (ChatGPT/Whatsapp/Google/Apple/Telegram/Line/Ana Pay...) - 实体",
+      "url": "https://x.com/imwsl90/status/2138090939721949289",
+      "published_at": "2026-12-30T01:52:58Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "乐天卡实体卡/esim支持海外网站接码",
+      "reply_hook": "可补充不同地区esim卡的兼容性和延迟对比",
+      "score": 60
+    },
+    {
+      "id": "608e6a876519",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "看好了，机甲是这样用的 环太平洋和变形金刚用 AI 联动了 https://t.co/PN1maHjmwb",
+      "url": "https://x.com/Jackywine/status/2138090156796395884",
+      "published_at": "2026-12-30T01:49:51Z",
       "tags": [
         "AI工具",
-        "行业争议"
+        "开源项目"
       ],
-      "summary": "Glistening Summit Claude指纹识别",
-      "reply_hook": "可补充Claude指纹识别对隐私的影响实测",
-      "score": 80
+      "summary": "机甲AI联动",
+      "reply_hook": "可补充AI联动在不同场景下的性能对比",
+      "score": 60
     },
     {
-      "id": "7b54f449db29",
-      "source": "hn",
-      "author": "JohnLeitch",
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://news.ycombinator.com/item?id=51104864",
-      "published_at": "2026-12-29T15:16:26Z",
+      "id": "01bbc1661e75",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "published_at": "2026-12-30T01:19:23Z",
       "tags": [
-        "开源项目",
-        "AI工具"
+        "独立开发"
       ],
-      "summary": "Windows 3.1 移植到 WebAssembly",
-      "reply_hook": "可补充移植后性能与原生环境的对比实测",
-      "score": 80
+      "summary": "Simon Willison 讨论代码编写",
+      "reply_hook": "可补充手写代码与 IDE 效率对比实测",
+      "score": 60
     },
     {
       "id": "20d01fa49108",
@@ -495,19 +614,18 @@
       "score": 60
     },
     {
-      "id": "7b37caba23cb",
+      "id": "e3587323ee7e",
       "source": "x",
-      "author": "@Jerry8erur",
-      "title": "Muse 提示词大全！！ 没破甲的先别冲🥵🥵🥵 https://t.co/Rzll25Sdvw",
-      "url": "https://x.com/Jerry8erur/status/2137935140521161178",
-      "published_at": "2026-12-29T15:33:53Z",
+      "author": "@AI_Jasonyu",
+      "title": "从上周开始，一直在坚持每周两次锻炼以及 16+8 的饮食，目前体重 73kg，BMI27.7， 等我坚持 3 个月以后来给大家报体重！ 这是最近的饮食，懂得帮我看看(･ω･)👉 https://t.c",
+      "url": "https://x.com/AI_Jasonyu/status/2138089745250926777",
+      "published_at": "2026-12-30T01:48:13Z",
       "tags": [
-        "AI工具",
-        "开源项目"
+        "独立开发"
       ],
-      "summary": "Muse 提示词大全",
-      "reply_hook": "可补充 Muse 在不同场景下的实测效果",
-      "score": 60
+      "summary": "坚持锻炼和饮食计划",
+      "reply_hook": "可补充饮食计划的营养分析和体重变化预测",
+      "score": 20
     },
     {
       "id": "0e5ddfdb96dc",
