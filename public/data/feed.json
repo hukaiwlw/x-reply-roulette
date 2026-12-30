@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T03:01:40Z",
-  "total": 62,
+  "updated_at": "2026-12-30T04:01:08Z",
+  "total": 74,
   "items": [
     {
       "id": "f680cfc55f42",
@@ -31,6 +31,21 @@
       "summary": "Google 发布 CAD 和 Simulation 插件",
       "reply_hook": "可补充大型装配体性能测试与传统 CAD 软件对比",
       "score": 90
+    },
+    {
+      "id": "8180268fd064",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "【4分钟真机实测视频】Qwen3-TTS 1.7B vs NeuTTS Mini 1 本地硬核对比（含实机终端录屏 + 2:09 未剪辑中英混排真声 A/B 盲测！） 同一台 MacBook (M3 ",
+      "url": "https://x.com/PandaTalk8/status/2138121528839663766",
+      "published_at": "2026-12-30T03:54:31Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Qwen3-TTS 1.7B vs NeuTTS Mini 1 本地硬核对比",
+      "reply_hook": "可补充不同硬件环境下两模型的延迟对比",
+      "score": 85
     },
     {
       "id": "31f61153a6dc",
@@ -76,6 +91,141 @@
       "summary": "MAGI-2 开源，社区玩转",
       "reply_hook": "可补充 MAGI-2 在低配环境下的性能实测",
       "score": 85
+    },
+    {
+      "id": "9fe1e49ca823",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "索尼新改的 PlayStation 隐私政策里，玩家的语音和文字聊天内容（包括内容本身）、录下来的支持通话、用户生成的内容、游戏录像、游戏内行为、报错截图和视频，这些个人信息都可以拿去开发和训练 AI",
+      "url": "https://x.com/xqliu/status/2138122909130666411",
+      "published_at": "2026-12-30T04:00:00Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "索尼PlayStation隐私政策更新",
+      "reply_hook": "可补充隐私政策变更对玩家数据保护的影响实测",
+      "score": 80
+    },
+    {
+      "id": "df8d35d6c24e",
+      "source": "x",
+      "author": "@ElliotChen",
+      "title": "记忆/上下文/知识库这个赛道的产品真多，从湾区到北京，从张江到硅谷，行业异常火爆，投资人直接看花眼。 然后，我们就突然发现，EverOS 正在从一个参与 memory 竞争的开源项目，逐渐成为其他 m",
+      "url": "https://x.com/ElliotChen/status/2138122871004414021",
+      "published_at": "2026-12-30T03:59:51Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "EverOS 成为 memory 项目的参考体系",
+      "reply_hook": "可补充 EverOS 在不同硬件环境下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "ad12beadc327",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "Qwen3-TTS 1.7B vs NeuTTS Mini 1 本地硬核实测：44MB 飙到 27 倍速，还是 1.7B 拿捏中英混排？ https://t.co/56uTqx3vYo 来自 @You",
+      "url": "https://x.com/PandaTalk8/status/2138122796752633945",
+      "published_at": "2026-12-30T03:59:33Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Qwen3-TTS 1.7B 与 NeuTTS Mini 1 本地实测",
+      "reply_hook": "可补充小模型在低配环境下的失败率与延迟实测",
+      "score": 80
+    },
+    {
+      "id": "e2678ee81e8c",
+      "source": "x",
+      "author": "@Gorden_Sun",
+      "title": "总看到有人说Devin 200美元的额度那么少，怎么会有人订阅？Devin的母公司Congition凭什么估值780亿美元？ 想不清楚这个问题的人，是不懂AI的商业逻辑的。为什么Congition能估",
+      "url": "https://x.com/Gorden_Sun/status/2138121668522594318",
+      "published_at": "2026-12-30T03:55:04Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Congition估值780亿美元",
+      "reply_hook": "可补充Devin与Claude在企业API定价上的差异对比",
+      "score": 80
+    },
+    {
+      "id": "24da60c50239",
+      "source": "x",
+      "author": "@tonychuhai",
+      "title": "Gemini 4 Carbon 权重被泄露后已经被挂上了 BT 站 https://t.co/r69cgAklqq",
+      "url": "https://x.com/tonychuhai/status/2138121560586362961",
+      "published_at": "2026-12-30T03:54:39Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Gemini 4 Carbon 权重泄露",
+      "reply_hook": "可补充泄露权重对模型性能的影响实测",
+      "score": 80
+    },
+    {
+      "id": "f1109f1a6a04",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "把 Qwen3-TTS 1.7B 和 NeuTTS Mini 1 拉到同一台 Apple M3 Pro (36GB) 全程断网跑完 5 分钟 / 20 分钟听书 + 本地 Whisper 转写回测，反",
+      "url": "https://x.com/PandaTalk8/status/2138121302250782953",
+      "published_at": "2026-12-30T03:53:37Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "NeuTTS 和 Qwen3-TTS 性能对比",
+      "reply_hook": "可补充 NeuTTS 在低配环境下的失败率与延迟实测",
+      "score": 80
+    },
+    {
+      "id": "0961e2f382e9",
+      "source": "x",
+      "author": "@app_sail",
+      "title": "说点不一样的观点吧 我刚毕业时，进入了一家创业公司，领导一把手亲自带我，给我一个 iPad，里面全是各种电子书和开发者文档，给我安排了半年要读的内容 没过段时间来 check 我的进度，那大半年，我基",
+      "url": "https://x.com/app_sail/status/2138120563487097268",
+      "published_at": "2026-12-30T03:50:41Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "领导亲自带我学习开发",
+      "reply_hook": "可补充团队管理中不同带队方法的实测效果",
+      "score": 80
+    },
+    {
+      "id": "d3db4d08cc66",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "✨ PopAgent 1.5 来了！✨ 这次更新，我最喜欢的是一个大家都很熟悉的快捷键 —— ⌘F！ 和 Agent 一起工作几个小时后，想找之前讨论过的方案、某一段代码，或者某次工具调用的结果，终于",
+      "url": "https://x.com/tualatrix/status/2138120532998697470",
+      "published_at": "2026-12-30T03:50:34Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "PopAgent 1.5 更新添加全文查找功能",
+      "reply_hook": "可补充全文查找在不同会话长度下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "9d098cfc6fb8",
+      "source": "x",
+      "author": "@ai",
+      "title": "2027 prediction: the infinite supply of synthetic media & content will trigger a massive flight to I",
+      "url": "https://x.com/ai/status/2138119092200755499",
+      "published_at": "2026-12-30T03:44:50Z",
+      "tags": [
+        "行业争议",
+        "独立开发"
+      ],
+      "summary": "合成媒体过剩引发真实体验需求",
+      "reply_hook": "可补充真实体验与合成媒体的成本对比实测",
+      "score": 80
     },
     {
       "id": "2ab2f81e2cf2",
@@ -661,6 +811,20 @@
       "score": 80
     },
     {
+      "id": "c643e08b8852",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "我记得 2014 年前后，在很多大学毕业生的眼中 哇为并不是一个特别好公司，它会作为很多人求职的一个备选项，那时候大学毕业向往的公司都是 BAT，尤其是腾讯和阿里巴巴 那时候只要听一个同学说去哇为，当",
+      "url": "https://x.com/imwsl90/status/2138120604196729207",
+      "published_at": "2026-12-30T03:50:51Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "哇为公司十年前后声誉变化",
+      "reply_hook": "可补充哇为公司近年来的技术创新与人才吸引力对比",
+      "score": 60
+    },
+    {
       "id": "1b062e2125e3",
       "source": "x",
       "author": "@xicilion",
@@ -791,6 +955,20 @@
       "summary": "slash-trade skill v1.4.0 更新",
       "reply_hook": "可补充不同新闻源对模型预测准确性的影响",
       "score": 60
+    },
+    {
+      "id": "d4bb408c1c69",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "还在犹豫什么呢？ 一天两条视频，muse的额度根本用不完！！ 打卡第一天！！ https://t.co/dVG6SYsThB",
+      "url": "https://x.com/Jerry8erur/status/2138113530411037096",
+      "published_at": "2026-12-30T03:22:44Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "muse视频额度用不完",
+      "reply_hook": "可补充muse视频生成在不同硬件下的性能对比",
+      "score": 20
     },
     {
       "id": "c6649c029f43",
