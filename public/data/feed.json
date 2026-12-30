@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T00:01:49Z",
-  "total": 34,
+  "updated_at": "2026-12-30T01:00:44Z",
+  "total": 40,
   "items": [
+    {
+      "id": "f13b7bc46851",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！这么猛😱😱😱 硬件工程师和 3D 打印玩家直接原地起飞！！ Google 官方刚在 Antigravity 上架了个核弹级插件，直接把整套工业设计院塞进了 AI 里！！ 刚刚挖到官方狠活 CA",
+      "url": "https://x.com/Jerry8erur/status/2138067012668870781",
+      "published_at": "2026-12-30T00:17:53Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Google 发布 CAD 和 Simulation 插件",
+      "reply_hook": "可补充大型装配体性能测试与传统 CAD 软件对比",
+      "score": 90
+    },
     {
       "id": "e58161aef9b2",
       "source": "github",
@@ -48,19 +63,94 @@
       "score": 85
     },
     {
-      "id": "f343a8a2fbad",
-      "source": "hn",
-      "author": "saretup",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://news.ycombinator.com/item?id=51104266",
-      "published_at": "2026-12-29T14:34:56Z",
+      "id": "b6efa4428f54",
+      "source": "x",
+      "author": "@tonychuhai",
+      "title": "Anthropic 偷偷往用户电脑里塞加密扫描模块被抓包。惹众怒。 这家骨子里坏透的公司掌握 AGI 是人类的危险。",
+      "url": "https://x.com/tonychuhai/status/2138075546366193864",
+      "published_at": "2026-12-30T00:51:48Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "Anthropic 公司被抓包偷塞加密扫描模块",
+      "reply_hook": "可补充 Anthropic 公司此举对用户隐私的影响实测",
+      "score": 80
+    },
+    {
+      "id": "6ddb6fcdfd65",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！🤯🤯🤯 赶紧去薅这波超级大羊毛！！Muse 居然能白嫖 $400 搜索额度！！ 刚刷到一位博主的薅羊毛狠活，立马亲自上号实测——结果居然真成了，钱包一分钱没动！！ 直接看有多变态： 💰 白送 ",
+      "url": "https://x.com/Jerry8erur/status/2138074363832225817",
+      "published_at": "2026-12-30T00:47:06Z",
       "tags": [
         "AI工具",
+        "独立开发"
+      ],
+      "summary": "Muse 白嫖 $400 搜索额度",
+      "reply_hook": "可补充 Muse 搜索额度在不同网络环境下的实测延迟",
+      "score": 80
+    },
+    {
+      "id": "efda86a14076",
+      "source": "x",
+      "author": "@xicilion",
+      "title": "ai 负责规划，并对机器人编程，并处理异常。要是人体做什么动作都要想一遍，大脑早就烧冒烟了。",
+      "url": "https://x.com/xicilion/status/2138073903738290670",
+      "published_at": "2026-12-30T00:45:16Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI规划机器人编程",
+      "reply_hook": "可补充AI规划在复杂环境下的实测延迟",
+      "score": 80
+    },
+    {
+      "id": "541999bb9200",
+      "source": "x",
+      "author": "@rsalakhu",
+      "title": "@mustafasuleyman published 15 excellent predictions addressing some of the most important questions ",
+      "url": "https://x.com/rsalakhu/status/2138073836813779094",
+      "published_at": "2026-12-30T00:45:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "预测引擎对AI领域提问",
+      "reply_hook": "可补充预测准确率与实际结果的实测对比",
+      "score": 80
+    },
+    {
+      "id": "5ba2afb3f919",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "这么厉害？？？该试试了 最近在研究端侧 tts 和 asr 感觉很有趣，就是还不知道怎么商业化",
+      "url": "https://x.com/Jackywine/status/2138071757944947050",
+      "published_at": "2026-12-30T00:36:45Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "研究端侧TTS和ASR",
+      "reply_hook": "可补充端侧TTS和ASR在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "2d50dd3f907b",
+      "source": "x",
+      "author": "@gdb",
+      "title": "build your own soundscape for your virtual world:",
+      "url": "https://x.com/gdb/status/2138065276310896829",
+      "published_at": "2026-12-30T00:10:59Z",
+      "tags": [
+        "独立开发",
         "开源项目"
       ],
-      "summary": "Kanti TTS：开源神经语音合成模型",
-      "reply_hook": "可补充小模型在低配环境下的延迟实测",
-      "score": 85
+      "summary": "构建虚拟世界的音景",
+      "reply_hook": "可补充不同音频引擎在虚拟环境中的性能对比",
+      "score": 80
     },
     {
       "id": "89c956ab1bb3",
@@ -376,36 +466,6 @@
       "score": 80
     },
     {
-      "id": "5e4be06c3920",
-      "source": "hn",
-      "author": "go_elmo",
-      "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
-      "url": "https://news.ycombinator.com/item?id=51104172",
-      "published_at": "2026-12-29T14:28:09Z",
-      "tags": [
-        "AI工具",
-        "行业争议"
-      ],
-      "summary": "低成本破解LLM会促进",
-      "reply_hook": "可补充破解LLM在低配环境下的性能实测",
-      "score": 80
-    },
-    {
-      "id": "267d9a2dafc2",
-      "source": "hn",
-      "author": "mudil",
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "url": "https://news.ycombinator.com/item?id=51104148",
-      "published_at": "2026-12-29T14:26:54Z",
-      "tags": [
-        "AI工具",
-        "行业争议"
-      ],
-      "summary": "Claude 对话需要律师在场",
-      "reply_hook": "可补充 Claude 对话中隐私泄露的实例与法律界限",
-      "score": 80
-    },
-    {
       "id": "20d01fa49108",
       "source": "x",
       "author": "@dotey",
@@ -450,6 +510,48 @@
       "score": 60
     },
     {
+      "id": "0e5ddfdb96dc",
+      "source": "x",
+      "author": "@jesselaunz",
+      "title": "苏东坡也是修行者 有首诗“安眠海自运，浩浩朝黄宫” 另外西游记里的金翅大鹏鸟，一扇9万里，也是来自庄子这篇逍遥游 https://t.co/bJqTwZXszN",
+      "url": "https://x.com/jesselaunz/status/2138076523223711875",
+      "published_at": "2026-12-30T00:55:41Z",
+      "tags": [
+        "开源项目"
+      ],
+      "summary": "苏东坡诗与庄子逍遥游",
+      "reply_hook": "可补充苏东坡诗歌结构化分析在不同环境下的表现",
+      "score": 20
+    },
+    {
+      "id": "a056cff8be41",
+      "source": "x",
+      "author": "@wshuyi",
+      "title": "想想小时候玩的红白机游戏，还真是不少🤭 https://t.co/FmC2l7bWYz",
+      "url": "https://x.com/wshuyi/status/2138074287412224253",
+      "published_at": "2026-12-30T00:46:48Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "回忆红白机游戏",
+      "reply_hook": "可补充红白机游戏移植到现代平台的技术难点",
+      "score": 20
+    },
+    {
+      "id": "b79a684c7302",
+      "source": "hn",
+      "author": "ndmrs",
+      "title": "Oooops they did it again",
+      "url": "https://news.ycombinator.com/item?id=51112272",
+      "published_at": "2026-12-30T00:04:58Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "HN 讨论热点",
+      "reply_hook": "可补充具体事件背景与争议焦点",
+      "score": 20
+    },
+    {
       "id": "f28d7b9636f2",
       "source": "x",
       "author": "@jesselaunz",
@@ -489,20 +591,6 @@
       ],
       "summary": "分享有趣内容",
       "reply_hook": "可补充具体项目技术细节",
-      "score": 20
-    },
-    {
-      "id": "b02027a92c6c",
-      "source": "hn",
-      "author": "pell",
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "url": "https://news.ycombinator.com/item?id=51103957",
-      "published_at": "2026-12-29T14:11:20Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "日常狐狸卡通字谜",
-      "reply_hook": "可补充不同难度级别的解谜时间实测",
       "score": 20
     }
   ]
