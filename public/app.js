@@ -42,6 +42,8 @@
   const elToast = document.getElementById("toast");
   const elShareToday = document.getElementById("btn-share-today");
   const elVisitorStats = document.getElementById("visitor-stats");
+  const elNewMembers = document.getElementById("new-members");
+  const elNewMembersList = document.getElementById("new-members-list");
 
   let toastTimer = null;
   let warpBoost = 0;
@@ -295,6 +297,104 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
+  }
+
+  const HANDLE_RE = /^[A-Za-z0-9_]{1,15}$/;
+  const JOIN_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+  function normalizeNewMembers(rawMembers) {
+    if (!Array.isArray(rawMembers)) return [];
+    const seen = new Set();
+    const members = [];
+    for (const raw of rawMembers) {
+      if (!raw || typeof raw !== "object") continue;
+      const handle = String(raw.handle || "").trim().replace(/^@/, "");
+      if (!HANDLE_RE.test(handle)) continue;
+      const key = handle.toLowerCase();
+      if (seen.has(key)) continue;
+      const joinedAt = String(raw.joined_at || raw.date || "").trim();
+      if (!JOIN_DATE_RE.test(joinedAt)) continue;
+      seen.add(key);
+      members.push({
+        handle,
+        name: String(raw.name || handle).trim() || handle,
+        joined_at: joinedAt,
+        note: String(raw.note || "").trim(),
+        recommended_by: String(raw.recommended_by || raw.recommendedBy || "").trim().replace(/^@/, ""),
+      });
+    }
+    members.sort((a, b) => {
+      if (a.joined_at === b.joined_at) return a.handle.localeCompare(b.handle);
+      return a.joined_at < b.joined_at ? 1 : -1;
+    });
+    return members.slice(0, 3);
+  }
+
+  function formatJoinDate(ymd) {
+    const parts = String(ymd || "").split("-");
+    if (parts.length !== 3) return ymd || "";
+    return `${parts[0]}-${parts[1]}-${parts[2]} 入池`;
+  }
+
+  function renderNewMembers(rawMembers) {
+    if (!elNewMembers || !elNewMembersList) return;
+    const members = normalizeNewMembers(rawMembers);
+    if (members.length === 0) {
+      elNewMembers.classList.add("hidden");
+      elNewMembersList.innerHTML = "";
+      return;
+    }
+
+    elNewMembersList.innerHTML = members
+      .map((member) => {
+        const initial = escapeHtml((member.name || member.handle).slice(0, 1).toUpperCase());
+        const profileUrl = `https://x.com/${encodeURIComponent(member.handle)}`;
+        const avatarUrl = `https://unavatar.io/x/${encodeURIComponent(member.handle)}?fallback=false`;
+        const noteBits = [];
+        if (member.note) noteBits.push(member.note);
+        if (member.recommended_by) noteBits.push(`推荐人 @${member.recommended_by}`);
+        const noteHtml = noteBits.length
+          ? `<span class="new-member-note">${escapeHtml(noteBits.join(" · "))}</span>`
+          : "";
+        return `
+          <a class="new-member-card" href="${escapeHtml(profileUrl)}" target="_blank" rel="noopener noreferrer">
+            <span class="new-member-avatar">
+              <img src="${escapeHtml(avatarUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" />
+              <span class="new-member-fallback" aria-hidden="true">${initial}</span>
+            </span>
+            <span class="new-member-meta">
+              <span class="new-member-name">${escapeHtml(member.name)}</span>
+              <span class="new-member-handle">@${escapeHtml(member.handle)}</span>
+              <span class="new-member-date">${escapeHtml(formatJoinDate(member.joined_at))}</span>
+              ${noteHtml}
+            </span>
+          </a>
+        `;
+      })
+      .join("");
+
+    elNewMembersList.querySelectorAll(".new-member-avatar img").forEach((img) => {
+      const markBroken = () => img.classList.add("is-broken");
+      img.addEventListener("error", markBroken);
+      if (img.complete && img.naturalWidth === 0) markBroken();
+    });
+
+    elNewMembers.classList.remove("hidden");
+  }
+
+  async function loadNewMembers(feedMembers) {
+    try {
+      const res = await fetch(`./data/new_members.json?t=${Date.now()}`, { cache: "no-store" });
+      if (res.ok) {
+        const data = await res.json();
+        const members = Array.isArray(data) ? data : data.members || data.new_members || [];
+        renderNewMembers(members);
+        return;
+      }
+    } catch {
+      // Fall through to feed.json copy when the dedicated file is missing.
+    }
+    renderNewMembers(feedMembers);
   }
 
   function getFilteredItems(includeDone = false) {
@@ -639,6 +739,7 @@
       elStats.textContent = `收录 ${state.items.length} 条 · 更新于 ${formatHeaderTime(state.updatedAt)}`;
       pickNextItem();
       render();
+      await loadNewMembers(data.new_members);
     } catch (err) {
       elStats.textContent = "数据加载失败";
       elCardWrap.innerHTML = `
@@ -646,6 +747,7 @@
           <p>无法读取 <code>/data/feed.json</code>（${escapeHtml(err.message)}）</p>
         </div>
       `;
+      await loadNewMembers([]);
     }
   }
 

@@ -8,15 +8,16 @@
 ```text
 x-reply-roulette/
 ├── .env.example                 # 环境变量模板（OpenAI 兼容接口配置）
-├── seeds.json                   # 精选 RSS 源与手动/公开 X 帖子池
+├── seeds.json                   # 精选 RSS 源、手动帖子池，以及展示用 new_members
 ├── requirements.txt             # 零第三方强制依赖（Python 3.10+ 标准库即可运行）
 ├── scripts/
-│   └── fetch_and_enrich.py      # 采集、去重、LLM 打标与输出 public/data/feed.json
+│   └── fetch_and_enrich.py      # 采集、去重、LLM 打标，并同步 public/data/feed.json 与 new_members.json
 └── public/
     ├── index.html               # 单页静态前端
     ├── app.js                   # 抽盲盒、筛选、空格快捷键与 localStorage 去重计数
     └── data/
-        └── feed.json            # 静态数据文件
+        ├── feed.json            # 静态帖子数据
+        └── new_members.json     # 最新入池博主（由 seeds.json 生成，仅展示）
 ```
 
 ## 快速开始
@@ -41,6 +42,38 @@ python3 scripts/fetch_and_enrich.py
 cd public && python3 -m http.server 8080
 ```
 浏览器打开 `http://localhost:8080`。
+
+### 4. 新增「最新入池博主」
+页面底部「🆕 最新入池博主」只做展示，**不会**改变抓取名单，也不需要新的 API / 密钥。
+
+在 `seeds.json` 的 `new_members` 数组里追加一条即可：
+
+```json
+{
+  "handle": "ccllccllcl",
+  "name": "joguray",
+  "joined_at": "2026-12-30",
+  "note": "可选备注",
+  "recommended_by": "可选推荐人"
+}
+```
+
+- `handle`：X 用户名，不要带 `@`
+- `name`：展示名
+- `joined_at`：入池日期，格式 `YYYY-MM-DD`
+- `note` / `recommended_by`：可选
+
+页面最多展示按日期排序的 **3** 位最新入池博主。改完后运行下面任一命令，把名单同步到静态页：
+
+```bash
+# 只同步展示名单，不抓取、不改 feed.json
+python3 scripts/fetch_and_enrich.py --sync-members
+
+# 或等下一次正式抓取，脚本会一并写出 public/data/new_members.json
+python3 scripts/fetch_and_enrich.py
+```
+
+数组为空时，该区块会自动隐藏。
 
 ---
 

@@ -14,8 +14,8 @@ fi
 
 /usr/bin/python3 scripts/fetch_and_enrich.py
 
-if ! git diff --quiet public/data/feed.json; then
-    git add public/data/feed.json
+if ! git diff --quiet public/data/feed.json public/data/new_members.json; then
+    git add public/data/feed.json public/data/new_members.json
     git commit -m "chore: update feed $(date -u +%Y-%m-%dT%H:%M:%SZ)"
     git push origin main
 fi
