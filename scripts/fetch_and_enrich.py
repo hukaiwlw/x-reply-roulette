@@ -23,6 +23,9 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 SEEDS_PATH = ROOT_DIR / "seeds.json"
 ENV_PATH = ROOT_DIR / ".env"
 OUTPUT_PATH = ROOT_DIR / "public" / "data" / "feed.json"
+NEW_MEMBERS_PATH = ROOT_DIR / "public" / "data" / "new_members.json"
+HANDLE_RE = re.compile(r"^[A-Za-z0-9_]{1,15}$")
+JOIN_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 ALLOWED_TAGS = ("AI工具", "科研算力", "独立开发", "开源项目", "行业争议")
 USER_AGENT = "X-Reply-Roulette/0.1 (+https://github.com/kaihuCalcium)"
@@ -572,22 +575,110 @@ def retain_and_cap(items: list[dict[str, Any]], retention_hours: int, max_per_da
     return result
 
 
-def write_feed_atomic(items: list[dict[str, Any]], output_path: Path) -> None:
+def normalize_new_members(raw_members: Any) -> list[dict[str, str]]:
+    """Sanitize the manually maintained display-only new_members list from seeds.json."""
+    if not isinstance(raw_members, list):
+        return []
+
+    members: list[dict[str, str]] = []
+    seen: set[str] = set()
+    for raw in raw_members:
+        if not isinstance(raw, dict):
+            continue
+        handle = str(raw.get("handle") or "").strip().lstrip("@")
+        if not HANDLE_RE.match(handle):
+            continue
+        key = handle.lower()
+        if key in seen:
+            continue
+        joined_at = str(raw.get("joined_at") or raw.get("date") or "").strip()
+        if not JOIN_DATE_RE.match(joined_at):
+            continue
+        try:
+            datetime.strptime(joined_at, "%Y-%m-%d")
+        except ValueError:
+            continue
+        seen.add(key)
+        name = str(raw.get("name") or handle).strip()[:48] or handle
+        entry: dict[str, str] = {
+            "handle": handle,
+            "name": name,
+            "joined_at": joined_at,
+        }
+        note = str(raw.get("note") or "").strip()
+        recommended_by = str(raw.get("recommended_by") or raw.get("recommendedBy") or "").strip()
+        if note:
+            entry["note"] = note[:80]
+        if recommended_by:
+            entry["recommended_by"] = recommended_by.lstrip("@")[:48]
+        members.append(entry)
+
+    members.sort(key=lambda item: (item["joined_at"], item["handle"].lower()), reverse=True)
+    return members
+
+
+def load_new_members_from_seeds(seeds: dict[str, Any] | None = None) -> list[dict[str, str]]:
+    if seeds is None:
+        if not SEEDS_PATH.exists():
+            return []
+        try:
+            seeds = json.loads(SEEDS_PATH.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            return []
+    if not isinstance(seeds, dict):
+        return []
+    return normalize_new_members(seeds.get("new_members"))
+
+
+def write_json_atomic(payload: Any, output_path: Path) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = output_path.with_suffix(output_path.suffix + ".tmp")
+    tmp_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    os.replace(tmp_path, output_path)
+
+
+def write_new_members_atomic(
+    members: list[dict[str, str]] | None = None,
+    output_path: Path = NEW_MEMBERS_PATH,
+) -> list[dict[str, str]]:
+    """Write the display-only newest-members JSON consumed by the static page."""
+    if members is None:
+        members = load_new_members_from_seeds()
+    payload = {
+        "updated_at": iso_z(datetime.now(timezone.utc)),
+        "members": members,
+    }
+    write_json_atomic(payload, output_path)
+    return members
+
+
+def write_feed_atomic(
+    items: list[dict[str, Any]],
+    output_path: Path,
+    new_members: list[dict[str, str]] | None = None,
+) -> None:
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    if new_members is None:
+        new_members = load_new_members_from_seeds()
     payload = {
         "updated_at": iso_z(datetime.now(timezone.utc)),
         "total": len(items),
         "items": items,
+        "new_members": new_members,
     }
-    tmp_path = output_path.with_suffix(".json.tmp")
-    tmp_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    os.replace(tmp_path, output_path)
+    write_json_atomic(payload, output_path)
+    write_new_members_atomic(new_members)
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch and enrich AI posts into public/data/feed.json")
     parser.add_argument("--mock", action="store_true", help="Run offline using mock + curated seed items")
     parser.add_argument("--refresh", action="store_true", help="Ignore existing feed.json cache and re-enrich fetched items")
+    parser.add_argument(
+        "--sync-members",
+        action="store_true",
+        help="Only copy seeds.json new_members into public/data/new_members.json (no fetch)",
+    )
     args = parser.parse_args()
 
     load_env(ENV_PATH)
@@ -596,13 +687,18 @@ def main() -> int:
         return 1
 
     seeds = json.loads(SEEDS_PATH.read_text(encoding="utf-8"))
+    new_members = load_new_members_from_seeds(seeds)
+    write_new_members_atomic(new_members)
+    if args.sync_members:
+        print(f"[MEMBERS] Wrote {len(new_members)} display-only members to {NEW_MEMBERS_PATH}")
+        return 0
     retention_hours = env_int("RETENTION_HOURS", env_int("RETENTION_DAYS", 7) * 24)
     max_per_day = env_int("MAX_ITEMS_PER_DAY", 120)
 
     if args.mock:
         mock_items = build_mock_items(seeds)
         final_items = retain_and_cap(mock_items, retention_hours, max_per_day)
-        write_feed_atomic(final_items, OUTPUT_PATH)
+        write_feed_atomic(final_items, OUTPUT_PATH, new_members=new_members)
         print(f"[MOCK] Wrote {len(final_items)} items to {OUTPUT_PATH}")
         return 0
 
@@ -684,7 +780,7 @@ def main() -> int:
         new_count += 1
 
     final_items = retain_and_cap(merged_items, retention_hours, max_per_day)
-    write_feed_atomic(final_items, OUTPUT_PATH)
+    write_feed_atomic(final_items, OUTPUT_PATH, new_members=new_members)
     print(f"[DONE] Added {new_count} new items. Total retained: {len(final_items)} -> {OUTPUT_PATH}")
     return 0
 
