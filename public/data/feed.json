@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T02:00:49Z",
-  "total": 59,
+  "updated_at": "2026-12-31T03:01:09Z",
+  "total": 66,
   "items": [
     {
       "id": "72fdff3ad7e0",
@@ -93,34 +93,94 @@
       "score": 85
     },
     {
-      "id": "dc9cc1154044",
+      "id": "b4ea2396bd31",
       "source": "x",
-      "author": "@NVIDIAAI",
-      "title": "A 3D scene you can explore and edit, built from a single video. SceneAnything, from @NVIDIA, uses ag",
-      "url": "https://x.com/NVIDIAAI/status/2138315060007030864",
-      "published_at": "2026-12-30T16:43:32Z",
+      "author": "@mranti",
+      "title": "Muse Video AI性价比实在太高了，这20秒视频才0.4元。我昨天一次性做清唱mv样本，前面嘴型非常对齐。 https://t.co/UQrZ7SKSE3",
+      "url": "https://x.com/mranti/status/2138467007905566734",
+      "published_at": "2026-12-31T02:47:20Z",
       "tags": [
         "AI工具",
-        "开源项目"
+        "独立开发"
       ],
-      "summary": "NVIDIA SceneAnything从单个视频构建3D场景",
-      "reply_hook": "可补充SceneAnything在不同视频质量下的重建精度和耗时实测",
-      "score": 85
+      "summary": "Muse Video AI性价比高",
+      "reply_hook": "可补充Muse Video AI在不同视频长度下的成本对比",
+      "score": 80
     },
     {
-      "id": "067a916093b3",
-      "source": "hn",
-      "author": "jonathanhuang",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://news.ycombinator.com/item?id=51120884",
-      "published_at": "2026-12-30T16:38:29Z",
+      "id": "9759288676c4",
+      "source": "x",
+      "author": "@berryxia",
+      "title": "Codex真是持久啊！！ Codex 的持续模式居然在电脑重启后，打开Godex后直接自动化持续运行当前的项目。",
+      "url": "https://x.com/berryxia/status/2138466442354012543",
+      "published_at": "2026-12-31T02:45:05Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Codex 持续模式在重启后自动运行",
+      "reply_hook": "可补充 Codex 在不同环境下的持续模式稳定性实测",
+      "score": 80
+    },
+    {
+      "id": "ebc3f77b1ce1",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "以前投广告最烦的就是后台几十个按钮和定向选项，现在 X 官方直接上了 X Ads MCP 接上 Claude、ChatGPT 或 Grok，直接用大白话说明你想推什么内容或者产品、给谁看、预算多少就能",
+      "url": "https://x.com/wangdefou/status/2138466169371627822",
+      "published_at": "2026-12-31T02:44:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "X Ads MCP 接入 AI 助手",
+      "reply_hook": "可补充不同 AI 模型在广告投放中的效果差异实测",
+      "score": 80
+    },
+    {
+      "id": "d20428e5cd52",
+      "source": "x",
+      "author": "@ccllccllcl",
+      "title": "两个月前，我还是一个从来不刷短视频，甚至连抖音都没装的自媒体小白。 两个月后，靠着一套从选题 → 制作 → 复盘的全自动 AI 工作流，终于跑出了自己的第一条小红书万赞视频。 这两个月最大的感触是，即",
+      "url": "https://x.com/ccllccllcl/status/2138464398842941830",
+      "published_at": "2026-12-31T02:36:58Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI工作流助力小红书万赞视频",
+      "reply_hook": "可补充不同平台视频推流逻辑差异实测",
+      "score": 80
+    },
+    {
+      "id": "ce091a9b7d44",
+      "source": "x",
+      "author": "@wuyi_ai",
+      "title": "土豆姐（@poteto）这次是真不藏了！！！👧 居然把自己那套「AI 牛马管理系统」给公开了…… 自己睡觉，AI 上夜班，甚至还有专门的 AI 主管负责派活、监工和协调验收！ 一个月合并了 3,127",
+      "url": "https://x.com/wuyi_ai/status/2138457865031434689",
+      "published_at": "2026-12-31T02:11:00Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "LLMs工作原理图解",
-      "reply_hook": "可补充不同LLMs在边缘设备上的延迟对比",
-      "score": 85
+      "summary": "土豆姐公开AI牛马管理系统",
+      "reply_hook": "可补充AI主管在不同项目中的任务分配效率实测",
+      "score": 80
+    },
+    {
+      "id": "688bb0d8d6df",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！🤯 这才是真正把 Muse玩成一个二次元老婆的完整思路！！ GitHub 上发现一个基于 Muse 打造的开源项目 AI Couple Space，直接把 AI 女友变成了一套拥有长期记忆、独",
+      "url": "https://x.com/Jerry8erur/status/2138457188204998913",
+      "published_at": "2026-12-31T02:08:18Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI Couple Space开源项目",
+      "reply_hook": "可补充AI Couple Space在不同硬件配置下的性能对比",
+      "score": 80
     },
     {
       "id": "68efbe1498d1",
@@ -363,6 +423,21 @@
       "score": 80
     },
     {
+      "id": "a9a791c49936",
+      "source": "hn",
+      "author": "minimaxir",
+      "title": "Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist",
+      "url": "https://news.ycombinator.com/item?id=51126393",
+      "published_at": "2026-12-30T23:52:55Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "彩色QR码，容量提高10倍",
+      "reply_hook": "可补充彩色QR码在低光照环境下的识别率实测",
+      "score": 80
+    },
+    {
       "id": "e52f2f0878cb",
       "source": "hn",
       "author": "andsoitis",
@@ -557,49 +632,62 @@
       "score": 80
     },
     {
-      "id": "b0b7249c7416",
-      "source": "hn",
-      "author": "frabjoused",
-      "title": "Ladybird is now available for Windows",
-      "url": "https://news.ycombinator.com/item?id=51120999",
-      "published_at": "2026-12-30T16:50:14Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "Ladybird 现已支持 Windows",
-      "reply_hook": "可补充 Ladybird 在不同硬件配置下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "56cfdd669ba4",
+      "id": "db32e3815661",
       "source": "x",
-      "author": "@StanfordHAI",
-      "title": "HAI Associate Director @EmmaBrunskill hopes 2027 is the year AI helps free up teachers to spend less",
-      "url": "https://x.com/StanfordHAI/status/2138316220986249690",
-      "published_at": "2026-12-30T16:48:09Z",
+      "author": "@Jackywine",
+      "title": "@threejs 这是 3js 做的！牛逼啊",
+      "url": "https://x.com/Jackywine/status/2138469548051632228",
+      "published_at": "2026-12-31T02:57:25Z",
       "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "斯坦福AI专家希望2027年AI能帮助教师减轻作业负担",
-      "reply_hook": "可补充AI辅助教学在不同学科和年龄段的实测效果对比",
-      "score": 80
-    },
-    {
-      "id": "6396aec831b3",
-      "source": "hn",
-      "author": "idempotent_",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://news.ycombinator.com/item?id=51120843",
-      "published_at": "2026-12-30T16:34:35Z",
-      "tags": [
-        "AI工具",
         "开源项目"
       ],
-      "summary": "Shrooms.md 为智能体提供娱乐用药",
-      "reply_hook": "可补充 Shrooms.md 在不同 AI 框架下的兼容性实测",
-      "score": 80
+      "summary": "Three.js 实现酷炫效果",
+      "reply_hook": "可补充 Three.js 在不同硬件配置下的性能对比",
+      "score": 60
+    },
+    {
+      "id": "d560159774d8",
+      "source": "x",
+      "author": "@chunxiangai",
+      "title": "哈哈，这他妈国内做 Personal Agent 的，还做个鸡巴毛啊。小元杀死比赛？ https://t.co/VyORQkb6qK",
+      "url": "https://x.com/chunxiangai/status/2138468744716530083",
+      "published_at": "2026-12-31T02:54:14Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "国内Personal Agent项目被批",
+      "reply_hook": "可补充小元杀死比赛的技术细节",
+      "score": 60
+    },
+    {
+      "id": "29f3cc73d935",
+      "source": "x",
+      "author": "@ZaynHao",
+      "title": "Minttr mobile 上的设计探索。 https://t.co/pXJmfGUErR",
+      "url": "https://x.com/ZaynHao/status/2138468455015920080",
+      "published_at": "2026-12-31T02:53:05Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Minttr mobile 设计探索",
+      "reply_hook": "可补充 Minttr mobile 在不同设备上的性能对比",
+      "score": 60
+    },
+    {
+      "id": "306a9da4a042",
+      "source": "x",
+      "author": "@kevinzhow",
+      "title": "明年 3C 数码终于没有补贴了",
+      "url": "https://x.com/kevinzhow/status/2138468392151790074",
+      "published_at": "2026-12-31T02:52:50Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "明年3C数码取消补贴",
+      "reply_hook": "可补充取消补贴对中小企业成本影响实测",
+      "score": 60
     },
     {
       "id": "a4977d3f0255",
@@ -802,6 +890,20 @@
       "summary": "HN 讨论视频",
       "reply_hook": "可补充视频内容与实际事件的关联分析",
       "score": 40
+    },
+    {
+      "id": "4d6c56cfd9f6",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "愿你在2026年的最后一天，放下这一年的疲惫和遗憾，记住那些温暖、闪光的瞬间。 愿2027年的你：身体健康，吃得香、睡得好；所念皆如愿，所行皆坦途；工作学习顺顺利利，钱包鼓鼓的；身边有爱你的人，心里有",
+      "url": "https://x.com/Jerry8erur/status/2138462898066424115",
+      "published_at": "2026-12-31T02:31:00Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "新年祝福",
+      "reply_hook": "可补充开发者新年目标设定实践",
+      "score": 20
     },
     {
       "id": "62d8db5014aa",
