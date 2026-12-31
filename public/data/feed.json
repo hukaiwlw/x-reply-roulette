@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-31T00:01:53Z",
-  "total": 43,
+  "updated_at": "2026-12-31T01:01:00Z",
+  "total": 54,
   "items": [
+    {
+      "id": "72fdff3ad7e0",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "LLM 凭什么在你敲下「法国首都是」之后吐出「巴黎」：有人把这件事从头一路画着讲，先建一张 bigram 表，每一行就是当前 token 后面接下一个 token 的概率，站在 is 这一行，巴黎 5",
+      "url": "https://x.com/xqliu/status/2138440001029550499",
+      "published_at": "2026-12-31T01:00:01Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "LLM 生成文本的原理",
+      "reply_hook": "可补充不同模型在多样输入下的生成延迟对比",
+      "score": 85
+    },
+    {
+      "id": "1efc4f1ee627",
+      "source": "x",
+      "author": "@yetone",
+      "title": "来交最新战报了：Ichor v0.12.0 正式发布，双架构直接打穿 🔥 全程 0% LLVM / 0% Clang / 0% MSVC、100% 纯 .ichor 自举，零改动 bench/*.ic",
+      "url": "https://x.com/yetone/status/2138439231605465359",
+      "published_at": "2026-12-31T00:56:57Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Ichor v0.12.0 发布，双架构自举成功",
+      "reply_hook": "可补充 Ichor 与 Grace 在不同硬件上的性能对比实测",
+      "score": 85
+    },
     {
       "id": "5aff31a2ccd5",
       "source": "x",
@@ -91,6 +121,51 @@
       "summary": "LLMs工作原理图解",
       "reply_hook": "可补充不同LLMs在边缘设备上的延迟对比",
       "score": 85
+    },
+    {
+      "id": "12685583e4bc",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "针对 SpaceXSI 公司为了训练 Grok 而蒸馏 Anthropic 得 Claude 的行为，我只能说一句： 蒸得好！多蒸蒸！全人类都应该来蒸馏 Claude！ Anthropic 蒸馏了全人",
+      "url": "https://x.com/tualatrix/status/2138437788265820403",
+      "published_at": "2026-12-31T00:51:13Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "SpaceXSI 蒸馏 Anthropic 得 Claude",
+      "reply_hook": "可补充 Claude 与 Grok 在实际应用中的性能对比",
+      "score": 80
+    },
+    {
+      "id": "a1375e928d88",
+      "source": "x",
+      "author": "@interjc",
+      "title": "Cloudflare 做了专门给 AI Agent 用的浏览器 https://t.co/VncMsbq9PP",
+      "url": "https://x.com/interjc/status/2138437321657921784",
+      "published_at": "2026-12-31T00:49:22Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Cloudflare推出AI Agent浏览器",
+      "reply_hook": "可补充AI Agent浏览器在不同网络环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "d9cd8eebca88",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "赶紧给你的 Muse 接上 Google Gemini啊！！🤯 现在不装，等哪天真要用的时候，又得满世界找教程、找工具！ Google 官方开源的 Gemini API CLI，GitHub 已经 6",
+      "url": "https://x.com/Jerry8erur/status/2138432504340090926",
+      "published_at": "2026-12-31T00:30:13Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Google Gemini API CLI 开源",
+      "reply_hook": "可补充 Gemini 在低配环境下的性能实测",
+      "score": 80
     },
     {
       "id": "89c956ab1bb3",
@@ -210,6 +285,21 @@
       ],
       "summary": "MiniMax Code 开源项目",
       "reply_hook": "可补充 MiniMax Code 在不同环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "e52f2f0878cb",
+      "source": "hn",
+      "author": "andsoitis",
+      "title": "What Are Humans Worth in a Post-AI World?",
+      "url": "https://news.ycombinator.com/item?id=51126332",
+      "published_at": "2026-12-30T23:47:53Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "讨论AI时代人类价值",
+      "reply_hook": "可补充不同行业人工智能替代率与员工价值实测",
       "score": 80
     },
     {
@@ -452,6 +542,65 @@
       "score": 80
     },
     {
+      "id": "cf29ef3d0ff0",
+      "source": "x",
+      "author": "@vista8",
+      "title": "常见软件倍速一览，Youtube 竟然有 0.25 倍速？！ 看来这个倍速是逐帧学习。 最大倍速 3x，Overcast 设计步长 0.05。 微信和番茄倍速档位完全一样。 https://t.co/",
+      "url": "https://x.com/vista8/status/2138439570966606325",
+      "published_at": "2026-12-31T00:58:18Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "常见软件倍速一览",
+      "reply_hook": "可补充不同倍速设置对视频音频质量的影响实测",
+      "score": 60
+    },
+    {
+      "id": "f09963f65ac7",
+      "source": "x",
+      "author": "@kevinzhow",
+      "title": "heuristic learning 算不算文艺复兴？",
+      "url": "https://x.com/kevinzhow/status/2138436426572423576",
+      "published_at": "2026-12-31T00:45:48Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "heuristic learning 算法探讨",
+      "reply_hook": "可补充实测heuristic learning在不同数据集上的准确率",
+      "score": 60
+    },
+    {
+      "id": "8d98beacecee",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "有人问我这个女孩子现在怎么样了？ 不清楚 当年只知道她入职阿里后很快就把她在我司谈的一个男朋友踹了，然后朋友圈各种高大上晒旅游之类的 同事谈起这个事情时候只是觉得不至于吧？ 第一次让我对“上岸第一剑先",
+      "url": "https://x.com/imwsl90/status/2138436084686364811",
+      "published_at": "2026-12-31T00:44:27Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "阿里入职后“上岸第一剑先斩意中人”现象",
+      "reply_hook": "可补充不同行业环境下员工关系变化实测",
+      "score": 60
+    },
+    {
+      "id": "ecab40b4040b",
+      "source": "hn",
+      "author": "waingake",
+      "title": "The Most Important Question of the Post-AI Era",
+      "url": "https://news.ycombinator.com/item?id=51126021",
+      "published_at": "2026-12-30T23:16:43Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "讨论后AI时代最重要的问题",
+      "reply_hook": "可补充不同AI模型在实际应用中的成本和延迟对比",
+      "score": 60
+    },
+    {
       "id": "42dca6e7019b",
       "source": "hn",
       "author": "nianzu",
@@ -550,6 +699,20 @@
       ],
       "summary": "Linux发行版讨论",
       "reply_hook": "可补充不同Linux版本在AI开发环境下的性能差异",
+      "score": 60
+    },
+    {
+      "id": "d517093c8ad3",
+      "source": "hn",
+      "author": "sundar_p",
+      "title": "Ask HN: How has your attention span changed in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51119725",
+      "published_at": "2026-12-30T15:07:32Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "2026 年注意力变化讨论",
+      "reply_hook": "可补充不同年龄段注意力变化实测对比",
       "score": 60
     },
     {
