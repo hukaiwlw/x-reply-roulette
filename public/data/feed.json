@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T10:01:09Z",
-  "total": 110,
+  "updated_at": "2026-12-31T11:00:55Z",
+  "total": 117,
   "items": [
     {
       "id": "4a23ee3b2bfa",
@@ -16,6 +16,21 @@
       "summary": "Agent Reach实现互联网信息采集",
       "reply_hook": "可补充Agent Reach在不同平台的信息提取准确率实测",
       "score": 90
+    },
+    {
+      "id": "25f6a5942fc5",
+      "source": "hn",
+      "author": "vrganj",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://news.ycombinator.com/item?id=51130327",
+      "published_at": "2026-12-31T09:16:33Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "斯里兰卡培训AI生成仇恨言论",
+      "reply_hook": "可补充AI生成仇恨言论的检测难度与现有解决方案",
+      "score": 85
     },
     {
       "id": "0a3a3b30ea39",
@@ -108,34 +123,139 @@
       "score": 85
     },
     {
-      "id": "72fdff3ad7e0",
-      "source": "x",
-      "author": "@xqliu",
-      "title": "LLM 凭什么在你敲下「法国首都是」之后吐出「巴黎」：有人把这件事从头一路画着讲，先建一张 bigram 表，每一行就是当前 token 后面接下一个 token 的概率，站在 is 这一行，巴黎 5",
-      "url": "https://x.com/xqliu/status/2138440001029550499",
-      "published_at": "2026-12-31T01:00:01Z",
+      "id": "89c956ab1bb3",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "published_at": "2026-12-31T11:00:29Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "LLM 生成文本的原理",
-      "reply_hook": "可补充不同模型在多样输入下的生成延迟对比",
-      "score": 85
+      "summary": "Agent Sprite Forge 生成 2D 游戏艺术",
+      "reply_hook": "可补充不同语言环境下生成效果的差异实测",
+      "score": 80
     },
     {
-      "id": "1efc4f1ee627",
+      "id": "48e2323d9000",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "published_at": "2026-12-31T11:00:29Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Decepticon 自动化黑客攻击工具",
+      "reply_hook": "可补充 Decepticon 在不同环境下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "f0ab1d7bdd56",
       "source": "x",
-      "author": "@yetone",
-      "title": "来交最新战报了：Ichor v0.12.0 正式发布，双架构直接打穿 🔥 全程 0% LLVM / 0% Clang / 0% MSVC、100% 纯 .ichor 自举，零改动 bench/*.ic",
-      "url": "https://x.com/yetone/status/2138439231605465359",
-      "published_at": "2026-12-31T00:56:57Z",
+      "author": "@xqliu",
+      "title": "开源桌面 agent Bungee 能倒带，macOS 和 Linux 上按住一个键说你要干什么，或者打字输进去都行，它先读你现在正在用的那个窗口，然后就在你自己的应用里点鼠标、敲键盘，一步一步做给你",
+      "url": "https://x.com/xqliu/status/2138590998498611320",
+      "published_at": "2026-12-31T11:00:01Z",
       "tags": [
         "开源项目",
         "AI工具"
       ],
-      "summary": "Ichor v0.12.0 发布，双架构自举成功",
-      "reply_hook": "可补充 Ichor 与 Grace 在不同硬件上的性能对比实测",
-      "score": 85
+      "summary": "Bungee 桌面 agent 实现自动化操作",
+      "reply_hook": "可补充 Bungee 在不同应用下的兼容性和性能实测",
+      "score": 80
+    },
+    {
+      "id": "42b2b9d40fa8",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "用 Opus 5.6 花 7 小时直接在浏览器搓出超写实 3D 版像素鸟🐂🍺 以后做个小游戏，最贵的真是好点子了？ https://t.co/bTmTaicObm",
+      "url": "https://x.com/wangdefou/status/2138590740368527842",
+      "published_at": "2026-12-31T10:59:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Opus 5.6 搭建 3D 像素鸟",
+      "reply_hook": "可补充 Opus 5.6 与其他 AI 工具在浏览器环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "1c72438d44ed",
+      "source": "x",
+      "author": "@huangyun_122",
+      "title": "刷机，刷出 7年刑事罪... 当年用刷机盒刷预装手机软件，几块钱一台，动不动几十万台的销量，不知道有没有佬经历过这段疯狂的捡钱时刻 全国刷机入刑首案，3年被拘4年取保候审，刑期实报实销。一开始以破坏信",
+      "url": "https://x.com/huangyun_122/status/2138587733387812909",
+      "published_at": "2026-12-31T10:47:03Z",
+      "tags": [
+        "行业争议",
+        "独立开发"
+      ],
+      "summary": "刷机入刑首案",
+      "reply_hook": "可补充手机RPA操控的法律边界",
+      "score": 80
+    },
+    {
+      "id": "f1c10a301192",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "互动博客大神 Sam Rose 分享 AI 制作可视化文章避坑指南 AI 让制作交互式、可视化技术博客的门槛大幅降低，但以高质量互动技术文闻名的 Laravel 工程师 @samwho 发现，市面上涌",
+      "url": "https://x.com/shao__meng/status/2138585218890211576",
+      "published_at": "2026-12-31T10:37:03Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI 制作可视化文章避坑指南",
+      "reply_hook": "可补充 CSS 与 requestAnimationFrame 在不同浏览器的性能对比",
+      "score": 80
+    },
+    {
+      "id": "a731d729cca8",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "OpenAI 和 Anthropic 面试里真实被问到的题，有人按公司归成了一个仓库，137 家科技和 AI 公司、1340 道题、2035 条一手举报，每条还带这道题被多少人报过、什么时候报的，你要",
+      "url": "https://x.com/xqliu/status/2138583442581516634",
+      "published_at": "2026-12-31T10:30:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "OpenAI 和 Anthropic 面试题仓库",
+      "reply_hook": "可补充不同公司面试题难度与通过率实测",
+      "score": 80
+    },
+    {
+      "id": "688dbb539487",
+      "source": "x",
+      "author": "@gdb",
+      "title": "Astra for creating a new kind of game:",
+      "url": "https://x.com/gdb/status/2138580643252744533",
+      "published_at": "2026-12-31T10:18:52Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Astra创建新型游戏",
+      "reply_hook": "可补充Astra在不同游戏类型中的应用实例",
+      "score": 80
+    },
+    {
+      "id": "0cdb061313bd",
+      "source": "x",
+      "author": "@bearliu",
+      "title": "每年都要长的各种总结，2026最后一天简单总结一下： 1. 健康还行，状态感觉比去年好，但怎么体重没下来？ 2. 出行：比较宅。就是中国和奥克兰。没怎么旅游。 3. 工作还行，活儿干得少了，钱比之前赚",
+      "url": "https://x.com/bearliu/status/2138580292738703844",
+      "published_at": "2026-12-31T10:17:29Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI工具帮助作者提高效率",
+      "reply_hook": "可补充AI工具在不同任务中的时间节省率实测",
+      "score": 80
     },
     {
       "id": "8767789c384e",
@@ -872,6 +992,20 @@
       "score": 80
     },
     {
+      "id": "51a8467ecfe8",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "拓竹创始人陶冶博士正面回应大疆的竞业「霸凌」！ 陶冶博士在回应中贴出了大疆给他的「竞业名单」，密密麻麻，202 家（包含同一主体的不同名字），太 tm 可怕了。 https://t.co/giUO8I",
+      "url": "https://x.com/shao__meng/status/2138490674857365542",
+      "published_at": "2026-12-31T04:21:22Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "大疆竞业霸凌事件",
+      "reply_hook": "可补充大疆竞业限制对员工离职后的就业影响实测",
+      "score": 80
+    },
+    {
       "id": "f7b0c38a20b4",
       "source": "x",
       "author": "@Jerry8erur",
@@ -1127,49 +1261,33 @@
       "score": 80
     },
     {
-      "id": "12685583e4bc",
+      "id": "a5c3804c27cf",
       "source": "x",
-      "author": "@tualatrix",
-      "title": "针对 SpaceXSI 公司为了训练 Grok 而蒸馏 Anthropic 得 Claude 的行为，我只能说一句： 蒸得好！多蒸蒸！全人类都应该来蒸馏 Claude！ Anthropic 蒸馏了全人",
-      "url": "https://x.com/tualatrix/status/2138437788265820403",
-      "published_at": "2026-12-31T00:51:13Z",
+      "author": "@yetone",
+      "title": "2026 年的最后一天，献给 Neon 的最后一次咆哮 https://t.co/to9DoorN5q",
+      "url": "https://x.com/yetone/status/2138588544235139078",
+      "published_at": "2026-12-31T10:50:16Z",
       "tags": [
-        "AI工具",
-        "行业争议"
+        "AI工具"
       ],
-      "summary": "SpaceXSI 蒸馏 Anthropic 得 Claude",
-      "reply_hook": "可补充 Claude 与 Grok 在实际应用中的性能对比",
-      "score": 80
+      "summary": "Neon 最后一次咆哮",
+      "reply_hook": "可补充 Neon 性能在不同硬件下的对比实测",
+      "score": 60
     },
     {
-      "id": "a1375e928d88",
+      "id": "f1e6215ea8db",
       "source": "x",
-      "author": "@interjc",
-      "title": "Cloudflare 做了专门给 AI Agent 用的浏览器 https://t.co/VncMsbq9PP",
-      "url": "https://x.com/interjc/status/2138437321657921784",
-      "published_at": "2026-12-31T00:49:22Z",
+      "author": "@Gorden_Sun",
+      "title": "2026年模型发布日志 因为我每天写AI资讯日报，所以统计这种数据特别简单，MCP连一下我的Notion就能统计好。 虽然我现在不在X上发了，但是我每天都还在手写AI资讯日报：https://t.co",
+      "url": "https://x.com/Gorden_Sun/status/2138587428143456634",
+      "published_at": "2026-12-31T10:45:50Z",
       "tags": [
         "AI工具",
-        "开源项目"
+        "独立开发"
       ],
-      "summary": "Cloudflare推出AI Agent浏览器",
-      "reply_hook": "可补充AI Agent浏览器在不同网络环境下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "d9cd8eebca88",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "赶紧给你的 Muse 接上 Google Gemini啊！！🤯 现在不装，等哪天真要用的时候，又得满世界找教程、找工具！ Google 官方开源的 Gemini API CLI，GitHub 已经 6",
-      "url": "https://x.com/Jerry8erur/status/2138432504340090926",
-      "published_at": "2026-12-31T00:30:13Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Google Gemini API CLI 开源",
-      "reply_hook": "可补充 Gemini 在低配环境下的性能实测",
-      "score": 80
+      "summary": "2026年模型发布日志",
+      "reply_hook": "可补充手写AI资讯日报的数据来源与更新频率",
+      "score": 60
     },
     {
       "id": "adc8848d411f",
@@ -1428,48 +1546,32 @@
       "score": 60
     },
     {
-      "id": "cf29ef3d0ff0",
-      "source": "x",
-      "author": "@vista8",
-      "title": "常见软件倍速一览，Youtube 竟然有 0.25 倍速？！ 看来这个倍速是逐帧学习。 最大倍速 3x，Overcast 设计步长 0.05。 微信和番茄倍速档位完全一样。 https://t.co/",
-      "url": "https://x.com/vista8/status/2138439570966606325",
-      "published_at": "2026-12-31T00:58:18Z",
-      "tags": [
-        "独立开发",
-        "开源项目"
-      ],
-      "summary": "常见软件倍速一览",
-      "reply_hook": "可补充不同倍速设置对视频音频质量的影响实测",
-      "score": 60
-    },
-    {
-      "id": "f09963f65ac7",
-      "source": "x",
-      "author": "@kevinzhow",
-      "title": "heuristic learning 算不算文艺复兴？",
-      "url": "https://x.com/kevinzhow/status/2138436426572423576",
-      "published_at": "2026-12-31T00:45:48Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "heuristic learning 算法探讨",
-      "reply_hook": "可补充实测heuristic learning在不同数据集上的准确率",
-      "score": 60
-    },
-    {
-      "id": "8d98beacecee",
+      "id": "885c2dfa3573",
       "source": "x",
       "author": "@imwsl90",
-      "title": "有人问我这个女孩子现在怎么样了？ 不清楚 当年只知道她入职阿里后很快就把她在我司谈的一个男朋友踹了，然后朋友圈各种高大上晒旅游之类的 同事谈起这个事情时候只是觉得不至于吧？ 第一次让我对“上岸第一剑先",
-      "url": "https://x.com/imwsl90/status/2138436084686364811",
-      "published_at": "2026-12-31T00:44:27Z",
+      "title": "有种乡下人进城的感觉 ​ ​发现这玩意自己会动 ​ ​😅😅😅 https://t.co/aTZtjq53Hf",
+      "url": "https://x.com/imwsl90/status/2138583678896706039",
+      "published_at": "2026-12-31T10:30:56Z",
       "tags": [
-        "行业争议"
+        "AI工具"
       ],
-      "summary": "阿里入职后“上岸第一剑先斩意中人”现象",
-      "reply_hook": "可补充不同行业环境下员工关系变化实测",
-      "score": 60
+      "summary": "发现AI工具会自动运行",
+      "reply_hook": "可补充自动运行的AI工具在不同环境下的稳定性测试",
+      "score": 20
+    },
+    {
+      "id": "c29533d1f773",
+      "source": "x",
+      "author": "@ElliotChen",
+      "title": "有创意的团队出的产品不会差，咱们明年见～",
+      "url": "https://x.com/ElliotChen/status/2138581256103481622",
+      "published_at": "2026-12-31T10:21:19Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "创意团队产品质量",
+      "reply_hook": "可补充团队规模与产品成功率实测",
+      "score": 20
     },
     {
       "id": "8e4311a9868b",
