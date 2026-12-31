@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T06:02:53Z",
-  "total": 106,
+  "updated_at": "2026-12-31T08:01:30Z",
+  "total": 119,
   "items": [
     {
       "id": "4a23ee3b2bfa",
@@ -16,6 +16,21 @@
       "summary": "Agent Reach实现互联网信息采集",
       "reply_hook": "可补充Agent Reach在不同平台的信息提取准确率实测",
       "score": 90
+    },
+    {
+      "id": "cf063c5f7601",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "布朗和芝加哥大学那篇金融世界模型，让模型先在历史行情里学会推演市场，再在这个自己学出来的世界里练交易策略，回测夏普 8.55，代码也一起放出来了。",
+      "url": "https://x.com/xqliu/status/2138545697775579155",
+      "published_at": "2026-12-31T08:00:01Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "金融世界模型回测夏普8.55",
+      "reply_hook": "可补充不同市场波动下的模型稳定性实测",
+      "score": 85
     },
     {
       "id": "1ff0be443f68",
@@ -138,6 +153,246 @@
       "score": 85
     },
     {
+      "id": "0d88eaa1830b",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "published_at": "2026-12-31T08:00:47Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "VoxCPM2实现多语种语音生成",
+      "reply_hook": "可补充VoxCPM2在不同语种下的语音生成效果实测",
+      "score": 80
+    },
+    {
+      "id": "86cd17b5526e",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "published_at": "2026-12-31T08:00:47Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "MinerU 将复杂文档转换为 LLM 可读格式",
+      "reply_hook": "可补充 MinerU 在不同文档格式下的解析准确率实测",
+      "score": 80
+    },
+    {
+      "id": "1fb256ce62b7",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "published_at": "2026-12-31T08:00:47Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Cursor 插件规范和官方插件",
+      "reply_hook": "可补充不同插件在多种开发环境下的兼容性测试",
+      "score": 80
+    },
+    {
+      "id": "2c7b3111701b",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "published_at": "2026-12-31T08:00:47Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Firecrawl知识基础设施",
+      "reply_hook": "可补充Firecrawl在不同规模数据集上的性能对比",
+      "score": 80
+    },
+    {
+      "id": "0876c9c2b397",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "published_at": "2026-12-31T08:00:47Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "OpenBot：开源的AI协作工具",
+      "reply_hook": "可补充不同模型在自托管环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "21d10bb7ad6a",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "flyhero/antumi",
+      "url": "https://github.com/flyhero/antumi",
+      "published_at": "2026-12-31T08:00:47Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Antumi开源多Agent工作台",
+      "reply_hook": "可补充Antumi在不同硬件环境下的并行任务性能对比",
+      "score": 80
+    },
+    {
+      "id": "0b508e0dd3e2",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "AGI 终于实现了 但目前还无法提供截图 https://t.co/kmxjYMvBU6",
+      "url": "https://x.com/FinanceYF5/status/2138545199316078953",
+      "published_at": "2026-12-31T07:58:02Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AGI实现但无法提供截图",
+      "reply_hook": "可补充AGI在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "90e8d7f83c8e",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "搞钱真的很简单啊🤯🤯 这套大佬直接开源的skill 1499个角色模型、 3224套穿搭！人物姿势几百种 🥵🥵 每天十几张发 帖图号 分分钟作出爆款 在线直接用：记得打开18➕ https://t.c",
+      "url": "https://x.com/Jerry8erur/status/2138545192747594094",
+      "published_at": "2026-12-31T07:58:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "开源角色模型和穿搭技能",
+      "reply_hook": "可补充Muse生图空间在低配环境下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "305bf6480ef3",
+      "source": "x",
+      "author": "@dongxi_nlp",
+      "title": "非常有趣的 tutotial！ PyTorch tutorial on training–inference mismatch in LLM RL",
+      "url": "https://x.com/dongxi_nlp/status/2138545096979370352",
+      "published_at": "2026-12-31T07:57:38Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "PyTorch教程：LLM RL训练推理不匹配",
+      "reply_hook": "可补充不同框架下训练推理不匹配的性能对比",
+      "score": 80
+    },
+    {
+      "id": "643705007269",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "一位开发者用 Opus 5.6，花 6 小时把纽约中城做成了游戏，打开浏览器就能玩。🚕 乘客要赶火车，玩家得在 60 秒内把出租车从时代广场开到中央车站。不赶时间，也能随便逛。 车和行人改自现成 3D",
+      "url": "https://x.com/FinanceYF5/status/2138544183422099747",
+      "published_at": "2026-12-31T07:54:00Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "开发者用Opus 5.6制作纽约中城游戏",
+      "reply_hook": "可补充不同引擎渲染纽约中城场景的性能对比",
+      "score": 80
+    },
+    {
+      "id": "60d287071a32",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "我让 GPT-6.3 Astra 做了一段视频，安慰那些担心被 AI 取代的人。 千万别按暂停🤣 https://t.co/nUNMZSRgYA",
+      "url": "https://x.com/FinanceYF5/status/2138543758178443411",
+      "published_at": "2026-12-31T07:52:18Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "GPT-6.3 Astra 制作安慰视频",
+      "reply_hook": "可补充 Astra 在不同硬件环境下的性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "de4f43b43bbd",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "Addy Osmani 谈 Agent 验证闭环：每次漏网 Bug 都要反哺验证层，这才是会复利的工程建议 Addy Osmani 分享 Warp 工程师 Ben Holmes 关于「修复 Codin",
+      "url": "https://x.com/shao__meng/status/2138543746522272170",
+      "published_at": "2026-12-31T07:52:16Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Addy Osmani 谈 Agent 验证闭环",
+      "reply_hook": "可补充验证闭环在不同编程语言下的实测效果",
+      "score": 80
+    },
+    {
+      "id": "02b1d80021cd",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "PopAgent 1.6 发布了！今年最后一天，正好把「2026 年度回顾」端上来，启动时会提醒你打开（也可以随时从「帮助」菜单看）。 快来体验吧！ https://t.co/upGMOtVQmZ P",
+      "url": "https://x.com/tualatrix/status/2138539401869504548",
+      "published_at": "2026-12-31T07:35:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "PopAgent 1.6 发布",
+      "reply_hook": "可补充 PopAgent 在不同硬件环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "5c5c318e9a28",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！终于有人专门给 AI 写作治「AI 味」了！！🤯 平时让 Muse 写文章，是不是总有一种感觉： 开头必定是「在这个快速发展的时代……」，正文动不动就是三段式排比，隔三差五来一句「值得注意的是",
+      "url": "https://x.com/Jerry8erur/status/2138526567118606705",
+      "published_at": "2026-12-31T06:44:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Humanizer-zh 项目解决 AI 写作的「AI 味」",
+      "reply_hook": "可补充 Humanizer-zh 在不同写作风格下的效果实测",
+      "score": 80
+    },
+    {
+      "id": "cbb13dcdb247",
+      "source": "rss",
+      "author": "swyx .ai",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4...",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "published_at": "2026-12-31T06:33:49Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "阿里巴巴发布Qwen Image 3.5和Qwen Audio 4",
+      "reply_hook": "可补充Qwen Image 3.5在低配环境下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "b8204aa26816",
+      "source": "x",
+      "author": "@ccllccllcl",
+      "title": "删掉紫蓝渐变，换上米白底、衬线标题和陶土橙按钮，你的网页可能只是从第一代 AI 模板升级到了第二代。 刚开源的 una/unslop-ui，连这套「伪高级」配方也点名了，50 条视觉走查还写明优先保留",
+      "url": "https://x.com/ccllccllcl/status/2138518691310354560",
+      "published_at": "2026-12-31T06:12:42Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "una/unslop-ui开源项目优化网页视觉",
+      "reply_hook": "可补充不同屏幕尺寸下布局适配实测",
+      "score": 80
+    },
+    {
       "id": "0426fe0b27e1",
       "source": "x",
       "author": "@xqliu",
@@ -150,6 +405,20 @@
       ],
       "summary": "SHROOMS：SOUL 的下班版",
       "reply_hook": "可补充 SHROOMS 在不同环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "489bf7d77d5f",
+      "source": "hn",
+      "author": "sdko",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://news.ycombinator.com/item?id=51129158",
+      "published_at": "2026-12-31T05:56:02Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Anthropic Claude 桌面隐私集体诉讼",
+      "reply_hook": "可补充类似诉讼案例中隐私保护措施的成本分析",
       "score": 80
     },
     {
@@ -1038,78 +1307,33 @@
       "score": 80
     },
     {
-      "id": "7cf1e042a0e8",
-      "source": "hn",
-      "author": "upofadown",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "url": "https://news.ycombinator.com/item?id=51125003",
-      "published_at": "2026-12-30T21:55:29Z",
+      "id": "277f6f3faafe",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "老卫的 2026 年年终总结 本来想写一篇文章总结下，写了个开头就放弃了 一来是大家很不喜欢看长篇文章，二来是老卫单薄的 2026 年也写不出长文来，因此通过一篇推文简单总结一下自己的苦闷且压抑(性)",
+      "url": "https://x.com/imwsl90/status/2138544253756420256",
+      "published_at": "2026-12-31T07:54:16Z",
       "tags": [
-        "行业争议"
+        "独立开发",
+        "开源项目"
       ],
-      "summary": "密码学主角症候群问题",
-      "reply_hook": "可补充密码学主角症候群对安全协议的影响实测",
-      "score": 80
+      "summary": "老卫2026年年终总结",
+      "reply_hook": "可补充独立开发app上架流程中的困难与解决方案",
+      "score": 60
     },
     {
-      "id": "f4c9c29d0cb6",
+      "id": "84ada31462cd",
       "source": "x",
-      "author": "@yetone",
-      "title": "Ichor v0.8.0 刚发，直接拿 Grace v0.3.8 自己的 paired ABBA 压测脚本（bench/vs_ichor.py --rounds 5，bench/*.ichor 一行未",
-      "url": "https://x.com/yetone/status/2138392049514934467",
-      "published_at": "2026-12-30T21:49:28Z",
+      "author": "@Jerry8erur",
+      "title": "Tibo 你确定你这篇文章不是GPT给你写的吗😂😂 怎么一股AI味 https://t.co/wHPP0FMIko",
+      "url": "https://x.com/Jerry8erur/status/2138536612380483703",
+      "published_at": "2026-12-31T07:23:55Z",
       "tags": [
-        "开源项目",
         "AI工具"
       ],
-      "summary": "Ichor v0.8.0 发布并压制 Grace v0.3.8",
-      "reply_hook": "可补充不同架构下 Ichor 与 Grace 性能对比实测",
-      "score": 80
-    },
-    {
-      "id": "67a315c98bd7",
-      "source": "x",
-      "author": "@dotey",
-      "title": "可以 Codex 里面设置一个定时任务，每天分析下Cloudflare 的每日 Estimated cost，这样有啥消费异常能第一时间知道。 参考提示词（需要在 Codex 连接 Cloudflar",
-      "url": "https://x.com/dotey/status/2138373951344853121",
-      "published_at": "2026-12-30T20:37:33Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "Codex设置定时任务分析Cloudflare费用",
-      "reply_hook": "可补充不同插件对比实测延迟和失败率",
-      "score": 80
-    },
-    {
-      "id": "965e5a12303a",
-      "source": "hn",
-      "author": "vemv",
-      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-      "url": "https://news.ycombinator.com/item?id=51123829",
-      "published_at": "2026-12-30T20:20:51Z",
-      "tags": [
-        "AI工具",
-        "行业争议"
-      ],
-      "summary": "Yann LeCun 讨论 AI 智能",
-      "reply_hook": "可补充大模型与小模型在特定任务上的准确率与资源占用对比",
-      "score": 80
-    },
-    {
-      "id": "6f74856f1a2b",
-      "source": "x",
-      "author": "@NVIDIAAI",
-      "title": "We were UP this year! 📈 In 2026, we shared 650+ repos for AI agents, speech, robotics, weather forec",
-      "url": "https://x.com/NVIDIAAI/status/2138365295844896927",
-      "published_at": "2026-12-30T20:03:10Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "NVIDIA 分享 650+ AI 开源项目",
-      "reply_hook": "可补充开源项目在不同硬件环境下的性能差异实测",
-      "score": 80
+      "summary": "质疑文章是否由GPT生成",
+      "reply_hook": "可补充GPT生成文本与人写文本的语法差异实测",
+      "score": 60
     },
     {
       "id": "73beed46c507",
@@ -1371,48 +1595,18 @@
       "score": 60
     },
     {
-      "id": "f43fa348099c",
+      "id": "2377cd6ff770",
       "source": "x",
-      "author": "@jesselaunz",
-      "title": "收到header bidding合作公司这周发来的广告收入，比上周暴跌17%，因为圣诞周没多少人上网很正常 查看了一下去年圣诞周，今年比去年增加了60% 正有点happy，查了一下2024年的，是今年",
-      "url": "https://x.com/jesselaunz/status/2138394212190351799",
-      "published_at": "2026-12-30T21:58:04Z",
+      "author": "@Jerry8erur",
+      "title": "藏的真挺深的，老马， 果然最后一秒还是露馅了😏😏😏 https://t.co/JLNRlvCyeN",
+      "url": "https://x.com/Jerry8erur/status/2138520024222519348",
+      "published_at": "2026-12-31T06:18:00Z",
       "tags": [
         "行业争议"
       ],
-      "summary": "广告收入比上周暴跌17%",
-      "reply_hook": "可补充不同节日广告收入波动对比",
-      "score": 60
-    },
-    {
-      "id": "3d5b7500a50f",
-      "source": "hn",
-      "author": "surplus2889",
-      "title": "AI is taking away my vacation",
-      "url": "https://news.ycombinator.com/item?id=51125001",
-      "published_at": "2026-12-30T21:55:23Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "AI影响个人假期",
-      "reply_hook": "可补充AI自动化对不同职业假期影响的实测比较",
-      "score": 60
-    },
-    {
-      "id": "e14a6d5cd8b2",
-      "source": "x",
-      "author": "@gdb",
-      "title": "skydive for small businesses:",
-      "url": "https://x.com/gdb/status/2138374030289772571",
-      "published_at": "2026-12-30T20:37:52Z",
-      "tags": [
-        "独立开发",
-        "开源项目"
-      ],
-      "summary": "Skydive适用于小型企业",
-      "reply_hook": "可补充Skydive在小型企业中的成本效益分析",
-      "score": 60
+      "summary": "老马最后一秒露馅",
+      "reply_hook": "可补充事件背景和老马身份",
+      "score": 20
     },
     {
       "id": "d0ab2f9177b8",
