@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T01:01:00Z",
-  "total": 54,
+  "updated_at": "2026-12-31T02:00:49Z",
+  "total": 59,
   "items": [
     {
       "id": "72fdff3ad7e0",
@@ -121,6 +121,81 @@
       "summary": "LLMs工作原理图解",
       "reply_hook": "可补充不同LLMs在边缘设备上的延迟对比",
       "score": 85
+    },
+    {
+      "id": "68efbe1498d1",
+      "source": "x",
+      "author": "@vikingmute",
+      "title": "你马叔展示了终极的狼来了，当模型搞不出来的时候，直接升级大版本号。 同时注意那个精妙的定语 some，永远都是自家内部的工程测试，和我有个朋友有异曲同工之妙。 薛定谔的发布，东西还没做完，但是饼必须扔",
+      "url": "https://x.com/vikingmute/status/2138453203041849655",
+      "published_at": "2026-12-31T01:52:28Z",
+      "tags": [
+        "行业争议",
+        "开源项目"
+      ],
+      "summary": "模型升级大版本号",
+      "reply_hook": "可补充大版本号升级对模型性能的影响实测",
+      "score": 80
+    },
+    {
+      "id": "ca37262db865",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "Product Engineering 开源 39 个 Agent Skills：从 4 款上线产品沉淀，跑通决策、互审到收费发布 The Product Compass 作者 @PawelHuryn",
+      "url": "https://x.com/shao__meng/status/2138451301184725216",
+      "published_at": "2026-12-31T01:44:55Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "开源39个Agent Skills",
+      "reply_hook": "可补充Agent Skills在不同Coding Agent下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "ff873e063fff",
+      "source": "x",
+      "author": "@vista8",
+      "title": "最近才知道 OPDS 协议，可理解为电子书版的 RSS 协议。 这个东西太有用了，能搭你的电子书房，随时浏览、搜索和下载电子书。 比如超或开源项目 zlib就支持 OPDS，一句话就能搭建。 http",
+      "url": "https://x.com/vista8/status/2138451240434667821",
+      "published_at": "2026-12-31T01:44:40Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "OPDS 协议实现电子书房",
+      "reply_hook": "可补充 zlib 在低配环境下的 OPDS 性能实测",
+      "score": 80
+    },
+    {
+      "id": "efb88d329cdd",
+      "source": "x",
+      "author": "@Gorden_Sun",
+      "title": "用YouTube Music听歌的时候，时不时就推给我一首AI音乐，每天都得手动屏蔽这些AI歌手，其中还有不少订阅人数很多。YouTube不是最近停了很多YPP么，这种没标注的AI音乐完全不管？",
+      "url": "https://x.com/Gorden_Sun/status/2138449082826014865",
+      "published_at": "2026-12-31T01:36:06Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "YouTube Music 推荐 AI 音乐",
+      "reply_hook": "可补充 AI 音乐在 YouTube Music 中的识别率与用户满意度实测",
+      "score": 80
+    },
+    {
+      "id": "8921b73e7ec9",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "【紧急提醒】🚨🚨🚨 所有正在使用 Muse 的兄弟，今天先别急着折腾新 Skill，从12月30号开始，已经出现大批量账号需要过真人验证了❗️❗️ 赶紧给自己的 Muse 做一次完整备份！🤯 你可能不",
+      "url": "https://x.com/Jerry8erur/status/2138444611437592592",
+      "published_at": "2026-12-31T01:18:20Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Muse账号需真人验证，备份重要",
+      "reply_hook": "可补充Muse Backup Kit在不同环境下的恢复率实测",
+      "score": 80
     },
     {
       "id": "12685583e4bc",
@@ -527,19 +602,32 @@
       "score": 80
     },
     {
-      "id": "38fd1b18e825",
-      "source": "github",
-      "author": "Natalie Guevara",
-      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-      "published_at": "2026-12-30T16:00:00Z",
+      "id": "a4977d3f0255",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "很多人对王自如的看法还停留在和老罗辩论的时候 但是我确实感觉他现在已经不是之前的王自如了",
+      "url": "https://x.com/Jackywine/status/2138453084615675969",
+      "published_at": "2026-12-31T01:52:00Z",
       "tags": [
-        "AI工具",
-        "开源项目"
+        "行业争议"
       ],
-      "summary": "GitHub 2026 年热门博客文章",
-      "reply_hook": "可补充 GitHub 自动化工具在不同项目中的应用实例",
-      "score": 80
+      "summary": "王自如已不是之前的样子",
+      "reply_hook": "可补充王自如近期言论与之前的对比分析",
+      "score": 60
+    },
+    {
+      "id": "58769775e5f1",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "Ask Me Anything 今天是 12 月 31 日，2026 年的最后一天 大家可以留言问问题，只要我能回答，都会回答 🎉🎉",
+      "url": "https://x.com/imwsl90/status/2138450071415083138",
+      "published_at": "2026-12-31T01:40:02Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "AMA 回答问题",
+      "reply_hook": "可补充 AMA 回答问题的覆盖范围和回答质量评估",
+      "score": 60
     },
     {
       "id": "cf29ef3d0ff0",
@@ -699,20 +787,6 @@
       ],
       "summary": "Linux发行版讨论",
       "reply_hook": "可补充不同Linux版本在AI开发环境下的性能差异",
-      "score": 60
-    },
-    {
-      "id": "d517093c8ad3",
-      "source": "hn",
-      "author": "sundar_p",
-      "title": "Ask HN: How has your attention span changed in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51119725",
-      "published_at": "2026-12-30T15:07:32Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "2026 年注意力变化讨论",
-      "reply_hook": "可补充不同年龄段注意力变化实测对比",
       "score": 60
     },
     {
