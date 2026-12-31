@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T03:01:09Z",
-  "total": 66,
+  "updated_at": "2026-12-31T04:01:13Z",
+  "total": 74,
   "items": [
     {
       "id": "72fdff3ad7e0",
@@ -91,6 +91,81 @@
       "summary": "SpaceX 使用 Anthropic AI 训练 Grok",
       "reply_hook": "可补充 Grok 训练前后在低配环境下的性能差异实测",
       "score": 85
+    },
+    {
+      "id": "3dd7c6a34949",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "跑 Wasm 的地方现在到处都是，浏览器、边缘函数、各种插件系统，字节码都得先编译成机器码才能跑起来，中间这个编译器平时就是个黑盒，它出错了你只能靠测试和线上炸出来才知道。有人在 arXiv 上挂了一",
+      "url": "https://x.com/xqliu/status/2138485297570808241",
+      "published_at": "2026-12-31T04:00:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Wasm 编译器的形式化验证研究",
+      "reply_hook": "可补充形式化验证在不同编译器中的性能对比",
+      "score": 80
+    },
+    {
+      "id": "08058300d514",
+      "source": "x",
+      "author": "@mranti",
+      "title": "AI可以杀死游戏的乐趣。Astra刚出来时，我就给平日打发时间玩的东港纸牌游戏Vibe了求解助手程序，结果让我沮丧。我的胜率是10%，结果AI能做到60%！我用助手去看我做不出来的局如何破解，一些走法",
+      "url": "https://x.com/mranti/status/2138484429077295342",
+      "published_at": "2026-12-31T03:56:33Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI助手破解东港纸牌游戏",
+      "reply_hook": "可补充不同AI模型在Vibe游戏中的胜率与人类对比",
+      "score": 80
+    },
+    {
+      "id": "782de94e6c96",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "同一个提示词，Opus 5.6 跑了 3 小时 2 分钟，GPT-6.3 Astra 只用了 32 分钟。🚗 一辆橙色跑车开过樱花、瀑布、红叶和雪地，停在放烟花的小镇。两版都用 Three.js 一次",
+      "url": "https://x.com/FinanceYF5/status/2138484276698227192",
+      "published_at": "2026-12-31T03:55:57Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "Opus 5.6 和 GPT-6.3 Astra 对比",
+      "reply_hook": "可补充不同硬件环境下两模型的性能差异",
+      "score": 80
+    },
+    {
+      "id": "700868ad5cb1",
+      "source": "x",
+      "author": "@manateelazycat",
+      "title": "最后 100 台低价算力舱了，今天卖完元旦节后每台涨价 2000 我们的算力舱是英伟达的芯片，128G 的显存，2070T 的 FP4算力，4台并联可以跑满血版的 DeepSeek，4台聚合的显存带宽",
+      "url": "https://x.com/manateelazycat/status/2138484067708686340",
+      "published_at": "2026-12-31T03:55:07Z",
+      "tags": [
+        "科研算力",
+        "独立开发"
+      ],
+      "summary": "低价算力舱，英伟达芯片",
+      "reply_hook": "可补充低配环境下显存带宽与TPS实测",
+      "score": 80
+    },
+    {
+      "id": "f014d356ea92",
+      "source": "x",
+      "author": "@lxfater",
+      "title": "前段时间用了一下 OpenAI 的 Skydive，太吃额度了 大概就让它操作了 30 分钟电脑，直接吃掉我 18% 的周额度。平时这点额度拿来写代码，够我跑很久了。 用下来最难受的是，它压根不是单独",
+      "url": "https://x.com/lxfater/status/2138482767088246831",
+      "published_at": "2026-12-31T03:49:57Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "OpenAI Skydive 耗费额度过高",
+      "reply_hook": "可补充 Skydive 与 Mossdive 在语音交互延迟和任务切换效率上的对比",
+      "score": 80
     },
     {
       "id": "b4ea2396bd31",
@@ -632,6 +707,35 @@
       "score": 80
     },
     {
+      "id": "7f8494dafaf3",
+      "source": "x",
+      "author": "@ZaynHao",
+      "title": "大部分邮件 App 都提供了“撤销发送”的功能，Fog Mail 也是如此。 但是我自己是一个几乎 99% 都不会使用撤销发送功能的人， 如果你也是，可以在设置里关闭，这样就可以有一个更短和流畅的发送",
+      "url": "https://x.com/ZaynHao/status/2138484075547824621",
+      "published_at": "2026-12-31T03:55:09Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "Fog Mail 的发送功能优化",
+      "reply_hook": "可补充关闭撤销发送功能对不同网络环境的延迟影响实测",
+      "score": 60
+    },
+    {
+      "id": "275ad6618bb5",
+      "source": "x",
+      "author": "@geekbb",
+      "title": "Skydive + iPhone 镜像 我怎么没想到👍",
+      "url": "https://x.com/geekbb/status/2138483713839391178",
+      "published_at": "2026-12-31T03:53:43Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Skydive + iPhone 镜像",
+      "reply_hook": "可补充 Skydive 在不同 iPhone 型号上的性能对比",
+      "score": 60
+    },
+    {
       "id": "db32e3815661",
       "source": "x",
       "author": "@Jackywine",
@@ -890,6 +994,20 @@
       "summary": "HN 讨论视频",
       "reply_hook": "可补充视频内容与实际事件的关联分析",
       "score": 40
+    },
+    {
+      "id": "5a3aeffdeb6f",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "这几年变了很多，也有一些没变，比如：跨年霾。 https://t.co/ehpT2ZeoPs",
+      "url": "https://x.com/tualatrix/status/2138482507062661269",
+      "published_at": "2026-12-31T03:48:55Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "跨年霾问题依旧",
+      "reply_hook": "可补充霾害治理成本与效果实测",
+      "score": 20
     },
     {
       "id": "4d6c56cfd9f6",
