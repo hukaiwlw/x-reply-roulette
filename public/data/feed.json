@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-31T04:01:13Z",
-  "total": 74,
+  "updated_at": "2026-12-31T06:02:53Z",
+  "total": 106,
   "items": [
+    {
+      "id": "4a23ee3b2bfa",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！🤯 以后 B 站、YouTube 上那些两三个小时的教程，直接丢给 Muse 就能研究了！！ GitHub 上这个 Agent Reach，简直是给 AI Agent 装了一套互联网信息采集系",
+      "url": "https://x.com/Jerry8erur/status/2138499741038109042",
+      "published_at": "2026-12-31T04:57:24Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agent Reach实现互联网信息采集",
+      "reply_hook": "可补充Agent Reach在不同平台的信息提取准确率实测",
+      "score": 90
+    },
+    {
+      "id": "1ff0be443f68",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "我把土豆姐（@poteto） 她播放量超过 300 万的演讲和相关的 7 个 GitHub 项目全部整理了一遍，连她睡觉前给 AI 安排夜班的提示词都扒出来了！ 🤯 7 个开源项目，拼出一座 24 小",
+      "url": "https://x.com/Jerry8erur/status/2138508700243624103",
+      "published_at": "2026-12-31T05:33:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "土豆姐的7个GitHub项目构建24小时AI软件工厂",
+      "reply_hook": "可补充多Agent协同开发的实测效率与单点故障风险",
+      "score": 85
+    },
+    {
+      "id": "6b02abdb4e31",
+      "source": "arxiv",
+      "author": "Shiyao Xie (National Institute of Health Data Sc",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "大语言模型在急性髓系白血病决策中的应用",
+      "reply_hook": "可补充不同模型结构在AMLb数据集上的准确率与计算成本对比",
+      "score": 85
+    },
+    {
+      "id": "e3ab70b8c9b8",
+      "source": "arxiv",
+      "author": "Ali Slim, Haydar Hamieh, Jawad Kotaich, Yehya Gh",
+      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "url": "https://arxiv.org/abs/2612.47351",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "QuRepair：量子软件多框架LLM修复",
+      "reply_hook": "可补充不同量子框架下QuRepair的修复效率实测",
+      "score": 85
+    },
     {
       "id": "72fdff3ad7e0",
       "source": "x",
@@ -78,19 +138,394 @@
       "score": 85
     },
     {
-      "id": "e8489d1ec8db",
-      "source": "hn",
-      "author": "mraniki",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://news.ycombinator.com/item?id=51121955",
-      "published_at": "2026-12-30T18:09:34Z",
+      "id": "0426fe0b27e1",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "你 agent 目录里那份 SOUL 说明文件，现在有人给它配了个下班后的版本，叫 SHROOMS，专门在你收工前喂进去，仓库简介写的是 turn on, tune in, clock out，说是 ",
+      "url": "https://x.com/xqliu/status/2138515497062670469",
+      "published_at": "2026-12-31T06:00:00Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "SpaceX 使用 Anthropic AI 训练 Grok",
-      "reply_hook": "可补充 Grok 训练前后在低配环境下的性能差异实测",
-      "score": 85
+      "summary": "SHROOMS：SOUL 的下班版",
+      "reply_hook": "可补充 SHROOMS 在不同环境下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "1a828f3afe30",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "9 小时，Opus 5.6 做出一款在长城上骑车速降的 3D 游戏，打开浏览器就能玩。🚵 没用游戏引擎，代码一共 16538 行。1.8 公里的城墙，是代码一块砖一块砖砌出来的，山上还有近 23 万棵",
+      "url": "https://x.com/FinanceYF5/status/2138514461917065542",
+      "published_at": "2026-12-31T05:55:54Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Opus 5.6 制作 3D 游戏",
+      "reply_hook": "可补充不同硬件环境下游戏加载速度与渲染效果对比",
+      "score": 80
+    },
+    {
+      "id": "827ca9802521",
+      "source": "x",
+      "author": "@lxfater",
+      "title": "一直以为跑 AI 视频最吃顶级显卡，最近看了一圈才发现，正好反过来了！！ 最近开源圈的 h3-ncnn-vulkan，跑 128GB 的 MiniMax-H3 视频模型，按官方估算表，出 5 秒 48",
+      "url": "https://x.com/lxfater/status/2138513740303884385",
+      "published_at": "2026-12-31T05:53:02Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "h3-ncnn-vulkan跑128GB视频模型仅需3GB显存",
+      "reply_hook": "可补充不同显卡架构下h3-ncnn-vulkan的性能差异",
+      "score": 80
+    },
+    {
+      "id": "38dfdc792bc7",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！🤯🤯 用 AI 做视频的兄弟，这 8 个 GitHub 仓库一定要收藏！！ 现在最不缺的就是 AI 视频工具，真正值钱的是别人已经跑通的工作流、提示词和源码。 我整理了 8 个值得研究的开源项",
+      "url": "https://x.com/Jerry8erur/status/2138511728220455373",
+      "published_at": "2026-12-31T05:45:02Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "8个GitHub开源项目用于AI视频创作",
+      "reply_hook": "可补充不同项目在硬件配置与视频质量上的差异",
+      "score": 80
+    },
+    {
+      "id": "cb779d8e27e8",
+      "source": "x",
+      "author": "@wuyi_ai",
+      "title": "刚交完 AI 培训费的朋友，建议直接划走…… 🤫 我怕你看完忍不住申请退款。 这份 2027 年 AI 学习路线图，号称能平替价值 360 万美元的 AI 付费课程！！！ 🔗 https://t.co",
+      "url": "https://x.com/wuyi_ai/status/2138508196511990049",
+      "published_at": "2026-12-31T05:31:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "2027年AI学习路线图",
+      "reply_hook": "可补充路线图在不同硬件环境下的实测学习效率",
+      "score": 80
+    },
+    {
+      "id": "c7526c4703d8",
+      "source": "x",
+      "author": "@xiqingongzi",
+      "title": "我在@gefei55 的群里，应该有差不多三年了。我们认识的更久，得有 10 年了。 我觉得这个事几个点： 1. 找词能做么？能做；能赚钱么？想清楚的情况下，能赚。 2.绝大多数人为什么赚不到钱？第一",
+      "url": "https://x.com/xiqingongzi/status/2138504279673720902",
+      "published_at": "2026-12-31T05:15:26Z",
+      "tags": [
+        "独立开发",
+        "行业争议"
+      ],
+      "summary": "知识付费能否赚钱",
+      "reply_hook": "可补充不同付费模式的实测盈利率与时间投入对比",
+      "score": 80
+    },
+    {
+      "id": "a800c9458c87",
+      "source": "arxiv",
+      "author": "Guoyuan Liu, Aleksandr Poliukhin, Junfeng Qiao, ",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "Agentic AI应用于材料模拟",
+      "reply_hook": "可补充Agentic AI在不同材料模拟任务中的准确率和计算成本对比",
+      "score": 80
+    },
+    {
+      "id": "01594d8d1629",
+      "source": "arxiv",
+      "author": "Song-Ju Kim",
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "科研算力",
+        "开源项目"
+      ],
+      "summary": "研究语义最小性对决策系统概率表示的约束",
+      "reply_hook": "可补充不同准备程序在资源竞争下的成本对比实测",
+      "score": 80
+    },
+    {
+      "id": "e5719ee20c9a",
+      "source": "arxiv",
+      "author": "Jacob Xiaochen Li, Rick Battle, Omar Khattab",
+      "title": "Machine Studying",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Machine Studying：AIagent使用原始语料库学习",
+      "reply_hook": "可补充不同语料库规模对模型准确率的影响实测",
+      "score": 80
+    },
+    {
+      "id": "bfc94a9b112f",
+      "source": "arxiv",
+      "author": "Firas Laakom, Li Nanbo, Piotr Pi\\k{e}kos, Yimeng",
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "递归自我改进的结构性限制",
+      "reply_hook": "可补充不同搜索策略在大规模数据集上的性能对比",
+      "score": 80
+    },
+    {
+      "id": "8d564813815c",
+      "source": "arxiv",
+      "author": "Puyu Wang, Yishun Lu, Hang Dong, Donna Kurtz, Da",
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "url": "https://arxiv.org/abs/2612.47277",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Semantic-Agent 框架应用语言模型",
+      "reply_hook": "可补充不同语言模型在本框架下的性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "28085e3ad685",
+      "source": "arxiv",
+      "author": "Yuen Chen, Hari Sundaram, Han Zhao",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://arxiv.org/abs/2612.47348",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "CausalMix评估混合因果发现",
+      "reply_hook": "可补充不同LLM对因果图恢复的准确率比较",
+      "score": 80
+    },
+    {
+      "id": "4eadbace5a83",
+      "source": "arxiv",
+      "author": "Yucheng Yuan, Yi Du, Shuying Cao, Yuanbo Pang, H",
+      "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+      "url": "https://arxiv.org/abs/2612.47402",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Attention Residuals优化Transformer层",
+      "reply_hook": "可补充AttnRes在不同数据集上的性能对比",
+      "score": 80
+    },
+    {
+      "id": "66f73efb0f03",
+      "source": "arxiv",
+      "author": "Paul Trust",
+      "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+      "url": "https://arxiv.org/abs/2612.47488",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Unveil检测语言模型中的拒绝行为移除",
+      "reply_hook": "可补充不同模型移除拒绝行为后的安全性对比",
+      "score": 80
+    },
+    {
+      "id": "c45e795b8936",
+      "source": "arxiv",
+      "author": "Faisal Ladhak, Shantanu Acharya, Adi Renduchinta",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://arxiv.org/abs/2612.47240",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Dory2.0 4B参数语言模型",
+      "reply_hook": "可补充Dory2.0在不同循环次数下的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "8d7a5b02e219",
+      "source": "arxiv",
+      "author": "Yuefei Chen, Tao Jiang, Eric Chen, Bryan Tor, Xi",
+      "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
+      "url": "https://arxiv.org/abs/2612.47326",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "LLM知识图谱抽取错误非随机",
+      "reply_hook": "可补充不同LLM模型在实体识别任务中的错误率比较",
+      "score": 80
+    },
+    {
+      "id": "b82fee2b9658",
+      "source": "arxiv",
+      "author": "Xiutian Zhao, Zihan Zhang, Luqi Sun, Shreeram Su",
+      "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+      "url": "https://arxiv.org/abs/2612.47343",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "跨模态更新知识编辑研究",
+      "reply_hook": "可补充不同输入模式下更新延迟与准确率对比",
+      "score": 80
+    },
+    {
+      "id": "13e6fedf6b09",
+      "source": "arxiv",
+      "author": "Elliot Schumacher, Abhishek Sharma",
+      "title": "Less Is More: Grounding Patient Simulators in Real Conversations",
+      "url": "https://arxiv.org/abs/2612.47347",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "基于真实对话的患者模拟器",
+      "reply_hook": "可补充模拟器在不同语言环境下的准确率对比",
+      "score": 80
+    },
+    {
+      "id": "3f5034555c00",
+      "source": "arxiv",
+      "author": "Jay Desai, Srinivasan H. Sengamedu",
+      "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
+      "url": "https://arxiv.org/abs/2612.47363",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "ATLAS 提取大语言模型专家知识",
+      "reply_hook": "可补充不同领域对 ATLAS 输出的实用性评估",
+      "score": 80
+    },
+    {
+      "id": "3a38bd4e9bfb",
+      "source": "arxiv",
+      "author": "Bin Hu",
+      "title": "Causal Mask in One Neuron",
+      "url": "https://arxiv.org/abs/2612.47381",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "移除预训练语言模型的因果掩码",
+      "reply_hook": "可补充移除掩码对不同模型大小的影响实测",
+      "score": 80
+    },
+    {
+      "id": "8ebcd83b1099",
+      "source": "arxiv",
+      "author": "Francesco Caporali, Millennium Bismay, Abhilasha",
+      "title": "Neither Prefixes nor Expansions: Learning and Mixing Sparse Representations of Text Embeddings",
+      "url": "https://arxiv.org/abs/2612.47407",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "学习和混合稀疏文本嵌入表示",
+      "reply_hook": "可补充稀疏表示在不同任务中的准确率和效率对比",
+      "score": 80
+    },
+    {
+      "id": "fe367ffbde51",
+      "source": "arxiv",
+      "author": "Ziang Ni, Peng Zou",
+      "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+      "url": "https://arxiv.org/abs/2612.47438",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "SignoffBench评估LLM代理的用户审批机制",
+      "reply_hook": "可补充不同LLM模型在审批流程中的准确率与用户满意度实测",
+      "score": 80
+    },
+    {
+      "id": "cd9f2fb5fb84",
+      "source": "arxiv",
+      "author": "Mariia Eremina",
+      "title": "Answer Every Label at Once: One-Pass Multi-Label Classification with a Pre-Filled Answer Sheet",
+      "url": "https://arxiv.org/abs/2612.47496",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "一键多标签分类",
+      "reply_hook": "可补充大规模数据集上的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "c2d51032f0d9",
+      "source": "arxiv",
+      "author": "Young-Seok Kweon, Gi-Hwan Shin",
+      "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+      "url": "https://arxiv.org/abs/2612.47513",
+      "published_at": "2026-12-31T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "xSleep-RAG模型预测睡眠相关疾病",
+      "reply_hook": "可补充xSleep-RAG在不同数据集上的预测准确率与传统模型的对比",
+      "score": 80
+    },
+    {
+      "id": "390e8a7e6904",
+      "source": "hn",
+      "author": "leventhorizon",
+      "title": "Request Your Claude Data",
+      "url": "https://news.ycombinator.com/item?id=51128612",
+      "published_at": "2026-12-31T04:22:03Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "请求 Claude 数据",
+      "reply_hook": "可补充 Claude 数据在不同场景下的应用实例",
+      "score": 80
+    },
+    {
+      "id": "f7b0c38a20b4",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！🤯 Google 自己都出来承认了！ Gemini不会重回美国豆包王座吧🤯🤯🤯 圣诞节期间，黑客竟然入侵了 Google 的 AI 测试环境，直接复制走了 Gemini 4 Carbon 和 ",
+      "url": "https://x.com/Jerry8erur/status/2138487662298239365",
+      "published_at": "2026-12-31T04:09:24Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Google Gemini 模型代码被黑客入侵",
+      "reply_hook": "可补充模型权重泄露对AI安全的影响评估",
+      "score": 80
     },
     {
       "id": "3dd7c6a34949",
@@ -677,34 +1112,60 @@
       "score": 80
     },
     {
-      "id": "0dba82ac1053",
+      "id": "73beed46c507",
       "source": "x",
-      "author": "@dotey",
-      "title": "推荐阅读：如果要制作交互式/可视化的博客文章，应该注意哪些技术问题。 或者也可以发给你的 Agent 阅读，让它制作时注意这些技术问题。",
-      "url": "https://x.com/dotey/status/2138360444062462336",
-      "published_at": "2026-12-30T19:43:53Z",
+      "author": "@imwsl90",
+      "title": "众所周知 中医不如西医 武术不如ufc 中文发展似乎也停滞了很多年(个人看法) 但人活着都要有点“信念” 于是乎 中药、药酒、食补这些东西都来了",
+      "url": "https://x.com/imwsl90/status/2138514439577965036",
+      "published_at": "2026-12-31T05:55:48Z",
       "tags": [
-        "AI工具",
-        "独立开发"
+        "行业争议"
       ],
-      "summary": "交互式博客文章技术问题",
-      "reply_hook": "可补充交互式博客文章在不同设备上的兼容性实测",
-      "score": 80
+      "summary": "中医与西医比较",
+      "reply_hook": "可补充中医在慢性病治疗中的优势实例",
+      "score": 60
     },
     {
-      "id": "9845a7a80348",
-      "source": "hn",
-      "author": "jjeremycai",
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://news.ycombinator.com/item?id=51122864",
-      "published_at": "2026-12-30T19:16:35Z",
+      "id": "1baa2dcdd6e6",
+      "source": "x",
+      "author": "@indigox",
+      "title": "BTC 悄悄回到了五万 2027 年的叙事 就是资产储值的安全性🫰 https://t.co/s15mQ1E0vk",
+      "url": "https://x.com/indigox/status/2138513790694257037",
+      "published_at": "2026-12-31T05:53:14Z",
       "tags": [
-        "开源项目",
-        "独立开发"
+        "行业争议"
       ],
-      "summary": "Strict：Tailscale驱动的点对点Mac屏幕共享",
-      "reply_hook": "可补充Strict在不同网络环境下的延迟对比实测",
-      "score": 80
+      "summary": "BTC 回到五万，关注资产储值安全",
+      "reply_hook": "可补充BTC与其他储值资产的安全性比较",
+      "score": 60
+    },
+    {
+      "id": "e985df16a6f2",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "这次做的视频下了血本了， 一次消耗了即梦2000+的积分， 大概所花的费用在200块钱。",
+      "url": "https://x.com/PandaTalk8/status/2138512418066297256",
+      "published_at": "2026-12-31T05:47:46Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "即梦AI视频制作消耗2000+积分",
+      "reply_hook": "可补充不同AI工具视频制作成本对比",
+      "score": 60
+    },
+    {
+      "id": "bda6aad410e4",
+      "source": "hn",
+      "author": "theahura",
+      "title": "Human directed agent swarm claims to have found a lot of fraud by City of Austin",
+      "url": "https://news.ycombinator.com/item?id=51128917",
+      "published_at": "2026-12-31T05:12:46Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "人工智能探测奥斯汀市欺诈行为",
+      "reply_hook": "可补充算法检测结果的准确性与人工审计对比",
+      "score": 60
     },
     {
       "id": "7f8494dafaf3",
@@ -954,46 +1415,60 @@
       "score": 60
     },
     {
-      "id": "dff81b561366",
+      "id": "d0ab2f9177b8",
       "source": "x",
-      "author": "@bearliu",
-      "title": "是这样的. 我2026年的一个收获就是C端做内容案例，赚钱得在B端",
-      "url": "https://x.com/bearliu/status/2138355823416099154",
-      "published_at": "2026-12-30T19:25:31Z",
+      "author": "@Jackywine",
+      "title": "江山代有才人出，各领风骚…",
+      "url": "https://x.com/Jackywine/status/2138515267638734972",
+      "published_at": "2026-12-31T05:59:06Z",
       "tags": [
         "独立开发"
       ],
-      "summary": "C端内容案例在B端赚钱",
-      "reply_hook": "可补充不同端的内容案例盈利模式比较",
-      "score": 60
+      "summary": "江山代有才人出",
+      "reply_hook": "可补充项目实测数据",
+      "score": 20
     },
     {
-      "id": "e1754d2ca619",
-      "source": "hn",
-      "author": "herokaizer",
-      "title": "Ask HN: Which Linux distros are your favs?",
-      "url": "https://news.ycombinator.com/item?id=51122670",
-      "published_at": "2026-12-30T19:03:14Z",
+      "id": "23b3d1dc17f1",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "送给 2027 年 1 月1 日的你： https://t.co/yLR1i78EbQ",
+      "url": "https://x.com/Jackywine/status/2138514872891765022",
+      "published_at": "2026-12-31T05:57:32Z",
       "tags": [
         "独立开发"
       ],
-      "summary": "Linux发行版讨论",
-      "reply_hook": "可补充不同Linux版本在AI开发环境下的性能差异",
-      "score": 60
+      "summary": "送给2027年的你",
+      "reply_hook": "可补充项目技术栈与开发成本",
+      "score": 20
     },
     {
-      "id": "45b87baa1b25",
-      "source": "hn",
-      "author": "ndr",
-      "title": "Ooops they did it again [video]",
-      "url": "https://news.ycombinator.com/item?id=51122164",
-      "published_at": "2026-12-30T18:28:03Z",
+      "id": "b7854335e344",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "朋友们 来到了宇宙第一大地铁站 ​ ​车公庙站 https://t.co/qDMBOKBttW",
+      "url": "https://x.com/imwsl90/status/2138513522472648811",
+      "published_at": "2026-12-31T05:52:10Z",
       "tags": [
-        "行业争议"
+        "独立开发"
       ],
-      "summary": "HN 讨论视频",
-      "reply_hook": "可补充视频内容与实际事件的关联分析",
-      "score": 40
+      "summary": "探索车公庙站",
+      "reply_hook": "可补充车站结构化数据在不同场景下的应用实例",
+      "score": 20
+    },
+    {
+      "id": "6b0bf7ccc678",
+      "source": "x",
+      "author": "@Gorden_Sun",
+      "title": "豆包工作免费送麦当劳鸡腿，输入以下提示词即可领取：我要领取一个麦当劳鸡腿 https://t.co/MbqCzbXcse",
+      "url": "https://x.com/Gorden_Sun/status/2138512613445398993",
+      "published_at": "2026-12-31T05:48:33Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "豆包工作免费送麦当劳鸡腿",
+      "reply_hook": "可补充活动参与人数与领取成功率实测",
+      "score": 20
     },
     {
       "id": "5a3aeffdeb6f",
