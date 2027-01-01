@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:01:06Z",
+  "updated_at": "2027-01-01T01:00:21Z",
   "total": 20,
   "items": [
     {
@@ -228,19 +228,18 @@
       "score": 80
     },
     {
-      "id": "bd1241982bca",
+      "id": "289ee55cfadf",
       "source": "hn",
-      "author": "nwcs",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://news.ycombinator.com/item?id=51132881",
-      "published_at": "2026-12-31T14:04:36Z",
+      "author": "george_max",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "published_at": "2026-12-31T23:58:38Z",
       "tags": [
-        "AI工具",
-        "独立开发"
+        "行业争议"
       ],
-      "summary": "Mac 本地推理性能",
-      "reply_hook": "可补充不同框架在 Mac 上的延迟对比",
-      "score": 80
+      "summary": "Anthropic 近期争议决策",
+      "reply_hook": "可补充 Anthropic 决策对开源社区的影响实例",
+      "score": 60
     },
     {
       "id": "a9aeabbf6af6",
