@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-01T14:28:21Z",
-  "total": 89,
+  "updated_at": "2027-01-01T23:01:30Z",
+  "total": 57,
   "items": [
+    {
+      "id": "fd7000602dea",
+      "source": "hn",
+      "author": "mattgodbolt",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://news.ycombinator.com/item?id=51146566",
+      "published_at": "2027-01-01T13:29:19Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "OoOpsie：乱序流水线模拟器",
+      "reply_hook": "可补充OoOpsie在不同硬件环境下的模拟延迟对比",
+      "score": 85
+    },
+    {
+      "id": "a4b09ac8ea2b",
+      "source": "hn",
+      "author": "DGAP",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "published_at": "2027-01-01T13:04:49Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "开发者讨论AI取代开发者的职业转变",
+      "reply_hook": "可补充不同编程语言的AI自动化程度与开发效率对比",
+      "score": 85
+    },
     {
       "id": "192ca55e248f",
       "source": "x",
@@ -18,79 +48,244 @@
       "score": 85
     },
     {
-      "id": "e25ffcec5f2e",
+      "id": "6f4c799c0cac",
       "source": "x",
-      "author": "@ccllccllcl",
-      "title": "任天堂法务部元旦怕是休不踏实了 😂 前苹果工程师用 2,200 个 Agent 干了 3 天，把 22 年前的《宝可梦 绿宝石》实时换成现代 3D，直接开源！ 它不是重制版，底层跑的还是你自己的原版 ",
-      "url": "https://x.com/ccllccllcl/status/2138947519128424507",
-      "published_at": "2027-01-01T10:36:42Z",
+      "author": "@FinanceYF5",
+      "title": "这段画面看着像 AI 生成的视频，其实是一个完整的 3D 场景，由艺术家和 GPT-Ada 一起搭出来。🗿 差别在后面：AI 视频出来就是一段成片，想换个角度、调个动作，往往得重新生成。3D 场景里人",
+      "url": "https://x.com/FinanceYF5/status/2139131553812779096",
+      "published_at": "2027-01-01T22:48:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "GPT-Ada 搭建 3D 场景",
+      "reply_hook": "可补充 3D 场景与 AI 视频生成在交互性和后期编辑上的差异实测",
+      "score": 80
+    },
+    {
+      "id": "7c0a32f068c8",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "当年让人抓狂的 Flappy Bird，有人用 Opus 5.6 花 7 小时，做出了写实 3D 版。🐤 玩法没变，还是拍翅膀、钻水管，撞上就结束。整个游戏直接在浏览器里跑，目前要排队才能玩。 正常速",
+      "url": "https://x.com/FinanceYF5/status/2139127024341963001",
+      "published_at": "2027-01-01T22:30:00Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Flappy Bird 3D 版本",
+      "reply_hook": "可补充 Opus 5.6 性能优化实测",
+      "score": 80
+    },
+    {
+      "id": "15f0dbe59bbd",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "有人让 Opus 5.6 花 7 小时预测 2027 年，它列出 18 条头条，判断却比市场保守。🔮 有 9 条能和预测市场对照，8 条它给的概率更低。OpenAI 上半年上市，市场押 59%，它给 ",
+      "url": "https://x.com/FinanceYF5/status/2139122745892110689",
+      "published_at": "2027-01-01T22:13:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Opus 5.6 预测 2027 年事件",
+      "reply_hook": "可补充 Opus 5.6 预测准确率与市场预测对比实测",
+      "score": 80
+    },
+    {
+      "id": "a8e6a0222ecb",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "这段日食短片，画面全靠代码做出来，用的是 OpenAI 的 GPT-Ada。🌒 最见功夫的是光。日食时，树叶间的缝隙像一个个小孔，会把缺了一块的太阳投到墙上。片子里的光斑从圆慢慢变弯，最后满墙都是小月",
+      "url": "https://x.com/FinanceYF5/status/2139116454335389984",
+      "published_at": "2027-01-01T21:48:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "OpenAI GPT-Ada 生成日食短片",
+      "reply_hook": "可补充 GPT-Ada 在低配环境下的渲染性能实测",
+      "score": 80
+    },
+    {
+      "id": "e406b392abfd",
+      "source": "x",
+      "author": "@ounojo",
+      "title": "AI-powered $12,500 glasses are turning golfers into putting machines https://t.co/QpPLXbY5yY",
+      "url": "https://x.com/ounojo/status/2139104382696239123",
+      "published_at": "2027-01-01T21:00:02Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI眼镜提升高尔夫球手技巧",
+      "reply_hook": "可补充AI眼镜在不同光线条件下的识别准确率实测",
+      "score": 80
+    },
+    {
+      "id": "16424d3f7c68",
+      "source": "hn",
+      "author": "freelaptops",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://news.ycombinator.com/item?id=51152038",
+      "published_at": "2027-01-01T20:54:03Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "仅18KiB的C代码即可检测语音",
+      "reply_hook": "可补充小型语音检测模型在嵌入式系统中的实测性能",
+      "score": 80
+    },
+    {
+      "id": "11842da18591",
+      "source": "x",
+      "author": "@CuiMao",
+      "title": "我Grok5的额度已经快要用完了，相信我，绝对会让你彻底忘记ChatGPT和Claude的存在，tiktok什么的已经过时了。接下来就是全民创作的vibecoding时代。因为Grok5会满足你的任何",
+      "url": "https://x.com/CuiMao/status/2139096156416401672",
+      "published_at": "2027-01-01T20:27:20Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Grok5可能超越ChatGPT",
+      "reply_hook": "可补充Grok5与ChatGPT在任务复杂度和延迟上的对比",
+      "score": 80
+    },
+    {
+      "id": "6b5633804325",
+      "source": "x",
+      "author": "@vista8",
+      "title": "发语音的人想省时间，收语音的人也想。 做了个开源的 Mac 语音输入法 Voco。按住右 Option 说话，松手填好文字，看一眼再发。 试试中途改口，说「周四下午三点，不对，周五三点」。输入框里只留",
+      "url": "https://x.com/vista8/status/2139084602140729603",
+      "published_at": "2027-01-01T19:41:26Z",
       "tags": [
         "开源项目",
         "AI工具"
       ],
-      "summary": "前苹果工程师用Agent将《宝可梦 绿宝石》实时换成现代3D",
-      "reply_hook": "可补充Agent数量与渲染质量的关系实测",
-      "score": 85
+      "summary": "Voco 开源 Mac 语音输入法",
+      "reply_hook": "可补充 Voco 在不同口音下的识别准确率实测",
+      "score": 80
     },
     {
-      "id": "f50184159624",
+      "id": "095c65b4e12f",
       "source": "x",
-      "author": "@airjyz",
-      "title": "100万 Token 上下文 + 30Hz 双臂控制，这个组合真正戳中的是长时程记忆和实时性之间的老矛盾。上下文再长，如果控制回路被推理延迟拖住，接触任务里一步迟疑就是失败。接下来最想看的不是 dem",
-      "url": "https://x.com/airjyz/status/2138945774360629670",
-      "published_at": "2027-01-01T10:29:46Z",
+      "author": "@dongxi_nlp",
+      "title": "这次是 Base Model! Apodex 从此前侧重 Deep Research 和多智能体系统，进一步走向了面向科学发现的基础模型。 恭喜 @Apodex_AI 团队！",
+      "url": "https://x.com/dongxi_nlp/status/2139078971174396228",
+      "published_at": "2027-01-01T19:19:03Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Apodex 基础模型面向科学发现",
+      "reply_hook": "可补充基础模型在特定科学任务中的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "5459f29f3dde",
+      "source": "x",
+      "author": "@manateelazycat",
+      "title": "大佬们，跟你们演示一下我们懒猫 AI 隐私输入法的最新功能。就是平常我就直接说话的时候，我手指一放，它就直接识别成中文，就跟豆包语音输入法是一样 But if I want to translate ",
+      "url": "https://x.com/manateelazycat/status/2139067080309899546",
+      "published_at": "2027-01-01T18:31:48Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "懒猫AI隐私输入法新增实时翻译功能",
+      "reply_hook": "可补充实时翻译在不同方言环境下的准确率对比",
+      "score": 80
+    },
+    {
+      "id": "b60e189ac641",
+      "source": "x",
+      "author": "@manateelazycat",
+      "title": "今天看到马斯克 C++ 怼的 Grok 5 很猛呀 其实 C++ 也许是 AI 时代最好的语言 1. AI 时代之前，要考虑抽象和易懂，会用语法比较好的语言， 比如 Python 和 Ruby， 方便",
+      "url": "https://x.com/manateelazycat/status/2139057507868045451",
+      "published_at": "2027-01-01T17:53:46Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "C++可能是AI时代最好的语言",
+      "reply_hook": "可补充C++与Rust在内存安全上的实测对比",
+      "score": 80
+    },
+    {
+      "id": "81e63edaaf15",
+      "source": "hn",
+      "author": "calebj0seph",
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "url": "https://news.ycombinator.com/item?id=51148930",
+      "published_at": "2027-01-01T17:07:50Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Yonder实现SSH远程开发代码实时同步",
+      "reply_hook": "可补充Yonder在不同网络环境下的同步延迟对比",
+      "score": 80
+    },
+    {
+      "id": "b81fc9d30569",
+      "source": "x",
+      "author": "@ounojo",
+      "title": "Tesla shows off two Optimus Robots going head to head in soccer https://t.co/dTMibRjVKK",
+      "url": "https://x.com/ounojo/status/2139040227591438749",
+      "published_at": "2027-01-01T16:45:06Z",
       "tags": [
         "AI工具",
         "科研算力"
       ],
-      "summary": "100万Token上下文+30Hz双臂控制",
-      "reply_hook": "可补充不同延迟下成功率与恢复能力实测",
-      "score": 85
+      "summary": "特斯拉Optimus机器人对战足球",
+      "reply_hook": "可补充机器人足球实战中的决策延迟与传统算法对比",
+      "score": 80
     },
     {
-      "id": "8b9c66e00bd0",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "published_at": "2027-01-01T10:00:14Z",
+      "id": "511a81fa11bc",
+      "source": "hn",
+      "author": "ModelForge",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://news.ycombinator.com/item?id=51148557",
+      "published_at": "2027-01-01T16:38:30Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Claude 新版增加用户追踪功能",
+      "reply_hook": "可补充用户追踪对隐私的影响实测",
+      "score": 80
+    },
+    {
+      "id": "0d418c92aa20",
+      "source": "hn",
+      "author": "tjansen",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://news.ycombinator.com/item?id=51147905",
+      "published_at": "2027-01-01T15:42:20Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Show HN 在 AI 时代的挫败感",
+      "reply_hook": "可补充 AI 生成内容在 Show HN 中的识别率与处理方式",
+      "score": 80
+    },
+    {
+      "id": "c51437d742d7",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！ 做 AI 漫剧最头疼的角色换脸问题，终于让我用muse挖出来了！🤯🤯🤯 MIT 开源协议，免费使用！ 上一秒还是漂亮女主，下一秒切换镜头，直接变成另一个人。 发型变了、眼睛变了、衣服变了，甚",
+      "url": "https://x.com/Jerry8erur/status/2139009751673602479",
+      "published_at": "2027-01-01T14:44:00Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "Render Anything Engine：AI生成视频、3D和游戏",
-      "reply_hook": "可补充不同GPU环境下的渲染速度和质量对比",
-      "score": 85
-    },
-    {
-      "id": "6eb7115aa2a5",
-      "source": "arxiv",
-      "author": "Ian Rios-Sialer, Eli Wang, Adegoke Olubusi",
-      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
-      "url": "https://arxiv.org/abs/2612.49353",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "发现LLMs中的隐蔽群体条件行为",
-      "reply_hook": "可补充不同LLMs模型在群体条件行为检测中的准确率与时间复杂度对比",
-      "score": 85
-    },
-    {
-      "id": "fd2a6a4be591",
-      "source": "arxiv",
-      "author": "Yifei Wang, Benedictus Kent Rachmat, Sky Chenwei",
-      "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
-      "url": "https://arxiv.org/abs/2612.49349",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "大语言模型中推理过程与问题相关性研究",
-      "reply_hook": "可补充不同规模模型在特定任务上的推理准确率与时间复杂度对比",
-      "score": 85
+      "summary": "muse-video-character-consistency解决AI漫剧角色",
+      "reply_hook": "可补充不同模型在角色换脸问题上的成功率与耗时对比",
+      "score": 80
     },
     {
       "id": "c177a2a0c54d",
@@ -105,6 +300,21 @@
       ],
       "summary": "独立开发者分享2027年展望",
       "reply_hook": "可补充独立开发项目的收入与时间管理实测",
+      "score": 80
+    },
+    {
+      "id": "0cd76b46ab14",
+      "source": "hn",
+      "author": "newswangerd",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "published_at": "2027-01-01T14:12:19Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "避免AI锁定的工具讨论",
+      "reply_hook": "可补充开源AI框架在不同硬件上的性能对比",
       "score": 80
     },
     {
@@ -183,708 +393,192 @@
       "score": 80
     },
     {
-      "id": "fb2e6cdfb6db",
+      "id": "1f66ccd68744",
       "source": "x",
-      "author": "@geekbb",
-      "title": "未来家电的正确方向，就是统一向 AI Agent 开放接口。把网络、Homelab、摄像头、热水器、洗衣机、冰箱、微波炉，连同水、电、燃气全部交给 AI 统筹调度，单是省下来的电费就很可观，普通家庭其",
-      "url": "https://x.com/geekbb/status/2138980566876004395",
-      "published_at": "2027-01-01T12:48:02Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "家电向AI Agent开放接口",
-      "reply_hook": "可补充不同AI调度算法在家电能耗优化中的实测对比",
-      "score": 80
-    },
-    {
-      "id": "21f74f94fecf",
-      "source": "hn",
-      "author": "azalemeth",
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "published_at": "2027-01-01T12:02:37Z",
+      "author": "@jesselaunz",
+      "title": "怪不得我自己网站stripe的failed payment这么多了 银行系统也过于谨慎了吧 我付给Google workspace的订阅费被ANZ拦下。这订阅都超过10年了吧，怎么还block了 ht",
+      "url": "https://x.com/jesselaunz/status/2139128525177364980",
+      "published_at": "2027-01-01T22:35:58Z",
       "tags": [
         "行业争议"
       ],
-      "summary": "Anthropic 邮箱无法更改",
-      "reply_hook": "可补充类似服务的账号管理比较",
-      "score": 80
+      "summary": "ANZ拦截Google Workspace订阅费",
+      "reply_hook": "可补充不同银行系统对长期订阅的拦截率比较",
+      "score": 60
     },
     {
-      "id": "89c956ab1bb3",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "published_at": "2027-01-01T12:00:17Z",
+      "id": "e2a9be3b6877",
+      "source": "x",
+      "author": "@yucheng",
+      "title": "Hey @boardyai, the Boston tech scene is trending right now. I think you could add real value by help",
+      "url": "https://x.com/yucheng/status/2139119067198112067",
+      "published_at": "2027-01-01T21:58:23Z",
       "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Agent Sprite Forge 生成 2D 游戏艺术",
-      "reply_hook": "可补充不同风格转换的视觉效果对比实测",
-      "score": 80
-    },
-    {
-      "id": "86cd17b5526e",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "published_at": "2027-01-01T12:00:17Z",
-      "tags": [
-        "开源项目",
+        "独立开发",
         "AI工具"
       ],
-      "summary": "MinerU 将复杂文档转换为 LLM 可读格式",
-      "reply_hook": "可补充 MinerU 在不同文档类型下的解析准确率实测",
-      "score": 80
+      "summary": "Boston 科技圈趋势",
+      "reply_hook": "可补充本地连接工具在不同城市的实测效果",
+      "score": 60
     },
     {
-      "id": "2c7b3111701b",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "published_at": "2027-01-01T12:00:17Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Firecrawl知识基础设施",
-      "reply_hook": "可补充Firecrawl在分布式环境下的扩展性实测",
-      "score": 80
-    },
-    {
-      "id": "e0c5c7df4a62",
+      "id": "1cc06d268192",
       "source": "x",
-      "author": "@wangdefou",
-      "title": "这个比喻太扎心了，现在的大模型就像一个没上过一天班、光靠做课后题长大的学生，直接空降干大厂高级工程师的活，居然还真顶住了😂 等哪天 AI 学会在真实工作里边干边复盘，职场才算真正大洗牌。 https:",
-      "url": "https://x.com/wangdefou/status/2138966465990811655",
-      "published_at": "2027-01-01T11:52:00Z",
+      "author": "@jesselaunz",
+      "title": "opus当导演跑视频基本上也不需要专门提示多音字了，自动帮我审核 这两期庄子，我自己复核的时候居然都没有啥多音字读错的 https://t.co/BKnBFetozM",
+      "url": "https://x.com/jesselaunz/status/2139105166184116283",
+      "published_at": "2027-01-01T21:03:08Z",
       "tags": [
-        "AI工具",
-        "行业争议"
+        "AI工具"
       ],
-      "summary": "大模型像没工作经验的学生",
-      "reply_hook": "可补充大模型在实际项目中的失败案例与改进路径",
-      "score": 80
+      "summary": "opus自动审核多音字",
+      "reply_hook": "可补充opus在不同语料库中的准确率实测",
+      "score": 60
     },
     {
-      "id": "077385ecdcb1",
+      "id": "a0bf79121b1f",
       "source": "x",
-      "author": "@Jiaxi_Cui",
-      "title": "如果你有幸在前 AI 时代学过基础的算法课，就知道现在的 RSI（Recursive Self-Improvement） 其实只是 ISI（Iterative Self-Improvement）",
-      "url": "https://x.com/Jiaxi_Cui/status/2138964859425612054",
-      "published_at": "2027-01-01T11:45:37Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "RSI 其实是 ISI",
-      "reply_hook": "可补充 RSI 与 ISI 在不同复杂度任务中的性能对比",
-      "score": 80
-    },
-    {
-      "id": "820c0723c009",
-      "source": "x",
-      "author": "@wangdefou",
-      "title": "以前用 AI 剪视频最头疼的就是「黑盒抽卡」，生成完不满意连微调都没地方下手，Flova AI 12 月 28 日发了桌面端剪辑工作台 Flova Koda，这个思路挺对路🐂🍺 它没有只吐一条改不了的",
-      "url": "https://x.com/wangdefou/status/2138960426297631166",
-      "published_at": "2027-01-01T11:28:00Z",
+      "author": "@ounojo",
+      "title": "AI, Robots, Cars will be new normal in 2027 https://t.co/TtqgXxjfHa",
+      "url": "https://x.com/ounojo/status/2139103579222979037",
+      "published_at": "2027-01-01T20:56:50Z",
       "tags": [
         "AI工具",
         "独立开发"
       ],
-      "summary": "Flova AI 发布桌面端剪辑工作台 Flova Koda",
-      "reply_hook": "可补充 Flova Koda 在不同硬件配置下的性能对比",
-      "score": 80
+      "summary": "2027年AI机器人汽车将成为新常态",
+      "reply_hook": "可补充不同领域AI应用的成本效益分析",
+      "score": 60
     },
     {
-      "id": "00020648d29c",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "卧槽！！打开18🔞 🤯 1400个人体姿势模版，终于不用再为人物摆什么姿势绞尽脑汁了！！ Muse给我挖到一个 GitHub 开源项目：AI Pose Gallery，直接给你的 Muse 配备了一套",
-      "url": "https://x.com/Jerry8erur/status/2138956711528726939",
-      "published_at": "2027-01-01T11:13:14Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "AI Pose Gallery 开源项目提供人体姿势模板",
-      "reply_hook": "可补充 AI Pose Gallery 在不同绘画软件中的兼容性实测",
-      "score": 80
-    },
-    {
-      "id": "1b22c10df322",
-      "source": "x",
-      "author": "@huangyun_122",
-      "title": "哈，爱死 QWen 这款破甲模型了 老牌破甲玩家 AtomicChat 放出了 Qwen4-35B-A3B-Uncensored-GGUF 权重，量化 AD-IQ4_X5 只有 35G 1/ 全世界都",
-      "url": "https://x.com/huangyun_122/status/2138954724317732917",
-      "published_at": "2027-01-01T11:05:20Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "QWen破甲模型权重发布",
-      "reply_hook": "可补充QWen在不同硬件下的性能对比实测",
-      "score": 80
-    },
-    {
-      "id": "8a2a42c54ae0",
-      "source": "x",
-      "author": "@wangdefou",
-      "title": "一人做动画片最劝退的从来不是没想法，而是把脑海中的想法具象化地展现为视觉上的内容。 海外创作者 DeRonin_ 直接搭了一套自动化 AI 动画工厂。以前做一条 4 分钟、120 多个镜头的打斗短片，",
-      "url": "https://x.com/wangdefou/status/2138954639655551038",
-      "published_at": "2027-01-01T11:05:00Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "AI动画工厂提高动画制作效率",
-      "reply_hook": "可补充AI动画工厂在不同硬件配置下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "952827d7df71",
-      "source": "x",
-      "author": "@wangdefou",
-      "title": "很多人看 Groq 免费 API 额度（每天 100 次请求）觉得太鸡肋，拿去跟顶流闭源模型硬刚肯定没戏。 但如果你换个思路，不把它当主模型，而是当成本地工作流的“免费极速外挂”，能玩出不少邪修用法👇",
-      "url": "https://x.com/wangdefou/status/2138949856911639005",
-      "published_at": "2027-01-01T10:46:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Groq免费API额度可用作工作流外挂",
-      "reply_hook": "可补充Groq与闭源模型在特定任务上的准确率和延迟对比",
-      "score": 80
-    },
-    {
-      "id": "da6c85b9ee0b",
-      "source": "x",
-      "author": "@RisingSayak",
-      "title": "Woke up in the new year and chose ~violence~ a new release 💥 Releasing Inkling-2-Mini-shader-adapter",
-      "url": "https://x.com/RisingSayak/status/2138946011263652113",
-      "published_at": "2027-01-01T10:30:43Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Inkling-2-Mini-shader-adapter 通过 RL 生成渲染",
-      "reply_hook": "可补充 Inkling-2-Mini-shader-adapter 在不同视频复杂度下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "ce4f00bef761",
-      "source": "x",
-      "author": "@airjyz",
-      "title": "每日硬核技术论文拆解，今天拆解的论文是《Semi-Privileged Critics for Real-World RL》 作者与发布时间：Himanshu Gaurav Singh、Fazal M",
-      "url": "https://x.com/airjyz/status/2138945633008365884",
-      "published_at": "2027-01-01T10:29:13Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "拆解《Semi-Privileged Critics for Real-Worl",
-      "reply_hook": "可补充实测Semi-Privileged Critics在不同RL场景下的性能对比",
-      "score": 80
-    },
-    {
-      "id": "e0f906740cde",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "soxoj/maigret",
-      "url": "https://github.com/soxoj/maigret",
-      "published_at": "2027-01-01T10:00:14Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "Maigret 开源项目收集用户名信息",
-      "reply_hook": "可补充 Maigret 在不同网络环境下的数据收集速度与准确率实测",
-      "score": 80
-    },
-    {
-      "id": "ab15f474a276",
-      "source": "github",
-      "author": "GitHub Trending Python (mshibanami RSS)",
-      "title": "bytedance/deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "published_at": "2027-01-01T10:00:14Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "Bytedance 开源长期 SuperAgent 框架 Deer-Flow",
-      "reply_hook": "可补充 Deer-Flow 在大规模任务中的性能和资源占用实测",
-      "score": 80
-    },
-    {
-      "id": "1a01afe6b15e",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "published_at": "2027-01-01T10:00:14Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "Shannon：AI 网络安全测试工具",
-      "reply_hook": "可补充 Shannon 在不同编程语言项目中的漏洞检测准确率实测",
-      "score": 80
-    },
-    {
-      "id": "a3c4ce3df00d",
-      "source": "github",
-      "author": "GitHub Trending TypeScript (mshibanami RSS)",
-      "title": "Bennettxai/FounderOS",
-      "url": "https://github.com/Bennettxai/FounderOS",
-      "published_at": "2027-01-01T10:00:14Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "FounderOS 2.0：开源的AI辅助商业指挥中心",
-      "reply_hook": "可补充FounderOS在不同硬件配置下的性能对比实测",
-      "score": 80
-    },
-    {
-      "id": "08e75ffb3450",
-      "source": "x",
-      "author": "@wuyi_ai",
-      "title": "兄弟们，建议收藏，但不建议转发到公司群……🤫 用好了是下班神器，被老板发现了就是加班神器。 一口气整理了 GitHub 上 9 大领域、95 个宝藏 AI 项目！！！ 写文章、做 PPT、剪视频、搞设",
-      "url": "https://x.com/wuyi_ai/status/2138936267085869499",
-      "published_at": "2027-01-01T09:52:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "GitHub 上 95 个宝藏 AI 项目",
-      "reply_hook": "可补充这些 AI 项目在实际工作中的应用场景和效率提升实例",
-      "score": 80
-    },
-    {
-      "id": "5be2b7560c1b",
+      "id": "62847ff438bd",
       "source": "hn",
-      "author": "handfuloflight",
-      "title": "Apodex Flash – AI Foundation Model for Scientific Discovery",
-      "url": "https://news.ycombinator.com/item?id=51144539",
-      "published_at": "2027-01-01T09:11:08Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "Apodex Flash AI模型用于科学发现",
-      "reply_hook": "可补充Apodex Flash在不同科学领域的实测效果",
-      "score": 80
-    },
-    {
-      "id": "4fb164094e81",
-      "source": "x",
-      "author": "@wangdefou",
-      "title": "平时想换着试好几家开源大模型，又懒得每个平台都去注册、充钱、记一堆密钥，可以记住 OpenRouter 这条免费通道。 它相当于大模型聚合总台，里面所有名字带 :free 后缀的模型都能直接免费调，注",
-      "url": "https://x.com/wangdefou/status/2138910346454946300",
-      "published_at": "2027-01-01T08:09:00Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "OpenRouter 免费开源大模型聚合平台",
-      "reply_hook": "可补充 OpenRouter 限流规则对实测性能的影响",
-      "score": 80
-    },
-    {
-      "id": "68eff10da559",
-      "source": "x",
-      "author": "@CuiMao",
-      "title": "一切都来得都那么突然 当地时间 12 月 31 日清晨，Anthropic 首席执行官达里奥·阿莫代伊被发现于加利福尼亚州的家中。 被发现时，他面色苍白，语无伦次，因为Grok5 超凡的代码能力让他眩",
-      "url": "https://x.com/CuiMao/status/2138903623602245730",
-      "published_at": "2027-01-01T07:42:17Z",
-      "tags": [
-        "AI工具",
-        "行业争议"
-      ],
-      "summary": "Anthropic CEO 遭遇 Grok5 代码能力",
-      "reply_hook": "可补充 Grok5 代码能力的技术细节与安全隐患",
-      "score": 80
-    },
-    {
-      "id": "00cfde7adeb4",
-      "source": "x",
-      "author": "@airjyz",
-      "title": "每日硬核技术论文拆解，今天拆解的论文是《HARP: Hindsight Reflection Autonomously Improves Robot Policies》 作者与发布时间：Catheri",
-      "url": "https://x.com/airjyz/status/2138901708122038691",
-      "published_at": "2027-01-01T07:34:40Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "HARP论文：反思机器人策略",
-      "reply_hook": "可补充HARP算法在不同机器人环境下的适应性实测",
-      "score": 80
-    },
-    {
-      "id": "b6492d5c6545",
-      "source": "x",
-      "author": "@ccllccllcl",
-      "title": "原来一个人做 YouTube、小红书、抖音视频，GitHub 上连一整支 AI 视频团队都给你配齐了。 从扒爆款选题、捏主播音色、写代码出画面，到删口误、对字幕、长拆短，全都有活跃开源方案。 逐条验过",
-      "url": "https://x.com/ccllccllcl/status/2138897608324378902",
-      "published_at": "2027-01-01T07:18:23Z",
+      "author": "pizlonator",
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://news.ycombinator.com/item?id=51151467",
+      "published_at": "2027-01-01T20:03:12Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "GitHub 上有 AI 视频团队开源方案",
-      "reply_hook": "可补充不同开源方案在实际视频制作中的性能差异",
-      "score": 80
+      "summary": "Fil-C的遗产能力模型",
+      "reply_hook": "可补充Legacy Capability Models在不同AI框架下的性能对比",
+      "score": 60
     },
     {
-      "id": "870735087e3a",
+      "id": "93ab5c33a5c7",
       "source": "x",
-      "author": "@gdb",
-      "title": "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ",
-      "url": "https://x.com/gdb/status/2138893070368436303",
-      "published_at": "2027-01-01T07:00:21Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "AGI惠及人类",
-      "reply_hook": "可补充AGI落地场景的成本与延迟对比",
-      "score": 80
-    },
-    {
-      "id": "83aeed23ff1b",
-      "source": "hn",
-      "author": "photofold3d",
-      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-      "url": "https://news.ycombinator.com/item?id=51143447",
-      "published_at": "2027-01-01T06:00:27Z",
+      "author": "@yucheng",
+      "title": "Loving all the Boston founders and builders on my timeline lately. Hope it doesn't drift back to bei",
+      "url": "https://x.com/yucheng/status/2139088265949143446",
+      "published_at": "2027-01-01T19:55:59Z",
       "tags": [
         "独立开发",
         "开源项目"
       ],
-      "summary": "PhotoBomb3D 实现图像打印并折叠成 3D 立方体",
-      "reply_hook": "可补充不同图像类型在折叠过程中的失真率实测",
-      "score": 80
+      "summary": "开源算法促进生态系统",
+      "reply_hook": "可补充开源算法在不同社区的实测效果",
+      "score": 60
     },
     {
-      "id": "ac488cbea4f7",
+      "id": "f73b0657b50d",
       "source": "x",
-      "author": "@Jerry8erur",
-      "title": "卧槽！！给 Muse 装上这个 Skill，AI 美女终于不用每张照片都摆同一个姿势了！！🤯 想给 AI 模特拍写真，却总是手不知道往哪放、腿不知道怎么摆、拍出来的姿势千篇一律？ 这个 GitHub ",
-      "url": "https://x.com/Jerry8erur/status/2138869710800486816",
-      "published_at": "2027-01-01T05:27:31Z",
+      "author": "@kevinzhow",
+      "title": "Flash 小游戏文艺复兴了",
+      "url": "https://x.com/kevinzhow/status/2139083102999937458",
+      "published_at": "2027-01-01T19:35:28Z",
       "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "ai-portrait-pose-skill 项目提供 AI 写真动作素材库",
-      "reply_hook": "可补充 ai-portrait-pose-skill 在不同 AI 模型下的兼容性实测",
-      "score": 80
-    },
-    {
-      "id": "ed8be17efa55",
-      "source": "arxiv",
-      "author": "Shih-Hsuan Chiu, Ming-Syan Chen",
-      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model ",
-      "url": "https://arxiv.org/abs/2612.49216",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
         "独立开发"
       ],
-      "summary": "SLMCoach优化小型语言模型推理",
-      "reply_hook": "可补充SLMCoach在不同边缘设备上的延迟对比",
-      "score": 80
+      "summary": "Flash 小游戏复兴",
+      "reply_hook": "可补充 Flash 小游戏在现代浏览器兼容性实测",
+      "score": 60
     },
     {
-      "id": "53f01f9d4d73",
-      "source": "arxiv",
-      "author": "Mir Arshad Ali Talpur",
-      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under t",
-      "url": "https://arxiv.org/abs/2612.49247",
-      "published_at": "2027-01-01T05:00:00Z",
+      "id": "28d3933471ab",
+      "source": "x",
+      "author": "@bearliu",
+      "title": "我的 2026 数据化 · 2/3｜写作与记录 年底算了一下，2026 年口述了 34.3 万中文字的日记，还手写了 7.1 万英文词的晨页。前者接近两本中文书，后者大概是一本半《了不起的盖茨比》。 ",
+      "url": "https://x.com/bearliu/status/2139064332663108095",
+      "published_at": "2027-01-01T18:20:53Z",
       "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "EU AI Act下的AI代理人合规数据库",
-      "reply_hook": "可补充不同数据库结构对AI代理人记录的存储效率与安全性对比",
-      "score": 80
-    },
-    {
-      "id": "6df598163a5f",
-      "source": "arxiv",
-      "author": "Eden Gilbert Kiseka, John Paul Rugaba, Rogers Mu",
-      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-      "url": "https://arxiv.org/abs/2612.49257",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Akili：语言模型记忆下先前曝光识别",
-      "reply_hook": "可补充Akili在不同语言数据集下的准确率与召回率实测",
-      "score": 80
-    },
-    {
-      "id": "fd1ba3256c7e",
-      "source": "arxiv",
-      "author": "Jaeseok Kim, Anand Kumar Mishra",
-      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluat",
-      "url": "https://arxiv.org/abs/2612.49295",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "语言模型评估真菌电模式",
-      "reply_hook": "可补充不同模型结构对电模式识别的准确率与时间复杂度对比",
-      "score": 80
-    },
-    {
-      "id": "69c9e81b10f5",
-      "source": "arxiv",
-      "author": "Lucky Adoh",
-      "title": "On the reliability of introspective self-reports in language models",
-      "url": "https://arxiv.org/abs/2612.49305",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "语言模型内部状态报告的可靠性研究",
-      "reply_hook": "可补充不同语言模型在特定任务下的报告准确率实测",
-      "score": 80
-    },
-    {
-      "id": "b09d6c3ace9b",
-      "source": "arxiv",
-      "author": "AJ Carl P. Dy, Aivin V. Solatorio Olivier Duprie",
-      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
-      "url": "https://arxiv.org/abs/2612.49306",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "提出基于多模态LLM的人机协同元数据模式开发方法",
-      "reply_hook": "可补充不同元数据模式在多模态LLM下的实测准确率与时间复杂度对比",
-      "score": 80
-    },
-    {
-      "id": "f1ceda270fb9",
-      "source": "arxiv",
-      "author": "David S. Warren, Joost Vennekens, Simon Vandevel",
-      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logi",
-      "url": "https://arxiv.org/abs/2612.49312",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "LPOP Workshop 讨论可信 AI 知识与查询",
-      "reply_hook": "可补充 LPOP Workshop 成果在实际 AI 应用中的复现难度与性能优化",
-      "score": 80
-    },
-    {
-      "id": "7a19a7d45a97",
-      "source": "arxiv",
-      "author": "Agastya Seth, Yash Tomar, Sehej Jain",
-      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
-      "url": "https://arxiv.org/abs/2612.49335",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
         "独立开发"
       ],
-      "summary": "Assayer：边缘设备上的LLM代理编译",
-      "reply_hook": "可补充Assayer在不同边缘设备上的延迟和失败率实测",
-      "score": 80
+      "summary": "2026 年写作数据统计",
+      "reply_hook": "可补充不同写作工具在不同场景下的使用频率与效率实测",
+      "score": 60
     },
     {
-      "id": "dbf1153b1d02",
-      "source": "arxiv",
-      "author": "Caio Theodoro, Jo\\~ao Vitor Basso Sberse, Matheu",
-      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Exp",
-      "url": "https://arxiv.org/abs/2612.49351",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "评估Benchmark审计器的有效性",
-      "reply_hook": "可补充不同审计器在多种评估环境下的准确率和时间复杂度对比",
-      "score": 80
-    },
-    {
-      "id": "67e14067cbea",
-      "source": "arxiv",
-      "author": "Pareel Amre, Adam Jatowt, Michael F\\\"arber, Subh",
-      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
-      "url": "https://arxiv.org/abs/2612.49225",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "结构化理由提示提高概率估计",
-      "reply_hook": "可补充不同模型结构化输出在多样事件中的准确率实测",
-      "score": 80
-    },
-    {
-      "id": "84c7dd9ab1ca",
-      "source": "arxiv",
-      "author": "Muhammad Mohsin Khadim, Salman Liaquat, Abeer Na",
-      "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis ",
-      "url": "https://arxiv.org/abs/2612.49230",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "TokenDSP实现训练免费的提示压缩",
-      "reply_hook": "可补充TokenDSP在不同语言模型下的压缩率与延迟对比",
-      "score": 80
-    },
-    {
-      "id": "5093f817dcce",
-      "source": "arxiv",
-      "author": "Nura Aljaafari, Andr\\'e Freitas",
-      "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
-      "url": "https://arxiv.org/abs/2612.49266",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "CIMA工具包用于语言模型的机制调查",
-      "reply_hook": "可补充CIMA工具包在不同语言模型上的实测效果对比",
-      "score": 80
-    },
-    {
-      "id": "3e1a63f97017",
-      "source": "arxiv",
-      "author": "Jun Qin, Moustafa Alzantot, Zhen Lin, Chu-Cheng ",
-      "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
-      "url": "https://arxiv.org/abs/2612.49345",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "大语言模型自我批判强化学习",
-      "reply_hook": "可补充自我批判机制在不同模型规模下的效果对比",
-      "score": 80
-    },
-    {
-      "id": "4faffcd09e72",
-      "source": "arxiv",
-      "author": "Tusher Bhomik, Soumik Bhattacharjee",
-      "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
-      "url": "https://arxiv.org/abs/2612.49352",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Derail修复RL数学语言模型",
-      "reply_hook": "可补充不同模板结构对RLVR性能的影响实测",
-      "score": 80
-    },
-    {
-      "id": "76b7fc430680",
-      "source": "arxiv",
-      "author": "Matis Despujols (TW3 Partners), Jacques Dumora (",
-      "title": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with M",
-      "url": "https://arxiv.org/abs/2612.49387",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "MedParity减少临床语言模型中无关患者人口统计学信息的答案变化",
-      "reply_hook": "可补充MedParity在不同语言环境下的效果实测",
-      "score": 80
-    },
-    {
-      "id": "cc74d85b7ad3",
-      "source": "arxiv",
-      "author": "Jingmin An, Qian Wang, Fang Fang",
-      "title": "How Language Models Reconcile Grammatical Diversity with Shared Human Meaning",
-      "url": "https://arxiv.org/abs/2612.49388",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "语言模型如何处理语法多样性",
-      "reply_hook": "可补充不同语言模型在低资源语言上的性能差异实测",
-      "score": 80
-    },
-    {
-      "id": "4b9961212771",
-      "source": "arxiv",
-      "author": "Abhinav Dubey",
-      "title": "Keeping Weak Signals in View: A Network-Based Approach to Text Mining for Foresight in Space Researc",
-      "url": "https://arxiv.org/abs/2612.49400",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "科研算力",
-        "开源项目"
-      ],
-      "summary": "空间研究领域的文本挖掘方法",
-      "reply_hook": "可补充不同算法在低频概念识别中的准确率比较",
-      "score": 80
-    },
-    {
-      "id": "e3fd55438249",
-      "source": "arxiv",
-      "author": "Dejan \\v{C}ugalj",
-      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-      "url": "https://arxiv.org/abs/2612.49429",
-      "published_at": "2027-01-01T05:00:00Z",
-      "tags": [
-        "开源项目",
-        "科研算力"
-      ],
-      "summary": "塞尔维亚议会2013-2022年2,150.7小时演讲数据集",
-      "reply_hook": "可补充不同语音识别模型在此数据集上的准确率与延迟对比",
-      "score": 80
-    },
-    {
-      "id": "e30a6a50b01e",
+      "id": "00a601b24c3d",
       "source": "x",
-      "author": "@ccllccllcl",
-      "title": "元旦一早，满屏都在传 Grok 5 那张 67 分的假图。 有人连 Ultra 的年费都交了，Grok 5 还没灰度到自己账号，干看柱状图有什么意思？ 直接点开 Grok 5 用 450 万行代码搓出",
-      "url": "https://x.com/ccllccllcl/status/2138860435332116942",
-      "published_at": "2027-01-01T04:50:40Z",
+      "author": "@ounojo",
+      "title": "Within 4 years! https://t.co/NPizfc1X59",
+      "url": "https://x.com/ounojo/status/2139062472430477498",
+      "published_at": "2027-01-01T18:13:29Z",
       "tags": [
-        "AI工具",
-        "开源项目"
+        "AI工具"
       ],
-      "summary": "Grok 5 3D 曼哈顿",
-      "reply_hook": "可补充不同硬件环境下 Grok 5 性能对比",
-      "score": 80
+      "summary": "预测4年内实现",
+      "reply_hook": "可补充预测模型在不同场景下的准确率实测",
+      "score": 60
     },
     {
-      "id": "85e81344bd52",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "2027 年先给自己定一个目标！！把 X 账号从 0 做到 1 万粉！🤯 Dan Koe 这篇长文，别只收藏吃灰，直接让 AI 帮你把它变成一份专属起号攻略。 只需要 3 步： 1️⃣ 复制整篇长文 ",
-      "url": "https://x.com/Jerry8erur/status/2138859725202792450",
-      "published_at": "2027-01-01T04:47:51Z",
+      "id": "f86a6e97c1d1",
+      "source": "hn",
+      "author": "hentrep",
+      "title": "Ask HN: Print magazines worth supporting?",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "published_at": "2027-01-01T18:06:48Z",
       "tags": [
-        "AI工具",
         "独立开发"
       ],
-      "summary": "利用AI生成个人品牌起号攻略",
-      "reply_hook": "可补充不同AI模型在生成攻略时的差异与实用性对比",
-      "score": 80
+      "summary": "印刷杂志值得支持吗",
+      "reply_hook": "可补充数字媒体替代印刷的成本和环境影响对比",
+      "score": 60
+    },
+    {
+      "id": "9ab886c81166",
+      "source": "x",
+      "author": "@NVIDIAAI",
+      "title": "Bringing this energy into 2027. 🔥 https://t.co/EqVGNp63ST",
+      "url": "https://x.com/NVIDIAAI/status/2139040597667389831",
+      "published_at": "2027-01-01T16:46:34Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "NVIDIA AI 带来 2027 能量",
+      "reply_hook": "可补充 NVIDIA AI 在低配环境下的性能实测",
+      "score": 60
+    },
+    {
+      "id": "5177961731d2",
+      "source": "hn",
+      "author": "zhengmingw",
+      "title": "Show HN: Big Dill – Pickleball in the browser",
+      "url": "https://news.ycombinator.com/item?id=51148106",
+      "published_at": "2027-01-01T16:00:33Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Big Dill：浏览器中的pickleball游戏",
+      "reply_hook": "可补充Big Dill在不同浏览器下的性能对比",
+      "score": 60
+    },
+    {
+      "id": "5ffcdbc4e948",
+      "source": "hn",
+      "author": "contact9879",
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://news.ycombinator.com/item?id=51147592",
+      "published_at": "2027-01-01T15:09:29Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "2027公共领域日文学讨论",
+      "reply_hook": "可补充对版权到期作品数字化的成本与延迟对比",
+      "score": 60
     },
     {
       "id": "a9b3e4444e4b",
@@ -990,133 +684,88 @@
       "score": 60
     },
     {
-      "id": "a6a0e07060c5",
-      "source": "hn",
-      "author": "michalc",
-      "title": "localhost has automatic subdomains",
-      "url": "https://news.ycombinator.com/item?id=51146184",
-      "published_at": "2027-01-01T12:46:10Z",
+      "id": "b35b091a957a",
+      "source": "x",
+      "author": "@jesselaunz",
+      "title": "逍遥游三章已经把炼精还气、炼气还神、练神还虚讲尽了 后面的庄子还有讲头嘛？ 我自己也不确定，跟opus讨论了一下，后面14章还是围绕精气神虚的线路来 https://t.co/tm3N3srA9Y",
+      "url": "https://x.com/jesselaunz/status/2139119347843109109",
+      "published_at": "2027-01-01T21:59:30Z",
       "tags": [
         "独立开发"
       ],
-      "summary": "localhost 自动子域名",
-      "reply_hook": "可补充自动子域名在不同开发环境下的配置实践",
-      "score": 60
+      "summary": "逍遥游三章讲尽炼精还气",
+      "reply_hook": "可补充逍遥游后续章节的实质内容分析",
+      "score": 20
     },
     {
-      "id": "8db2c68ba3f4",
+      "id": "1413b902a953",
       "source": "x",
-      "author": "@Jerry8erur",
-      "title": "Grok 5 横空出世！！ 计划有变， 准备夺冠🏆 https://t.co/4gqmr6SZRK",
-      "url": "https://x.com/Jerry8erur/status/2138966513277341940",
-      "published_at": "2027-01-01T11:52:11Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Grok 5横空出世",
-      "reply_hook": "可补充Grok 5性能与现有AI工具的对比实测",
-      "score": 60
-    },
-    {
-      "id": "ea10602b0163",
-      "source": "hn",
-      "author": "philbo",
-      "title": "Ask HN: What hidden gems did you ship in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51144935",
-      "published_at": "2027-01-01T10:08:26Z",
+      "author": "@dongxi_nlp",
+      "title": "图 2 达里奥在玩手机。 He does not give a fuck.",
+      "url": "https://x.com/dongxi_nlp/status/2139107177507828170",
+      "published_at": "2027-01-01T21:11:08Z",
       "tags": [
         "独立开发"
       ],
-      "summary": "分享2026年隐匿的开发成果",
-      "reply_hook": "可补充项目的技术栈和开发时间",
-      "score": 60
+      "summary": "达里奥玩手机",
+      "reply_hook": "可补充手机游戏对注意力影响实测",
+      "score": 20
     },
     {
-      "id": "a9d5af60a9f3",
+      "id": "187db3ed7f4e",
       "source": "x",
-      "author": "@Jackywine",
-      "title": "Grok 5.0 is like this in my eyes https://t.co/JiR3AWb1zU",
-      "url": "https://x.com/Jackywine/status/2138908652576665881",
-      "published_at": "2027-01-01T08:02:16Z",
+      "author": "@jesselaunz",
+      "title": "独乐乐不如众乐乐 100% likes，播放走势6.5倍于老视频 今天能播放破万了吧 https://t.co/aI0vLaNLsH",
+      "url": "https://x.com/jesselaunz/status/2139107112563478657",
+      "published_at": "2027-01-01T21:10:52Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "视频播放量激增",
+      "reply_hook": "可补充视频内容与播放量的相关性分析",
+      "score": 20
+    },
+    {
+      "id": "65bf105beb46",
+      "source": "x",
+      "author": "@drfeifei",
+      "title": "We worked really hard in 2026, had a lot of fun, and now we are ready for 2027! Come and join us! ❤️",
+      "url": "https://x.com/drfeifei/status/2139079904578998610",
+      "published_at": "2027-01-01T19:22:46Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "团队回顾2026年工作",
+      "reply_hook": "可补充团队2026年项目成果实测数据",
+      "score": 20
+    },
+    {
+      "id": "950245cd618b",
+      "source": "x",
+      "author": "@gefei55",
+      "title": "瞄着星星，比瞄着房檐打得高",
+      "url": "https://x.com/gefei55/status/2139063401477447867",
+      "published_at": "2027-01-01T18:17:11Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "瞄着星星，比瞄着房檐打得高",
+      "reply_hook": "可补充不同目标设定下的开发效率实测",
+      "score": 20
+    },
+    {
+      "id": "066ea72b3792",
+      "source": "x",
+      "author": "@drfeifei",
+      "title": "Happy New Year!! Let 2027 be a celebration of intelligence and humanity! ❤️‍🔥🎉",
+      "url": "https://x.com/drfeifei/status/2139060442282721624",
+      "published_at": "2027-01-01T18:05:25Z",
       "tags": [
         "AI工具"
       ],
-      "summary": "Grok 5.0新功能",
-      "reply_hook": "可补充Grok 5.0在不同硬件上的性能对比",
-      "score": 60
-    },
-    {
-      "id": "0d0c682cce2b",
-      "source": "x",
-      "author": "@interjc",
-      "title": "其实我完全看不出搬运沙发的机器人为什么必须是人形，而且得两人 可能这就是情绪价值吧 https://t.co/AFboWScNCJ",
-      "url": "https://x.com/interjc/status/2138906921281433715",
-      "published_at": "2027-01-01T07:55:23Z",
-      "tags": [
-        "AI工具",
-        "行业争议"
-      ],
-      "summary": "人形机器人搬运沙发",
-      "reply_hook": "可补充非人形机器人在搬运效率和成本上的对比",
-      "score": 60
-    },
-    {
-      "id": "8a5943272b4e",
-      "source": "x",
-      "author": "@wangdefou",
-      "title": "大厂负责人公开承认「12 月发版太猛把大家额度规则搞乱了」，还自曝亲自下场手动调过好几次限流😂 又双叒叕是一次“诚恳的道歉”，你就不能多重置几次吗？ https://t.co/711asBM8e2 h",
-      "url": "https://x.com/wangdefou/status/2138905564730048744",
-      "published_at": "2027-01-01T07:50:00Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "大厂负责人承认发版太猛",
-      "reply_hook": "可补充限流机制对用户体验的影响实测",
-      "score": 60
-    },
-    {
-      "id": "fb59f12bceb0",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "说个暴论 Gork 5 Beta 已经可以上桌吃饭了🤯🤯",
-      "url": "https://x.com/Jerry8erur/status/2138891768057807111",
-      "published_at": "2027-01-01T06:55:10Z",
-      "tags": [
-        "AI工具"
-      ],
-      "summary": "Gork 5 Beta 已经可以上桌吃饭",
-      "reply_hook": "可补充 Gork 5 Beta 在实际应用中的性能测试",
-      "score": 60
-    },
-    {
-      "id": "08ef39bbdf96",
-      "source": "x",
-      "author": "@kevinzhow",
-      "title": "想起来我刚认识橘子的时候，会跟他说很多我对于「纯粹性」的追求 了解我的人都知道，我一直在努力做一个纯粹的人 这不是我有什么道德洁癖，而是 2018 年我结束自己的第一轮创业后，对自己的期望 「遵循一些",
-      "url": "https://x.com/kevinzhow/status/2138891687581851998",
-      "published_at": "2027-01-01T06:54:51Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "追求纯粹性",
-      "reply_hook": "可补充个人纯粹性对项目成功率的影响实测",
-      "score": 60
-    },
-    {
-      "id": "758f14e7b1b3",
-      "source": "hn",
-      "author": "frostbyte64",
-      "title": "Gemini Neon Nerfed",
-      "url": "https://news.ycombinator.com/item?id=51143400",
-      "published_at": "2027-01-01T05:53:23Z",
-      "tags": [
-        "AI工具",
-        "行业争议"
-      ],
-      "summary": "Gemini Neon Nerfed",
-      "reply_hook": "可补充Gemini Neon性能削弱前后的对比实测",
-      "score": 60
+      "summary": "祝贺2027新年",
+      "reply_hook": "可补充AI在新年祝福中的情感分析实测",
+      "score": 20
     },
     {
       "id": "d2b3f60d0824",
@@ -1187,132 +836,6 @@
       "summary": "VR 设备引发购买欲",
       "reply_hook": "可补充 VR 设备在低配环境下的性能实测",
       "score": 20
-    },
-    {
-      "id": "28072c6a91dd",
-      "source": "x",
-      "author": "@tualatrix",
-      "title": "每当我准备在电脑上敲击重要命令的时候，这只肉嘟嘟的小手总会伸上来捣乱🤣 https://t.co/p2lRmlEa7L",
-      "url": "https://x.com/tualatrix/status/2138983488779132961",
-      "published_at": "2027-01-01T12:59:38Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "猫捣乱编程",
-      "reply_hook": "可补充常见编程环境下的宠物干扰实例",
-      "score": 20
-    },
-    {
-      "id": "b75fd96cc58b",
-      "source": "x",
-      "author": "@abskoop",
-      "title": "Apple官网购买礼品卡的唯一缺点就是 慢 不是即时的 https://t.co/nIKYLKh17c",
-      "url": "https://x.com/abskoop/status/2138964406264631437",
-      "published_at": "2027-01-01T11:43:49Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "Apple官网礼品卡购买慢",
-      "reply_hook": "可补充礼品卡购买延迟与其他平台对比",
-      "score": 20
-    },
-    {
-      "id": "bda78a3ff3f0",
-      "source": "x",
-      "author": "@gefei55",
-      "title": "来着尼日利亚朋友的新年祝福🧨 https://t.co/eia6MGHD6S",
-      "url": "https://x.com/gefei55/status/2138963981813612938",
-      "published_at": "2027-01-01T11:42:07Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "尼日利亚朋友的新年祝福",
-      "reply_hook": "可补充跨文化交流在社交媒体上的实例分析",
-      "score": 20
-    },
-    {
-      "id": "6fd0741b444b",
-      "source": "x",
-      "author": "@wjianbo",
-      "title": "我肯定是所有全马完赛选手中跑量最少的 https://t.co/lm6o4UIdMu",
-      "url": "https://x.com/wjianbo/status/2138953391829356739",
-      "published_at": "2027-01-01T11:00:03Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "全马完赛选手跑量最少",
-      "reply_hook": "可补充不同跑量对完赛成绩的影响实测",
-      "score": 20
-    },
-    {
-      "id": "249e559107cd",
-      "source": "hn",
-      "author": "anchit555",
-      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-      "url": "https://news.ycombinator.com/item?id=51145206",
-      "published_at": "2027-01-01T10:46:35Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "Plan 12个月日历",
-      "reply_hook": "可补充不同屏幕尺寸下的显示效果实测",
-      "score": 20
-    },
-    {
-      "id": "9283cfa352c4",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "这不是吊打所有30一个月的机场吗✈️ 1000➕的IP随便抽！！ 真有100%纯净家宽，就看你运气怎么样了🤔🤔🤔 最重要的是一句话就可以让muse去抽 大全免费🎉🎉 https://t.co/MKyK",
-      "url": "https://x.com/Jerry8erur/status/2138934971935178837",
-      "published_at": "2027-01-01T09:46:51Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "muse抽取IP",
-      "reply_hook": "可补充muse抽取IP在不同网络环境下的成功率实测",
-      "score": 20
-    },
-    {
-      "id": "92cb8856e3c6",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "这不是碾压所有30元以下一个月的机场吗？✈️ 而且觉得不喜欢可以直接换就完事了！！！ 免费的不香吗 https://t.co/NTyLybq9wQ",
-      "url": "https://x.com/Jerry8erur/status/2138931222370025849",
-      "published_at": "2027-01-01T09:31:57Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "机场服务免费",
-      "reply_hook": "可补充不同机场服务质量和延迟对比",
-      "score": 20
-    },
-    {
-      "id": "7ede2e2a6375",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "6 （@numberyear ） https://t.co/WzxcKzcK1S",
-      "url": "https://x.com/Jerry8erur/status/2138894620113191386",
-      "published_at": "2027-01-01T07:06:30Z",
-      "tags": [
-        "开源项目"
-      ],
-      "summary": "分享开源项目",
-      "reply_hook": "可补充项目在不同硬件下的性能对比",
-      "score": 20
-    },
-    {
-      "id": "a8ddf3b3cb29",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "携爱妻与小公主吃一顿小小漂亮饭🥰🥰 https://t.co/YlCEe0Vs2T",
-      "url": "https://x.com/Jerry8erur/status/2138880360264122820",
-      "published_at": "2027-01-01T06:09:51Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "携爱妻与小公主吃饭",
-      "reply_hook": "可补充小型家庭活动的成本与时间安排实测",
-      "score": 20
     }
   ],
   "new_members": [
@@ -1322,7 +845,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-01T14:27:47Z",
+  "x_last_success_at": "2027-01-01T23:00:24Z",
   "x_last_fetch_failed": false,
   "x_last_error": ""
 }
