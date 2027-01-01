@@ -260,6 +260,17 @@ h1 {
   color: var(--text-muted);
 }
 
+.x-stale-notice {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--text);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
 .view-switch {
   display: inline-flex;
   border: 1px solid var(--border);

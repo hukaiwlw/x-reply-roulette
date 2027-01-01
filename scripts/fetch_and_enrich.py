@@ -29,6 +29,7 @@ JOIN_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 ALLOWED_TAGS = ("AI工具", "科研算力", "独立开发", "开源项目", "行业争议")
 USER_AGENT = "X-Reply-Roulette/0.1 (+https://github.com/kaihuCalcium)"
+DEFAULT_X_ACTOR = "feedminer/x-tweet-scraper"
 
 
 def load_env(path: Path) -> None:
@@ -151,8 +152,91 @@ def fetch_hn_official(src_cfg: dict[str, Any], max_items: int, timeout: int = 15
     return items
 
 
+def apify_actor_id(actor: str) -> str:
+    return actor.strip().replace("/", "~")
+
+
+def resolve_x_actor(src_cfg: dict[str, Any]) -> str:
+    return (
+        os.environ.get("APIFY_X_ACTOR", "").strip()
+        or str(src_cfg.get("actor") or "").strip()
+        or DEFAULT_X_ACTOR
+    )
+
+
+def build_feedminer_list_input(list_id: str, max_items: int) -> dict[str, Any]:
+    """Build a cookie-free FeedMiner input for one public X List. Never includes sessions."""
+    list_id = str(list_id).strip()
+    return {
+        "startUrls": [f"https://x.com/i/lists/{list_id}"],
+        "maxItems": max(1, int(max_items)),
+        "sort": "Latest",
+        "includeReplies": False,
+    }
+
+
+def map_feedminer_tweet(tw: dict[str, Any], default_tags: list[str]) -> dict[str, Any] | None:
+    """Map one feedminer/x-tweet-scraper dataset row onto the existing raw X item shape."""
+    if not isinstance(tw, dict) or tw.get("demo") or tw.get("error"):
+        return None
+    text = strip_html(tw.get("fullText") or tw.get("full_text") or tw.get("text") or "")
+    if tw.get("isRetweet") or tw.get("is_retweet") or text.startswith("RT @"):
+        return None
+    if tw.get("isReply") or tw.get("is_reply") or tw.get("inReplyToId") or tw.get("in_reply_to_status_id"):
+        return None
+    text_no_links = re.sub(r"https?://\S+", "", text).strip()
+    if len(text_no_links) < 12:
+        return None
+
+    tw_id = str(tw.get("id") or "").strip()
+    author_obj = tw.get("author") if isinstance(tw.get("author"), dict) else {}
+    handle = str(
+        author_obj.get("userName")
+        or author_obj.get("username")
+        or author_obj.get("screen_name")
+        or tw.get("username")
+        or ""
+    ).strip().lstrip("@")
+    url = str(tw.get("url") or tw.get("twitterUrl") or "").strip()
+    if not url and handle and tw_id:
+        url = f"https://x.com/{handle}/status/{tw_id}"
+    if not url:
+        return None
+
+    author = f"@{handle}" if handle else strip_html(author_obj.get("name") or tw.get("user_name") or "@x_user")
+    pub_dt = parse_datetime(tw.get("createdAt") or tw.get("created_at"))
+    likes = tw.get("likeCount", tw.get("favorite_count", 0))
+    replies = tw.get("replyCount", tw.get("reply_count", 0))
+    followers = author_obj.get("followers", tw.get("user_followers_count", 0))
+    stats = f"likes={likes}, replies={replies}, followers={followers}"
+    return {
+        "id": make_id(url, text),
+        "source": "x",
+        "author": author[:48],
+        "title": text[:160],
+        "excerpt": f"{text[:320]} ({stats})",
+        "url": url,
+        "published_at": iso_z(pub_dt),
+        "default_tags": default_tags,
+    }
+
+
+def parse_apify_dataset(raw_bytes: bytes) -> list[Any]:
+    payload = json.loads(raw_bytes.decode("utf-8"))
+    if isinstance(payload, list):
+        return payload
+    if isinstance(payload, dict):
+        err = payload.get("error") or payload.get("message") or payload.get("errorMessage")
+        if err:
+            raise RuntimeError(str(err)[:180])
+        data = payload.get("data")
+        if isinstance(data, list):
+            return data
+    raise RuntimeError("Apify actor returned an unexpected payload")
+
+
 def fetch_apify_x_lists(src_cfg: dict[str, Any], max_items: int, timeout: int = 90) -> list[dict[str, Any]]:
-    """Fetch tweets from public X Lists via Apify scrape.badger/twitter-lists-scraper (zero X cookies needed)."""
+    """Fetch tweets from public X Lists via Apify feedminer/x-tweet-scraper (no X cookies)."""
     token = os.environ.get("APIFY_TOKEN", "").strip()
     if not token:
         raise RuntimeError("APIFY_TOKEN is not configured")
@@ -160,69 +244,41 @@ def fetch_apify_x_lists(src_cfg: dict[str, Any], max_items: int, timeout: int = 
     if not list_ids:
         return []
 
-    actor = src_cfg.get("actor", "scrape.badger~twitter-lists-scraper")
+    actor = apify_actor_id(resolve_x_actor(src_cfg))
     endpoint = f"https://api.apify.com/v2/acts/{actor}/run-sync-get-dataset-items?token={token}"
     per_list = max(10, max_items // len(list_ids))
     default_tags = [t for t in src_cfg.get("default_tags", []) if t in ALLOWED_TAGS] or ["AI工具"]
     items: list[dict[str, Any]] = []
+    errors: list[str] = []
 
     for list_id in list_ids:
-        payload = json.dumps(
-            {"mode": "Get List Tweets", "id": list_id, "max_results": per_list}
-        ).encode("utf-8")
+        payload_obj = build_feedminer_list_input(list_id, per_list)
+        if "sessions" in payload_obj:
+            raise RuntimeError("Refusing to send X session cookies to Apify")
+        payload = json.dumps(payload_obj).encode("utf-8")
         req = urllib.request.Request(
             endpoint,
             data=payload,
             headers={"Content-Type": "application/json", "User-Agent": USER_AGENT},
             method="POST",
         )
-        with urllib.request.urlopen(req, timeout=max(timeout, 90)) as resp:
-            raw_items = json.loads(resp.read().decode("utf-8"))
+        try:
+            with urllib.request.urlopen(req, timeout=max(timeout, 120)) as resp:
+                raw_items = parse_apify_dataset(resp.read())
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"list {list_id}: {exc}")
+            continue
 
         for tw in raw_items:
-            if not isinstance(tw, dict) or tw.get("demo"):
-                continue
-            text = strip_html(tw.get("full_text") or tw.get("fullText") or tw.get("text") or "")
-            if tw.get("is_retweet") or tw.get("isRetweet") or text.startswith("RT @"):
-                continue
-            if tw.get("is_reply") or tw.get("isReply") or tw.get("in_reply_to_status_id"):
-                continue
-            text_no_links = re.sub(r"https?://\S+", "", text).strip()
-            if len(text_no_links) < 12:
-                continue
+            mapped = map_feedminer_tweet(tw if isinstance(tw, dict) else {}, default_tags)
+            if mapped:
+                items.append(mapped)
 
-            tw_id = str(tw.get("id") or "").strip()
-            author_obj = tw.get("author") if isinstance(tw.get("author"), dict) else {}
-            handle = (
-                tw.get("username")
-                or author_obj.get("userName")
-                or author_obj.get("screen_name")
-                or ""
-            ).strip()
-            url = (tw.get("url") or tw.get("twitterUrl") or "").strip()
-            if not url and handle and tw_id:
-                url = f"https://x.com/{handle}/status/{tw_id}"
-            if not url:
-                continue
-
-            author = f"@{handle}" if handle else strip_html(tw.get("user_name") or author_obj.get("name") or "@x_user")
-            pub_dt = parse_datetime(tw.get("created_at") or tw.get("createdAt"))
-            likes = tw.get("favorite_count", tw.get("likeCount", 0))
-            replies = tw.get("reply_count", tw.get("replyCount", 0))
-            followers = tw.get("user_followers_count", 0)
-            stats = f"likes={likes}, replies={replies}, followers={followers}"
-            items.append(
-                {
-                    "id": make_id(url, text),
-                    "source": "x",
-                    "author": author[:48],
-                    "title": text[:160],
-                    "excerpt": f"{text[:320]} ({stats})",
-                    "url": url,
-                    "published_at": iso_z(pub_dt),
-                    "default_tags": default_tags,
-                }
-            )
+    if not items:
+        detail = "; ".join(errors) if errors else "Apify actor returned 0 usable tweets"
+        raise RuntimeError(detail)
+    if errors:
+        print(f"[WARN] Partial X list fetch: {'; '.join(errors)}", file=sys.stderr)
     return items
 
 
@@ -652,19 +708,54 @@ def write_new_members_atomic(
     return members
 
 
+def load_feed_json(path: Path = OUTPUT_PATH) -> dict[str, Any]:
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def load_x_fetch_status(path: Path = OUTPUT_PATH) -> dict[str, Any]:
+    data = load_feed_json(path)
+    status = {
+        "x_last_success_at": data.get("x_last_success_at"),
+        "x_last_fetch_failed": bool(data.get("x_last_fetch_failed")),
+        "x_last_error": str(data.get("x_last_error") or ""),
+    }
+    if not status["x_last_success_at"]:
+        newest = ""
+        for item in data.get("items", []):
+            if isinstance(item, dict) and item.get("source") == "x":
+                published = str(item.get("published_at") or "")
+                if published > newest:
+                    newest = published
+        if newest:
+            status["x_last_success_at"] = newest
+    return status
+
+
 def write_feed_atomic(
     items: list[dict[str, Any]],
     output_path: Path,
     new_members: list[dict[str, str]] | None = None,
+    x_status: dict[str, Any] | None = None,
 ) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     if new_members is None:
         new_members = load_new_members_from_seeds()
+    if x_status is None:
+        x_status = load_x_fetch_status(output_path)
     payload = {
         "updated_at": iso_z(datetime.now(timezone.utc)),
         "total": len(items),
         "items": items,
         "new_members": new_members,
+        "x_last_success_at": x_status.get("x_last_success_at"),
+        "x_last_fetch_failed": bool(x_status.get("x_last_fetch_failed")),
+        "x_last_error": str(x_status.get("x_last_error") or ""),
     }
     write_json_atomic(payload, output_path)
     write_new_members_atomic(new_members)
@@ -711,9 +802,10 @@ def main() -> int:
     llm_timeout = env_int("LLM_TIMEOUT", 30)
 
     existing_by_url: dict[str, dict[str, Any]] = {}
-    if OUTPUT_PATH.exists() and not args.refresh:
+    old_data = load_feed_json(OUTPUT_PATH) if OUTPUT_PATH.exists() and not args.refresh else {}
+    x_status = load_x_fetch_status(OUTPUT_PATH)
+    if old_data:
         try:
-            old_data = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
             for old_item in old_data.get("items", []):
                 url_key = (old_item.get("url") or "").strip().lower()
                 if url_key:
@@ -723,6 +815,9 @@ def main() -> int:
 
     cutoff_new = datetime.now(timezone.utc) - timedelta(hours=lookback_hours)
     raw_candidates: list[dict[str, Any]] = []
+    x_attempted = False
+    x_success = False
+    x_error = ""
 
     for src in seeds.get("rss_sources", []):
         src_type = src.get("type", "rss")
@@ -734,7 +829,8 @@ def main() -> int:
             if src_type == "hn_api":
                 parsed = fetch_hn_official(src, max_items=src_limit, timeout=req_timeout)
             elif src_type == "apify_x_list":
-                parsed = fetch_apify_x_lists(src, max_items=src_limit, timeout=max(req_timeout, 90))
+                x_attempted = True
+                parsed = fetch_apify_x_lists(src, max_items=src_limit, timeout=max(req_timeout, 120))
             else:
                 if "127.0.0.1:1200" in src_url:
                     time.sleep(3)
@@ -742,9 +838,32 @@ def main() -> int:
                 parsed = parse_feed_xml(xml_bytes, src, max_items=src_limit)
             recent = [it for it in parsed if parse_datetime(it["published_at"]) >= cutoff_new]
             raw_candidates.extend(recent)
+            if src_type == "apify_x_list":
+                x_success = True
             print(f"[OK] {src.get('name', src_url)}: {len(recent)} recent items")
         except Exception as exc:  # noqa: BLE001
-            print(f"[WARN] Source failed ({src.get('name', src_url)}): {exc}", file=sys.stderr)
+            if src_type == "apify_x_list":
+                x_attempted = True
+                x_error = str(exc)[:180]
+                print(f"[ERROR] X fetch failed ({src.get('name', src_url)}): {exc}", file=sys.stderr)
+                print("[ERROR] Keeping previous X items that are still inside the freshness window", file=sys.stderr)
+            else:
+                print(f"[WARN] Source failed ({src.get('name', src_url)}): {exc}", file=sys.stderr)
+
+    if x_attempted:
+        if x_success:
+            x_status = {
+                "x_last_success_at": iso_z(datetime.now(timezone.utc)),
+                "x_last_fetch_failed": False,
+                "x_last_error": "",
+            }
+        else:
+            x_status["x_last_fetch_failed"] = True
+            x_status["x_last_error"] = x_error or "X fetch returned 0 tweets"
+            print(
+                f"[ERROR] X data is stale or unavailable. last_success={x_status.get('x_last_success_at') or 'never'} error={x_status['x_last_error']}",
+                file=sys.stderr,
+            )
 
     merged_items: list[dict[str, Any]] = list(existing_by_url.values())
 
@@ -780,7 +899,7 @@ def main() -> int:
         new_count += 1
 
     final_items = retain_and_cap(merged_items, retention_hours, max_per_day)
-    write_feed_atomic(final_items, OUTPUT_PATH, new_members=new_members)
+    write_feed_atomic(final_items, OUTPUT_PATH, new_members=new_members, x_status=x_status)
     print(f"[DONE] Added {new_count} new items. Total retained: {len(final_items)} -> {OUTPUT_PATH}")
     return 0
 
