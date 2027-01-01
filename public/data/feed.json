@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:01:28Z",
+  "updated_at": "2027-01-01T08:00:15Z",
   "total": 47,
   "items": [
     {
@@ -31,6 +31,21 @@
       "summary": "大语言模型中推理过程与问题相关性研究",
       "reply_hook": "可补充不同规模模型在特定任务上的推理准确率与时间复杂度对比",
       "score": 85
+    },
+    {
+      "id": "83aeed23ff1b",
+      "source": "hn",
+      "author": "photofold3d",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://news.ycombinator.com/item?id=51143447",
+      "published_at": "2027-01-01T06:00:27Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "PhotoBomb3D 实现图像打印并折叠成 3D 立方体",
+      "reply_hook": "可补充不同图像类型在折叠过程中的失真率实测",
+      "score": 80
     },
     {
       "id": "ed8be17efa55",
@@ -687,20 +702,6 @@
       ],
       "summary": "寻找Claude的替代品",
       "reply_hook": "可补充不同AI模型在特定任务中的准确率比较",
-      "score": 60
-    },
-    {
-      "id": "b08847863224",
-      "source": "rss",
-      "author": "Latent.Space",
-      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
-      "url": "https://latent.space/p/2026-recap/",
-      "published_at": "2026-12-31T21:37:40Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "Latent Space 回顾 2026 年",
-      "reply_hook": "可补充不同编程语言社区的信息传播效率实测",
       "score": 60
     }
   ],
