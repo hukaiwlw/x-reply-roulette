@@ -1,21 +1,306 @@
 {
-  "updated_at": "2027-01-01T04:00:24Z",
-  "total": 29,
+  "updated_at": "2027-01-01T06:01:28Z",
+  "total": 47,
   "items": [
     {
-      "id": "90f724a692a3",
-      "source": "hn",
-      "author": "jasondavies",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://news.ycombinator.com/item?id=51136885",
-      "published_at": "2026-12-31T18:35:42Z",
+      "id": "6eb7115aa2a5",
+      "source": "arxiv",
+      "author": "Ian Rios-Sialer, Eli Wang, Adegoke Olubusi",
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "发现LLMs中的隐蔽群体条件行为",
+      "reply_hook": "可补充不同LLMs模型在群体条件行为检测中的准确率与时间复杂度对比",
+      "score": 85
+    },
+    {
+      "id": "fd2a6a4be591",
+      "source": "arxiv",
+      "author": "Yifei Wang, Benedictus Kent Rachmat, Sky Chenwei",
+      "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.49349",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "大语言模型中推理过程与问题相关性研究",
+      "reply_hook": "可补充不同规模模型在特定任务上的推理准确率与时间复杂度对比",
+      "score": 85
+    },
+    {
+      "id": "ed8be17efa55",
+      "source": "arxiv",
+      "author": "Shih-Hsuan Chiu, Ming-Syan Chen",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model ",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "SLMCoach优化小型语言模型推理",
+      "reply_hook": "可补充SLMCoach在不同边缘设备上的延迟对比",
+      "score": 80
+    },
+    {
+      "id": "53f01f9d4d73",
+      "source": "arxiv",
+      "author": "Mir Arshad Ali Talpur",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under t",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "EU AI Act下的AI代理人合规数据库",
+      "reply_hook": "可补充不同数据库结构对AI代理人记录的存储效率与安全性对比",
+      "score": 80
+    },
+    {
+      "id": "6df598163a5f",
+      "source": "arxiv",
+      "author": "Eden Gilbert Kiseka, John Paul Rugaba, Rogers Mu",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Akili：语言模型记忆下先前曝光识别",
+      "reply_hook": "可补充Akili在不同语言数据集下的准确率与召回率实测",
+      "score": 80
+    },
+    {
+      "id": "fd1ba3256c7e",
+      "source": "arxiv",
+      "author": "Jaeseok Kim, Anand Kumar Mishra",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluat",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "语言模型评估真菌电模式",
+      "reply_hook": "可补充不同模型结构对电模式识别的准确率与时间复杂度对比",
+      "score": 80
+    },
+    {
+      "id": "69c9e81b10f5",
+      "source": "arxiv",
+      "author": "Lucky Adoh",
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "语言模型内部状态报告的可靠性研究",
+      "reply_hook": "可补充不同语言模型在特定任务下的报告准确率实测",
+      "score": 80
+    },
+    {
+      "id": "b09d6c3ace9b",
+      "source": "arxiv",
+      "author": "AJ Carl P. Dy, Aivin V. Solatorio Olivier Duprie",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "提出基于多模态LLM的人机协同元数据模式开发方法",
+      "reply_hook": "可补充不同元数据模式在多模态LLM下的实测准确率与时间复杂度对比",
+      "score": 80
+    },
+    {
+      "id": "f1ceda270fb9",
+      "source": "arxiv",
+      "author": "David S. Warren, Joost Vennekens, Simon Vandevel",
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logi",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "LPOP Workshop 讨论可信 AI 知识与查询",
+      "reply_hook": "可补充 LPOP Workshop 成果在实际 AI 应用中的复现难度与性能优化",
+      "score": 80
+    },
+    {
+      "id": "7a19a7d45a97",
+      "source": "arxiv",
+      "author": "Agastya Seth, Yash Tomar, Sehej Jain",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Assayer：边缘设备上的LLM代理编译",
+      "reply_hook": "可补充Assayer在不同边缘设备上的延迟和失败率实测",
+      "score": 80
+    },
+    {
+      "id": "dbf1153b1d02",
+      "source": "arxiv",
+      "author": "Caio Theodoro, Jo\\~ao Vitor Basso Sberse, Matheu",
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Exp",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "评估Benchmark审计器的有效性",
+      "reply_hook": "可补充不同审计器在多种评估环境下的准确率和时间复杂度对比",
+      "score": 80
+    },
+    {
+      "id": "67e14067cbea",
+      "source": "arxiv",
+      "author": "Pareel Amre, Adam Jatowt, Michael F\\\"arber, Subh",
+      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+      "url": "https://arxiv.org/abs/2612.49225",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "结构化理由提示提高概率估计",
+      "reply_hook": "可补充不同模型结构化输出在多样事件中的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "84c7dd9ab1ca",
+      "source": "arxiv",
+      "author": "Muhammad Mohsin Khadim, Salman Liaquat, Abeer Na",
+      "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis ",
+      "url": "https://arxiv.org/abs/2612.49230",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "TokenDSP实现训练免费的提示压缩",
+      "reply_hook": "可补充TokenDSP在不同语言模型下的压缩率与延迟对比",
+      "score": 80
+    },
+    {
+      "id": "5093f817dcce",
+      "source": "arxiv",
+      "author": "Nura Aljaafari, Andr\\'e Freitas",
+      "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
+      "url": "https://arxiv.org/abs/2612.49266",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "CIMA工具包用于语言模型的机制调查",
+      "reply_hook": "可补充CIMA工具包在不同语言模型上的实测效果对比",
+      "score": 80
+    },
+    {
+      "id": "3e1a63f97017",
+      "source": "arxiv",
+      "author": "Jun Qin, Moustafa Alzantot, Zhen Lin, Chu-Cheng ",
+      "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+      "url": "https://arxiv.org/abs/2612.49345",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "大语言模型自我批判强化学习",
+      "reply_hook": "可补充自我批判机制在不同模型规模下的效果对比",
+      "score": 80
+    },
+    {
+      "id": "4faffcd09e72",
+      "source": "arxiv",
+      "author": "Tusher Bhomik, Soumik Bhattacharjee",
+      "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+      "url": "https://arxiv.org/abs/2612.49352",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Derail修复RL数学语言模型",
+      "reply_hook": "可补充不同模板结构对RLVR性能的影响实测",
+      "score": 80
+    },
+    {
+      "id": "76b7fc430680",
+      "source": "arxiv",
+      "author": "Matis Despujols (TW3 Partners), Jacques Dumora (",
+      "title": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with M",
+      "url": "https://arxiv.org/abs/2612.49387",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "MedParity减少临床语言模型中无关患者人口统计学信息的答案变化",
+      "reply_hook": "可补充MedParity在不同语言环境下的效果实测",
+      "score": 80
+    },
+    {
+      "id": "cc74d85b7ad3",
+      "source": "arxiv",
+      "author": "Jingmin An, Qian Wang, Fang Fang",
+      "title": "How Language Models Reconcile Grammatical Diversity with Shared Human Meaning",
+      "url": "https://arxiv.org/abs/2612.49388",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "语言模型如何处理语法多样性",
+      "reply_hook": "可补充不同语言模型在低资源语言上的性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "4b9961212771",
+      "source": "arxiv",
+      "author": "Abhinav Dubey",
+      "title": "Keeping Weak Signals in View: A Network-Based Approach to Text Mining for Foresight in Space Researc",
+      "url": "https://arxiv.org/abs/2612.49400",
+      "published_at": "2027-01-01T05:00:00Z",
+      "tags": [
+        "科研算力",
+        "开源项目"
+      ],
+      "summary": "空间研究领域的文本挖掘方法",
+      "reply_hook": "可补充不同算法在低频概念识别中的准确率比较",
+      "score": 80
+    },
+    {
+      "id": "e3fd55438249",
+      "source": "arxiv",
+      "author": "Dejan \\v{C}ugalj",
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://arxiv.org/abs/2612.49429",
+      "published_at": "2027-01-01T05:00:00Z",
       "tags": [
         "开源项目",
-        "AI工具"
+        "科研算力"
       ],
-      "summary": "River-1-Base：2.66T参数开源模型",
-      "reply_hook": "可补充大模型在特定任务下的准确率与小模型对比",
-      "score": 85
+      "summary": "塞尔维亚议会2013-2022年2,150.7小时演讲数据集",
+      "reply_hook": "可补充不同语音识别模型在此数据集上的准确率与延迟对比",
+      "score": 80
     },
     {
       "id": "7096ae37dff8",
@@ -417,20 +702,6 @@
       "summary": "Latent Space 回顾 2026 年",
       "reply_hook": "可补充不同编程语言社区的信息传播效率实测",
       "score": 60
-    },
-    {
-      "id": "6377a49918f2",
-      "source": "hn",
-      "author": "speckx",
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "url": "https://news.ycombinator.com/item?id=51137603",
-      "published_at": "2026-12-31T19:26:24Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "人类将在月球上行走",
-      "reply_hook": "可补充HS2项目延迟原因分析",
-      "score": 60
     }
   ],
   "new_members": [
@@ -439,5 +710,8 @@
       "name": "joguray",
       "joined_at": "2026-12-30"
     }
-  ]
+  ],
+  "x_last_success_at": null,
+  "x_last_fetch_failed": true,
+  "x_last_error": "Apify actor returned 0 usable tweets"
 }
