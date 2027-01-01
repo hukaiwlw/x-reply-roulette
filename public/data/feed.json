@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T02:00:27Z",
-  "total": 25,
+  "updated_at": "2027-01-01T03:00:27Z",
+  "total": 28,
   "items": [
     {
       "id": "90f724a692a3",
@@ -16,6 +16,66 @@
       "summary": "River-1-Base：2.66T参数开源模型",
       "reply_hook": "可补充大模型在特定任务下的准确率与小模型对比",
       "score": 85
+    },
+    {
+      "id": "7096ae37dff8",
+      "source": "hn",
+      "author": "sexy_seedbox",
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "url": "https://news.ycombinator.com/item?id=51141956",
+      "published_at": "2027-01-01T02:27:19Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "低成本模型超越Claude Opus 5.5",
+      "reply_hook": "可补充不同模型在大规模项目中的成本和性能对比",
+      "score": 80
+    },
+    {
+      "id": "46ef7cd5c133",
+      "source": "rss",
+      "author": "swyx .ai",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "published_at": "2027-01-01T02:03:22Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "Grok 5 超越 Neon",
+      "reply_hook": "可补充 Grok 5 在特定任务中的失败率与延迟实测",
+      "score": 80
+    },
+    {
+      "id": "eb72d83d2f24",
+      "source": "hn",
+      "author": "off-by-some",
+      "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
+      "url": "https://news.ycombinator.com/item?id=51141609",
+      "published_at": "2027-01-01T01:48:44Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "VectorRabbit实现浏览器内栅格图转SVG",
+      "reply_hook": "可补充VectorRabbit在不同图像复杂度下的转换准确率实测",
+      "score": 80
+    },
+    {
+      "id": "7c89a9b28ab5",
+      "source": "hn",
+      "author": "AnotherGoodName",
+      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+      "url": "https://news.ycombinator.com/item?id=51141439",
+      "published_at": "2027-01-01T01:32:26Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "创建精简证明用于小理论",
+      "reply_hook": "可补充不同证明算法在大规模数据集上的性能对比",
+      "score": 80
     },
     {
       "id": "148a50ec16e5",
@@ -59,6 +119,21 @@
       ],
       "summary": "AI发展失控的责任在CEO",
       "reply_hook": "可补充CEO决策对AI安全的实测影响",
+      "score": 80
+    },
+    {
+      "id": "dd407b706275",
+      "source": "hn",
+      "author": "stephenwil",
+      "title": "Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser",
+      "url": "https://news.ycombinator.com/item?id=51141279",
+      "published_at": "2027-01-01T01:17:38Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Voxel Viewer浏览器中查看3D打印和G-code",
+      "reply_hook": "可补充不同浏览器环境下的性能对比",
       "score": 80
     },
     {
@@ -272,21 +347,6 @@
       "score": 80
     },
     {
-      "id": "30ad3e9051d1",
-      "source": "hn",
-      "author": "saaaaaam",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://news.ycombinator.com/item?id=51134890",
-      "published_at": "2026-12-31T16:22:24Z",
-      "tags": [
-        "AI工具",
-        "行业争议"
-      ],
-      "summary": "Claude Sift Beacon Evidence 讨论",
-      "reply_hook": "可补充 Claude Sift 在不同数据集上的准确率对比",
-      "score": 80
-    },
-    {
       "id": "c530fce9a48a",
       "source": "rss",
       "author": "Simon Willison's Weblog",
@@ -355,20 +415,6 @@
       ],
       "summary": "人类将在月球上行走",
       "reply_hook": "可补充HS2项目延迟原因分析",
-      "score": 60
-    },
-    {
-      "id": "f7a9e5ece586",
-      "source": "hn",
-      "author": "todsacerdoti",
-      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "url": "https://news.ycombinator.com/item?id=51134572",
-      "published_at": "2026-12-31T16:03:25Z",
-      "tags": [
-        "开源项目"
-      ],
-      "summary": "Doug Moen 讨论开源与 Curv 和 STEPS",
-      "reply_hook": "可补充开源项目在不同场景下的实测效果",
       "score": 60
     }
   ],
