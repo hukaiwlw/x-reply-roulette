@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T23:00:38Z",
-  "total": 10,
+  "updated_at": "2027-01-01T00:01:06Z",
+  "total": 20,
   "items": [
     {
       "id": "90f724a692a3",
@@ -16,6 +16,156 @@
       "summary": "River-1-Base：2.66T参数开源模型",
       "reply_hook": "可补充大模型在特定任务下的准确率与小模型对比",
       "score": 85
+    },
+    {
+      "id": "89c956ab1bb3",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "published_at": "2027-01-01T00:00:27Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agent Sprite Forge 生成 2D 游戏艺术",
+      "reply_hook": "可补充不同语言支持下的生成效果差异实测",
+      "score": 80
+    },
+    {
+      "id": "0d88eaa1830b",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "published_at": "2027-01-01T00:00:27Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "VoxCPM2实现多语种语音生成",
+      "reply_hook": "可补充VoxCPM2在不同语言环境下的语音生成效果实测",
+      "score": 80
+    },
+    {
+      "id": "48e2323d9000",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "published_at": "2027-01-01T00:00:27Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Decepticon 自动化黑客攻击代理",
+      "reply_hook": "可补充 Decepticon 在不同环境下的性能测试",
+      "score": 80
+    },
+    {
+      "id": "86cd17b5526e",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "published_at": "2027-01-01T00:00:27Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "MinerU 将复杂文档转换为 LLM 可读格式",
+      "reply_hook": "可补充 MinerU 在不同文件格式下的解析准确率实测",
+      "score": 80
+    },
+    {
+      "id": "1fb256ce62b7",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "published_at": "2027-01-01T00:00:27Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Cursor 插件规范和官方插件",
+      "reply_hook": "可补充插件在不同开发环境下的兼容性测试",
+      "score": 80
+    },
+    {
+      "id": "2c7b3111701b",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "published_at": "2027-01-01T00:00:27Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Firecrawl知识基础设施",
+      "reply_hook": "可补充Firecrawl在不同网络环境下的连接延迟实测",
+      "score": 80
+    },
+    {
+      "id": "0876c9c2b397",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "published_at": "2027-01-01T00:00:27Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "OpenBot：开源的AI协作工具",
+      "reply_hook": "可补充OpenBot在不同模型下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "21d10bb7ad6a",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "flyhero/antumi",
+      "url": "https://github.com/flyhero/antumi",
+      "published_at": "2027-01-01T00:00:27Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Antumi 多Agent工作台",
+      "reply_hook": "可补充Antumi在大规模任务下的并行效率与单Agent模式对比",
+      "score": 80
+    },
+    {
+      "id": "7e12399281ec",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "published_at": "2026-12-31T23:47:39Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "unkernel 项目将 Linux 内核编译为 WebAssembly",
+      "reply_hook": "可补充 unkernel 与 v86 性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "3c8da843a2a4",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "published_at": "2026-12-31T23:33:36Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "SpaceX发布Grok 5模型",
+      "reply_hook": "可补充Grok 5与River-1-Base在特定任务上的性能对比",
+      "score": 80
     },
     {
       "id": "d80a30cbf72e",
