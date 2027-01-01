@@ -37,6 +37,8 @@ python3 scripts/fetch_and_enrich.py --mock
 python3 scripts/fetch_and_enrich.py
 ```
 
+X 列表通过 Apify actor `feedminer/x-tweet-scraper` 读取 `seeds.json` 里的公开 List，**不使用任何 X Cookie / `sessions`**。actor 可在 `seeds.json` 的 `actor` 字段或环境变量 `APIFY_X_ACTOR` 中更换。`feed.json` 会记录 `x_last_success_at`、`x_last_fetch_failed` 和 `x_last_error`；若本次 X 抓取失败或返回 0 条，会保留仍在新鲜窗口内的旧 X 帖，页面在超过约 6 小时未成功更新或上次失败时显示「X 数据已暂停更新」。
+
 ### 3. 本地预览
 ```bash
 cd public && python3 -m http.server 8080
@@ -74,6 +76,21 @@ python3 scripts/fetch_and_enrich.py
 ```
 
 数组为空时，该头像组会自动隐藏。
+
+---
+
+### 5. X 抓取切换后的 VPS 操作
+代码合并后，在甲骨文 VPS 上：
+
+```bash
+cd /home/ubuntu/x-reply-roulette
+git pull origin main
+# 无需新的必填环境变量；继续使用已有 APIFY_TOKEN
+# 可选：APIFY_X_ACTOR=feedminer/x-tweet-scraper
+python3 scripts/fetch_and_enrich.py
+```
+
+确认日志出现 `[OK] X 华语 AI & 个人精选 List` 且 `public/data/feed.json` 里重新有 `"source": "x"` 的条目。不要在输入里加入 X Cookie 或 `sessions`。
 
 ---
 

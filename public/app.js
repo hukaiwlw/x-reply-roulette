@@ -42,6 +42,8 @@
   const elToast = document.getElementById("toast");
   const elShareToday = document.getElementById("btn-share-today");
   const elVisitorStats = document.getElementById("visitor-stats");
+  const elXStaleNotice = document.getElementById("x-stale-notice");
+  const X_STALE_HOURS = 6;
   const elNewMembers = document.getElementById("new-members");
   const elNewMembersList = document.getElementById("new-members-list");
 
@@ -288,6 +290,32 @@
       hour: "2-digit",
       minute: "2-digit",
     });
+  }
+
+  function newestXPublishedAt(items) {
+    let newest = "";
+    for (const item of items || []) {
+      if (item && item.source === "x" && item.published_at && item.published_at > newest) {
+        newest = item.published_at;
+      }
+    }
+    return newest;
+  }
+
+  function updateXStaleNotice(data) {
+    if (!elXStaleNotice) return;
+    const failed = Boolean(data && data.x_last_fetch_failed);
+    const lastSuccess = (data && data.x_last_success_at) || newestXPublishedAt(data && data.items);
+    const lastTs = lastSuccess ? Date.parse(lastSuccess) : NaN;
+    const stale = Number.isNaN(lastTs) || Date.now() - lastTs > X_STALE_HOURS * 3600 * 1000;
+    if (!failed && !stale) {
+      elXStaleNotice.classList.add("hidden");
+      elXStaleNotice.textContent = "";
+      return;
+    }
+    const when = lastSuccess ? formatHeaderTime(lastSuccess) : "未知";
+    elXStaleNotice.textContent = `X 数据已暂停更新（最后更新：${when}）`;
+    elXStaleNotice.classList.remove("hidden");
   }
 
   function escapeHtml(str) {
@@ -755,6 +783,7 @@
       state.items = Array.isArray(data.items) ? data.items : [];
       state.updatedAt = data.updated_at || null;
       elStats.textContent = `收录 ${state.items.length} 条 · 更新于 ${formatHeaderTime(state.updatedAt)}`;
+      updateXStaleNotice(data);
       pickNextItem();
       render();
       await loadNewMembers(data.new_members);

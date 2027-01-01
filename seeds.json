@@ -4,6 +4,7 @@
       "name": "X 华语 AI & 个人精选 List (Apify)",
       "type": "apify_x_list",
       "source": "x",
+      "actor": "feedminer/x-tweet-scraper",
       "list_ids": ["2016337295809642993", "2137199958382064097"],
       "max_items": 30,
       "default_tags": ["AI工具", "独立开发"]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1519480761749016577",
+    "url": "https://x.com/joguray/status/1519480761749016577",
+    "text": "刚把本地 Agent 工作流跑通，延迟比上周低了一截。",
+    "fullText": "刚把本地 Agent 工作流跑通，延迟比上周低了一截。",
+    "createdAt": "2026-12-31T10:00:00.000Z",
+    "likeCount": 12,
+    "replyCount": 3,
+    "isReply": false,
+    "isRetweet": false,
+    "author": {
+      "userName": "joguray",
+      "name": "joguray",
+      "followers": 1280
+    }
+  },
+  {
+    "id": "1519480761749016578",
+    "url": "https://x.com/joguray/status/1519480761749016578",
+    "text": "RT @someone: skip this retweet please 12345",
+    "createdAt": "2026-12-31T10:01:00.000Z",
+    "isRetweet": true,
+    "author": { "userName": "joguray", "followers": 1280 }
+  },
+  {
+    "id": "1519480761749016579",
+    "text": "这是一条回复，不应该进入盲盒池子。",
+    "createdAt": "2026-12-31T10:02:00.000Z",
+    "isReply": true,
+    "author": { "userName": "joguray", "followers": 1280 }
+  }
+]
