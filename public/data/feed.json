@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T08:00:15Z",
-  "total": 47,
+  "updated_at": "2027-01-01T08:30:26Z",
+  "total": 59,
   "items": [
     {
       "id": "6eb7115aa2a5",
@@ -33,6 +33,81 @@
       "score": 85
     },
     {
+      "id": "4fb164094e81",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "平时想换着试好几家开源大模型，又懒得每个平台都去注册、充钱、记一堆密钥，可以记住 OpenRouter 这条免费通道。 它相当于大模型聚合总台，里面所有名字带 :free 后缀的模型都能直接免费调，注",
+      "url": "https://x.com/wangdefou/status/2138910346454946300",
+      "published_at": "2027-01-01T08:09:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "OpenRouter 免费开源大模型聚合平台",
+      "reply_hook": "可补充 OpenRouter 限流规则对实测性能的影响",
+      "score": 80
+    },
+    {
+      "id": "68eff10da559",
+      "source": "x",
+      "author": "@CuiMao",
+      "title": "一切都来得都那么突然 当地时间 12 月 31 日清晨，Anthropic 首席执行官达里奥·阿莫代伊被发现于加利福尼亚州的家中。 被发现时，他面色苍白，语无伦次，因为Grok5 超凡的代码能力让他眩",
+      "url": "https://x.com/CuiMao/status/2138903623602245730",
+      "published_at": "2027-01-01T07:42:17Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Anthropic CEO 遭遇 Grok5 代码能力",
+      "reply_hook": "可补充 Grok5 代码能力的技术细节与安全隐患",
+      "score": 80
+    },
+    {
+      "id": "00cfde7adeb4",
+      "source": "x",
+      "author": "@airjyz",
+      "title": "每日硬核技术论文拆解，今天拆解的论文是《HARP: Hindsight Reflection Autonomously Improves Robot Policies》 作者与发布时间：Catheri",
+      "url": "https://x.com/airjyz/status/2138901708122038691",
+      "published_at": "2027-01-01T07:34:40Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "HARP论文：反思机器人策略",
+      "reply_hook": "可补充HARP算法在不同机器人环境下的适应性实测",
+      "score": 80
+    },
+    {
+      "id": "b6492d5c6545",
+      "source": "x",
+      "author": "@ccllccllcl",
+      "title": "原来一个人做 YouTube、小红书、抖音视频，GitHub 上连一整支 AI 视频团队都给你配齐了。 从扒爆款选题、捏主播音色、写代码出画面，到删口误、对字幕、长拆短，全都有活跃开源方案。 逐条验过",
+      "url": "https://x.com/ccllccllcl/status/2138897608324378902",
+      "published_at": "2027-01-01T07:18:23Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "GitHub 上有 AI 视频团队开源方案",
+      "reply_hook": "可补充不同开源方案在实际视频制作中的性能差异",
+      "score": 80
+    },
+    {
+      "id": "870735087e3a",
+      "source": "x",
+      "author": "@gdb",
+      "title": "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ",
+      "url": "https://x.com/gdb/status/2138893070368436303",
+      "published_at": "2027-01-01T07:00:21Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "AGI惠及人类",
+      "reply_hook": "可补充AGI落地场景的成本与延迟对比",
+      "score": 80
+    },
+    {
       "id": "83aeed23ff1b",
       "source": "hn",
       "author": "photofold3d",
@@ -45,6 +120,21 @@
       ],
       "summary": "PhotoBomb3D 实现图像打印并折叠成 3D 立方体",
       "reply_hook": "可补充不同图像类型在折叠过程中的失真率实测",
+      "score": 80
+    },
+    {
+      "id": "ac488cbea4f7",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！给 Muse 装上这个 Skill，AI 美女终于不用每张照片都摆同一个姿势了！！🤯 想给 AI 模特拍写真，却总是手不知道往哪放、腿不知道怎么摆、拍出来的姿势千篇一律？ 这个 GitHub ",
+      "url": "https://x.com/Jerry8erur/status/2138869710800486816",
+      "published_at": "2027-01-01T05:27:31Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "ai-portrait-pose-skill 项目提供 AI 写真动作素材库",
+      "reply_hook": "可补充 ai-portrait-pose-skill 在不同 AI 模型下的兼容性实测",
       "score": 80
     },
     {
@@ -315,6 +405,36 @@
       ],
       "summary": "塞尔维亚议会2013-2022年2,150.7小时演讲数据集",
       "reply_hook": "可补充不同语音识别模型在此数据集上的准确率与延迟对比",
+      "score": 80
+    },
+    {
+      "id": "e30a6a50b01e",
+      "source": "x",
+      "author": "@ccllccllcl",
+      "title": "元旦一早，满屏都在传 Grok 5 那张 67 分的假图。 有人连 Ultra 的年费都交了，Grok 5 还没灰度到自己账号，干看柱状图有什么意思？ 直接点开 Grok 5 用 450 万行代码搓出",
+      "url": "https://x.com/ccllccllcl/status/2138860435332116942",
+      "published_at": "2027-01-01T04:50:40Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Grok 5 3D 曼哈顿",
+      "reply_hook": "可补充不同硬件环境下 Grok 5 性能对比",
+      "score": 80
+    },
+    {
+      "id": "85e81344bd52",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "2027 年先给自己定一个目标！！把 X 账号从 0 做到 1 万粉！🤯 Dan Koe 这篇长文，别只收藏吃灰，直接让 AI 帮你把它变成一份专属起号攻略。 只需要 3 步： 1️⃣ 复制整篇长文 ",
+      "url": "https://x.com/Jerry8erur/status/2138859725202792450",
+      "published_at": "2027-01-01T04:47:51Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "利用AI生成个人品牌起号攻略",
+      "reply_hook": "可补充不同AI模型在生成攻略时的差异与实用性对比",
       "score": 80
     },
     {
@@ -632,34 +752,75 @@
       "score": 80
     },
     {
-      "id": "d80a30cbf72e",
-      "source": "hn",
-      "author": "EA-3167",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://news.ycombinator.com/item?id=51139415",
-      "published_at": "2026-12-31T22:05:10Z",
+      "id": "a9d5af60a9f3",
+      "source": "x",
+      "author": "@Jackywine",
+      "title": "Grok 5.0 is like this in my eyes https://t.co/JiR3AWb1zU",
+      "url": "https://x.com/Jackywine/status/2138908652576665881",
+      "published_at": "2027-01-01T08:02:16Z",
       "tags": [
-        "科研算力",
-        "行业争议"
+        "AI工具"
       ],
-      "summary": "AI 审核科学论文引发诸多问题",
-      "reply_hook": "可补充 AI 审核准确率与人工审核对比实测",
-      "score": 80
+      "summary": "Grok 5.0新功能",
+      "reply_hook": "可补充Grok 5.0在不同硬件上的性能对比",
+      "score": 60
     },
     {
-      "id": "a7b59f0abf7a",
-      "source": "hn",
-      "author": "gregsadetsky",
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "url": "https://news.ycombinator.com/item?id=51139410",
-      "published_at": "2026-12-31T22:05:00Z",
+      "id": "0d0c682cce2b",
+      "source": "x",
+      "author": "@interjc",
+      "title": "其实我完全看不出搬运沙发的机器人为什么必须是人形，而且得两人 可能这就是情绪价值吧 https://t.co/AFboWScNCJ",
+      "url": "https://x.com/interjc/status/2138906921281433715",
+      "published_at": "2027-01-01T07:55:23Z",
       "tags": [
-        "开源项目",
-        "科研算力"
+        "AI工具",
+        "行业争议"
       ],
-      "summary": "克劳德·香农的杂耍科学研究",
-      "reply_hook": "可补充香农杂耍理论在现代AI控制中的应用实例",
-      "score": 80
+      "summary": "人形机器人搬运沙发",
+      "reply_hook": "可补充非人形机器人在搬运效率和成本上的对比",
+      "score": 60
+    },
+    {
+      "id": "8a5943272b4e",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "大厂负责人公开承认「12 月发版太猛把大家额度规则搞乱了」，还自曝亲自下场手动调过好几次限流😂 又双叒叕是一次“诚恳的道歉”，你就不能多重置几次吗？ https://t.co/711asBM8e2 h",
+      "url": "https://x.com/wangdefou/status/2138905564730048744",
+      "published_at": "2027-01-01T07:50:00Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "大厂负责人承认发版太猛",
+      "reply_hook": "可补充限流机制对用户体验的影响实测",
+      "score": 60
+    },
+    {
+      "id": "fb59f12bceb0",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "说个暴论 Gork 5 Beta 已经可以上桌吃饭了🤯🤯",
+      "url": "https://x.com/Jerry8erur/status/2138891768057807111",
+      "published_at": "2027-01-01T06:55:10Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "Gork 5 Beta 已经可以上桌吃饭",
+      "reply_hook": "可补充 Gork 5 Beta 在实际应用中的性能测试",
+      "score": 60
+    },
+    {
+      "id": "08ef39bbdf96",
+      "source": "x",
+      "author": "@kevinzhow",
+      "title": "想起来我刚认识橘子的时候，会跟他说很多我对于「纯粹性」的追求 了解我的人都知道，我一直在努力做一个纯粹的人 这不是我有什么道德洁癖，而是 2018 年我结束自己的第一轮创业后，对自己的期望 「遵循一些",
+      "url": "https://x.com/kevinzhow/status/2138891687581851998",
+      "published_at": "2027-01-01T06:54:51Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "追求纯粹性",
+      "reply_hook": "可补充个人纯粹性对项目成功率的影响实测",
+      "score": 60
     },
     {
       "id": "c530fce9a48a",
@@ -690,19 +851,32 @@
       "score": 60
     },
     {
-      "id": "a9aeabbf6af6",
-      "source": "hn",
-      "author": "Michelangelo11",
-      "title": "Ask HN: Good Alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "published_at": "2026-12-31T22:05:00Z",
+      "id": "7ede2e2a6375",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "6 （@numberyear ） https://t.co/WzxcKzcK1S",
+      "url": "https://x.com/Jerry8erur/status/2138894620113191386",
+      "published_at": "2027-01-01T07:06:30Z",
       "tags": [
-        "AI工具",
+        "开源项目"
+      ],
+      "summary": "分享开源项目",
+      "reply_hook": "可补充项目在不同硬件下的性能对比",
+      "score": 20
+    },
+    {
+      "id": "a8ddf3b3cb29",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "携爱妻与小公主吃一顿小小漂亮饭🥰🥰 https://t.co/YlCEe0Vs2T",
+      "url": "https://x.com/Jerry8erur/status/2138880360264122820",
+      "published_at": "2027-01-01T06:09:51Z",
+      "tags": [
         "独立开发"
       ],
-      "summary": "寻找Claude的替代品",
-      "reply_hook": "可补充不同AI模型在特定任务中的准确率比较",
-      "score": 60
+      "summary": "携爱妻与小公主吃饭",
+      "reply_hook": "可补充小型家庭活动的成本与时间安排实测",
+      "score": 20
     }
   ],
   "new_members": [
@@ -712,7 +886,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": null,
-  "x_last_fetch_failed": true,
-  "x_last_error": "Apify actor returned 0 usable tweets"
+  "x_last_success_at": "2027-01-01T08:30:00Z",
+  "x_last_fetch_failed": false,
+  "x_last_error": ""
 }
