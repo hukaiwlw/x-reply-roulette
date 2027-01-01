@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T12:01:37Z",
-  "total": 69,
+  "updated_at": "2027-01-01T14:28:21Z",
+  "total": 89,
   "items": [
+    {
+      "id": "192ca55e248f",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！老马这是直接打响了2027第一炮🎉🎉 刚看完 Grok 5 的综合跑分，本以为已经够猛了，结果再一看 API 定价，直接傻眼！ 同样是 100 万输出 Token，Grok 5 只要 3 美元",
+      "url": "https://x.com/Jerry8erur/status/2138984067131421135",
+      "published_at": "2027-01-01T13:01:56Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Grok 5 API 定价仅 3 美元",
+      "reply_hook": "可补充 Grok 5 在低配环境下的性能实测",
+      "score": 85
+    },
     {
       "id": "e25ffcec5f2e",
       "source": "x",
@@ -76,6 +91,125 @@
       "summary": "大语言模型中推理过程与问题相关性研究",
       "reply_hook": "可补充不同规模模型在特定任务上的推理准确率与时间复杂度对比",
       "score": 85
+    },
+    {
+      "id": "c177a2a0c54d",
+      "source": "x",
+      "author": "@cellinlab",
+      "title": "跨年夜听完几位分享者聊2027年的打算，我反而更看清自己眼下卡在哪儿。大家的愿望其实都很朴素，难的是怎么一边让收入托住生活，一边把时间一点点留给自己。 2026年12月31日晚上，我参加了 VibeF",
+      "url": "https://x.com/cellinlab/status/2139002337486160028",
+      "published_at": "2027-01-01T14:14:32Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "独立开发者分享2027年展望",
+      "reply_hook": "可补充独立开发项目的收入与时间管理实测",
+      "score": 80
+    },
+    {
+      "id": "f9d3370ac5d1",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！人类对Muse的开发不足1% ！！已经有人直接让它给 AI 虚拟女友造一间卧室了？？？🤯 而且不是生成一张图片就完事，而是直接搭建了一个可以互动的完整空间！ 这个项目叫「知知卧室」，把一整套虚",
+      "url": "https://x.com/Jerry8erur/status/2139000917470945591",
+      "published_at": "2027-01-01T14:08:54Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Muse开发知知卧室",
+      "reply_hook": "可补充知知卧室在低配环境下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "cf6c610db244",
+      "source": "x",
+      "author": "@yihui_indie",
+      "title": "本来想给 https://t.co/FlzQxHlSZ7 增加游戏类 Skill 的。但是发现游戏不像 Vibe Motion 什么的，完全无法通过工程化的方式实现批量封装一堆。 一个游戏作品需要人和",
+      "url": "https://x.com/yihui_indie/status/2138998990507286722",
+      "published_at": "2027-01-01T14:01:14Z",
+      "tags": [
+        "独立开发",
+        "AI工具"
+      ],
+      "summary": "游戏类Skill难以工程化批量封装",
+      "reply_hook": "可补充游戏开发中人机协作的成本和效率对比",
+      "score": 80
+    },
+    {
+      "id": "2e2108b581a7",
+      "source": "x",
+      "author": "@HiTw93",
+      "title": "随便聊聊 AI 给工程师学习带来的影响 偶然翻到了十二年前读大学的时候，某一个学期的借书记录，当时非常喜欢泡图书馆，看各种有意思的书籍，把各种代码案例一个一个字母手誊到我那台老戴尔 Windows 机",
+      "url": "https://x.com/HiTw93/status/2138993489451090418",
+      "published_at": "2027-01-01T13:39:23Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI对工程师学习的影响",
+      "reply_hook": "可补充AI自动编程在不同编程语言下的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "4ad306d05a73",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！能把仍子开源到这种境界！！🤯 大小、形状、紧致程度随意调节，线上版： https://t.co/s7igoqKb66 还可以给你的 Muse 接上这个 3D 物理模拟引擎，直接解锁真人角色动态",
+      "url": "https://x.com/Jerry8erur/status/2138990396029972909",
+      "published_at": "2027-01-01T13:27:05Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "开源3D物理模拟引擎",
+      "reply_hook": "可补充不同硬件环境下模拟性能对比",
+      "score": 80
+    },
+    {
+      "id": "8ab07610e4c8",
+      "source": "x",
+      "author": "@vikingmute",
+      "title": "我想知道 为什么很多人已经有 AI 这么强大的工具 还是会愿意私下加各种群花钱去学习所谓的独家秘笈？什么高级的知识可以隐藏那么深一直变成传说中的“武林秘籍”？ 我觉得现在是学习最好的时代 用 AI 可",
+      "url": "https://x.com/vikingmute/status/2138990137375949046",
+      "published_at": "2027-01-01T13:26:03Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI工具学习与传统秘笈",
+      "reply_hook": "可补充AI辅助学习在特定领域的实测效果与传统方法的对比",
+      "score": 80
+    },
+    {
+      "id": "fb2e6cdfb6db",
+      "source": "x",
+      "author": "@geekbb",
+      "title": "未来家电的正确方向，就是统一向 AI Agent 开放接口。把网络、Homelab、摄像头、热水器、洗衣机、冰箱、微波炉，连同水、电、燃气全部交给 AI 统筹调度，单是省下来的电费就很可观，普通家庭其",
+      "url": "https://x.com/geekbb/status/2138980566876004395",
+      "published_at": "2027-01-01T12:48:02Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "家电向AI Agent开放接口",
+      "reply_hook": "可补充不同AI调度算法在家电能耗优化中的实测对比",
+      "score": 80
+    },
+    {
+      "id": "21f74f94fecf",
+      "source": "hn",
+      "author": "azalemeth",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "published_at": "2027-01-01T12:02:37Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Anthropic 邮箱无法更改",
+      "reply_hook": "可补充类似服务的账号管理比较",
+      "score": 80
     },
     {
       "id": "89c956ab1bb3",
@@ -753,49 +887,121 @@
       "score": 80
     },
     {
-      "id": "7096ae37dff8",
-      "source": "hn",
-      "author": "sexy_seedbox",
-      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "url": "https://news.ycombinator.com/item?id=51141956",
-      "published_at": "2027-01-01T02:27:19Z",
+      "id": "a9b3e4444e4b",
+      "source": "x",
+      "author": "@CuiMao",
+      "title": "中文x，第一只Grok5鹈鹕骑单车他来了！使用了Grok5 Max，一共用了40分钟。接下来我将会持续更新评论区测试想法。感谢Grok团队给我的大力支持。牛逼！ https://t.co/aCKZaS",
+      "url": "https://x.com/CuiMao/status/2139005364712730741",
+      "published_at": "2027-01-01T14:26:34Z",
       "tags": [
         "AI工具",
         "独立开发"
       ],
-      "summary": "低成本模型超越Claude Opus 5.5",
-      "reply_hook": "可补充不同模型在大规模项目中的成本和性能对比",
-      "score": 80
+      "summary": "Grok5 Max实现鹈鹕骑单车",
+      "reply_hook": "可补充Grok5 Max在低配环境下的性能实测",
+      "score": 60
     },
     {
-      "id": "7bcf72120dec",
+      "id": "2c92150cf696",
       "source": "x",
-      "author": "@loveCDaily",
-      "title": "VLA、WAM、RUA、HL 还没吵明白，亚马逊又带着 ROMA 杀进来了。😂 最近翻了一下 Amazon FAR 团队发布的 Ora，感觉这条技术路线还真值得关注。 一个基于 Qwen3.5-9B ",
-      "url": "https://x.com/loveCDaily/status/2138819077556899944",
-      "published_at": "2027-01-01T02:06:20Z",
+      "author": "@imwsl90",
+      "title": "刷X有时候也挺无奈的 去年满屏知乎截图 今年满屏抖音搬运 🌚🌚🌚",
+      "url": "https://x.com/imwsl90/status/2139001034857132223",
+      "published_at": "2027-01-01T14:09:22Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "抖音搬运现象",
+      "reply_hook": "可补充搬运内容对原创作者的影响实测",
+      "score": 60
+    },
+    {
+      "id": "6cd9af2a6b7d",
+      "source": "x",
+      "author": "@kevinzhow",
+      "title": "有趣的内容依旧屈指可数 这个行业才刚刚开始",
+      "url": "https://x.com/kevinzhow/status/2138991792511201423",
+      "published_at": "2027-01-01T13:32:38Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "AI内容行业发展初期",
+      "reply_hook": "可补充成功案例与失败经验的对比分析",
+      "score": 60
+    },
+    {
+      "id": "5ac29a0c096a",
+      "source": "x",
+      "author": "@SaitoWu",
+      "title": "Better Rewards now works with @WaffoPancake 🥞 Paste your Merchant ID and key, and partners earn on e",
+      "url": "https://x.com/SaitoWu/status/2138990373775298910",
+      "published_at": "2027-01-01T13:27:00Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Better Rewards 与 WaffoPancake 集成",
+      "reply_hook": "可补充开源代码在不同环境下的兼容性实测",
+      "score": 60
+    },
+    {
+      "id": "9b2a63a6990a",
+      "source": "x",
+      "author": "@AI_Jasonyu",
+      "title": "资产如果没有达到 A9 的朋友，尤其是在互联网圈混的，年入达到百万，甚至年收入达到千万的，我感觉都是一个比一个忙… 如果你没想过提前退休，那大概率现在每天的生活就是工作工作再工作，不是在 vibe c",
+      "url": "https://x.com/AI_Jasonyu/status/2138990003804119304",
+      "published_at": "2027-01-01T13:25:32Z",
+      "tags": [
+        "独立开发",
+        "AI工具"
+      ],
+      "summary": "互联网圈高收入人群忙碌生活",
+      "reply_hook": "可补充高收入人群在时间管理和工作生活平衡方面的实践经验",
+      "score": 60
+    },
+    {
+      "id": "c10c058ba7b3",
+      "source": "x",
+      "author": "@app_sail",
+      "title": "听说 Grok5 很牛逼，怎么能用上啊",
+      "url": "https://x.com/app_sail/status/2138985639463027154",
+      "published_at": "2027-01-01T13:08:11Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "亚马逊发布Ora具身模型",
-      "reply_hook": "可补充Ora在低配环境下的性能实测",
-      "score": 80
+      "summary": "Grok5 使用方法",
+      "reply_hook": "可补充 Grok5 在不同硬件上的性能对比",
+      "score": 60
     },
     {
-      "id": "46ef7cd5c133",
-      "source": "rss",
-      "author": "swyx .ai",
-      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and",
-      "url": "https://latent.space/p/ainews-grok-5/",
-      "published_at": "2027-01-01T02:03:22Z",
+      "id": "c22bcd6b8ec7",
+      "source": "x",
+      "author": "@9hills",
+      "title": "我的3D地图创建 Skill，现在成了我记录第三方库的索引列表了。 https://t.co/8w8CYmNQdV https://t.co/H0O3zusJxq",
+      "url": "https://x.com/9hills/status/2138985213124563352",
+      "published_at": "2027-01-01T13:06:29Z",
       "tags": [
-        "AI工具",
-        "科研算力"
+        "独立开发",
+        "开源项目"
       ],
-      "summary": "Grok 5 超越 Neon",
-      "reply_hook": "可补充 Grok 5 在特定任务中的失败率与延迟实测",
-      "score": 80
+      "summary": "3D地图创建Skill变成第三方库索引",
+      "reply_hook": "可补充不同库在3D渲染上的性能差异实测",
+      "score": 60
+    },
+    {
+      "id": "a6a0e07060c5",
+      "source": "hn",
+      "author": "michalc",
+      "title": "localhost has automatic subdomains",
+      "url": "https://news.ycombinator.com/item?id=51146184",
+      "published_at": "2027-01-01T12:46:10Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "localhost 自动子域名",
+      "reply_hook": "可补充自动子域名在不同开发环境下的配置实践",
+      "score": 60
     },
     {
       "id": "8db2c68ba3f4",
@@ -911,6 +1117,90 @@
       "summary": "Gemini Neon Nerfed",
       "reply_hook": "可补充Gemini Neon性能削弱前后的对比实测",
       "score": 60
+    },
+    {
+      "id": "d2b3f60d0824",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "猫老师年底放大招啦，赶紧好好学学怎么做爆款！",
+      "url": "https://x.com/wangdefou/status/2138998657471176854",
+      "published_at": "2027-01-01T13:59:55Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "猫老师教做爆款",
+      "reply_hook": "可补充爆款项目的技术难点和开发成本",
+      "score": 20
+    },
+    {
+      "id": "c9fd26a808ac",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "我铁柱哥还是实力太强了，27年肯定会站上更大的舞台",
+      "url": "https://x.com/wangdefou/status/2138996187596456420",
+      "published_at": "2027-01-01T13:50:06Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "铁柱哥实力强",
+      "reply_hook": "可补充铁柱哥实力数据对比",
+      "score": 20
+    },
+    {
+      "id": "3ca4e64becac",
+      "source": "x",
+      "author": "@cellinlab",
+      "title": "祝万推 2027 收入增长曲线是这样的 👉 https://t.co/rG9T2WMofO",
+      "url": "https://x.com/cellinlab/status/2138994566099570904",
+      "published_at": "2027-01-01T13:43:39Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "祝万推2027收入增长曲线",
+      "reply_hook": "可补充收入增长曲线与实际业绩对比实测",
+      "score": 20
+    },
+    {
+      "id": "e84311fa5fe3",
+      "source": "x",
+      "author": "@luoleiorg",
+      "title": "来号称广东最大的二代激光 IMAX（只要前缀够多） ，龙华壹方天地 C 区 IMAX cinesky 看沙丘 3，三部终结，就这样拜拜吧。 https://t.co/FKVl2mo6Om",
+      "url": "https://x.com/luoleiorg/status/2138993000051278313",
+      "published_at": "2027-01-01T13:37:26Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "龙华壹方天地 C 区 IMAX cinesky 看沙丘 3",
+      "reply_hook": "可补充影院设备配置对画质的影响实测",
+      "score": 20
+    },
+    {
+      "id": "a2c4750ed0f4",
+      "source": "x",
+      "author": "@kevinzhow",
+      "title": "完了 看得我又想入手 VR 了",
+      "url": "https://x.com/kevinzhow/status/2138986368529260554",
+      "published_at": "2027-01-01T13:11:05Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "VR 设备引发购买欲",
+      "reply_hook": "可补充 VR 设备在低配环境下的性能实测",
+      "score": 20
+    },
+    {
+      "id": "28072c6a91dd",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "每当我准备在电脑上敲击重要命令的时候，这只肉嘟嘟的小手总会伸上来捣乱🤣 https://t.co/p2lRmlEa7L",
+      "url": "https://x.com/tualatrix/status/2138983488779132961",
+      "published_at": "2027-01-01T12:59:38Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "猫捣乱编程",
+      "reply_hook": "可补充常见编程环境下的宠物干扰实例",
+      "score": 20
     },
     {
       "id": "b75fd96cc58b",
@@ -1032,7 +1322,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-01T12:00:18Z",
+  "x_last_success_at": "2027-01-01T14:27:47Z",
   "x_last_fetch_failed": false,
   "x_last_error": ""
 }

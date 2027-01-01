@@ -29,7 +29,7 @@ JOIN_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 ALLOWED_TAGS = ("AI工具", "科研算力", "独立开发", "开源项目", "行业争议")
 USER_AGENT = "X-Reply-Roulette/0.1 (+https://github.com/kaihuCalcium)"
-DEFAULT_X_ACTOR = "feedminer/x-tweet-scraper"
+DEFAULT_X_ACTOR = "danek/twitter-scraper"
 
 
 def load_env(path: Path) -> None:
@@ -176,8 +176,8 @@ def build_feedminer_list_input(list_id: str, max_items: int) -> dict[str, Any]:
 
 
 def map_feedminer_tweet(tw: dict[str, Any], default_tags: list[str]) -> dict[str, Any] | None:
-    """Map one feedminer/x-tweet-scraper dataset row onto the existing raw X item shape."""
-    if not isinstance(tw, dict) or tw.get("demo") or tw.get("error"):
+    """Map one Apify X tweet dataset row (danek / feedminer / scrape.badger) onto raw X item shape."""
+    if not isinstance(tw, dict) or tw.get("demo") or tw.get("error") or tw.get("status") == "paid_plan_required":
         return None
     text = strip_html(tw.get("fullText") or tw.get("full_text") or tw.get("text") or "")
     if tw.get("isRetweet") or tw.get("is_retweet") or text.startswith("RT @"):
@@ -188,10 +188,11 @@ def map_feedminer_tweet(tw: dict[str, Any], default_tags: list[str]) -> dict[str
     if len(text_no_links) < 12:
         return None
 
-    tw_id = str(tw.get("id") or "").strip()
+    tw_id = str(tw.get("tweet_id") or tw.get("id") or "").strip()
     author_obj = tw.get("author") if isinstance(tw.get("author"), dict) else {}
     handle = str(
-        author_obj.get("userName")
+        tw.get("screen_name")
+        or author_obj.get("userName")
         or author_obj.get("username")
         or author_obj.get("screen_name")
         or tw.get("username")
@@ -205,9 +206,9 @@ def map_feedminer_tweet(tw: dict[str, Any], default_tags: list[str]) -> dict[str
 
     author = f"@{handle}" if handle else strip_html(author_obj.get("name") or tw.get("user_name") or "@x_user")
     pub_dt = parse_datetime(tw.get("createdAt") or tw.get("created_at"))
-    likes = tw.get("likeCount", tw.get("favorite_count", 0))
-    replies = tw.get("replyCount", tw.get("reply_count", 0))
-    followers = author_obj.get("followers", tw.get("user_followers_count", 0))
+    likes = tw.get("favorites") or tw.get("likeCount") or tw.get("favorite_count") or 0
+    replies = tw.get("replies") or tw.get("replyCount") or tw.get("reply_count") or 0
+    followers = author_obj.get("followers") or tw.get("user_followers_count") or 0
     stats = f"likes={likes}, replies={replies}, followers={followers}"
     return {
         "id": make_id(url, text),
@@ -252,7 +253,14 @@ def fetch_apify_x_lists(src_cfg: dict[str, Any], max_items: int, timeout: int = 
     errors: list[str] = []
 
     for list_id in list_ids:
-        payload_obj = build_feedminer_list_input(list_id, per_list)
+        if "danek" in actor:
+            payload_obj = {
+                "query": f"list:{list_id} -filter:retweets -filter:replies",
+                "search_type": "Latest",
+                "max_posts": per_list,
+            }
+        else:
+            payload_obj = build_feedminer_list_input(list_id, per_list)
         if "sessions" in payload_obj:
             raise RuntimeError("Refusing to send X session cookies to Apify")
         payload = json.dumps(payload_obj).encode("utf-8")
@@ -628,6 +636,25 @@ def retain_and_cap(items: list[dict[str, Any]], retention_hours: int, max_per_da
         result.extend(day_items)
 
     result.sort(key=lambda x: (x.get("score", 0), x.get("published_at", "")), reverse=True)
+
+    # Zero-wipe guard: if X source returned 0 fresh items within retention_hours,
+    # keep up to 15 most recent existing X items so the X tab never goes empty.
+    if not any(it.get("source") == "x" for it in result):
+        fallback_x: dict[str, dict[str, Any]] = {}
+        for it in items:
+            if it.get("source") == "x":
+                k = (it.get("url") or it.get("id") or "").strip().lower()
+                if k and k not in fallback_x:
+                    fallback_x[k] = it
+        kept_x = sorted(
+            fallback_x.values(),
+            key=lambda x: (x.get("published_at", ""), x.get("score", 0)),
+            reverse=True,
+        )[:15]
+        if kept_x:
+            result.extend(kept_x)
+            result.sort(key=lambda x: (x.get("score", 0), x.get("published_at", "")), reverse=True)
+
     return result
 
 
