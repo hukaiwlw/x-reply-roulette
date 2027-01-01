@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-01T11:00:19Z",
-  "total": 53,
+  "updated_at": "2027-01-01T12:01:37Z",
+  "total": 69,
   "items": [
+    {
+      "id": "e25ffcec5f2e",
+      "source": "x",
+      "author": "@ccllccllcl",
+      "title": "任天堂法务部元旦怕是休不踏实了 😂 前苹果工程师用 2,200 个 Agent 干了 3 天，把 22 年前的《宝可梦 绿宝石》实时换成现代 3D，直接开源！ 它不是重制版，底层跑的还是你自己的原版 ",
+      "url": "https://x.com/ccllccllcl/status/2138947519128424507",
+      "published_at": "2027-01-01T10:36:42Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "前苹果工程师用Agent将《宝可梦 绿宝石》实时换成现代3D",
+      "reply_hook": "可补充Agent数量与渲染质量的关系实测",
+      "score": 85
+    },
+    {
+      "id": "f50184159624",
+      "source": "x",
+      "author": "@airjyz",
+      "title": "100万 Token 上下文 + 30Hz 双臂控制，这个组合真正戳中的是长时程记忆和实时性之间的老矛盾。上下文再长，如果控制回路被推理延迟拖住，接触任务里一步迟疑就是失败。接下来最想看的不是 dem",
+      "url": "https://x.com/airjyz/status/2138945774360629670",
+      "published_at": "2027-01-01T10:29:46Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "100万Token上下文+30Hz双臂控制",
+      "reply_hook": "可补充不同延迟下成功率与恢复能力实测",
+      "score": 85
+    },
     {
       "id": "8b9c66e00bd0",
       "source": "github",
@@ -46,6 +76,186 @@
       "summary": "大语言模型中推理过程与问题相关性研究",
       "reply_hook": "可补充不同规模模型在特定任务上的推理准确率与时间复杂度对比",
       "score": 85
+    },
+    {
+      "id": "89c956ab1bb3",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "published_at": "2027-01-01T12:00:17Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agent Sprite Forge 生成 2D 游戏艺术",
+      "reply_hook": "可补充不同风格转换的视觉效果对比实测",
+      "score": 80
+    },
+    {
+      "id": "86cd17b5526e",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "published_at": "2027-01-01T12:00:17Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "MinerU 将复杂文档转换为 LLM 可读格式",
+      "reply_hook": "可补充 MinerU 在不同文档类型下的解析准确率实测",
+      "score": 80
+    },
+    {
+      "id": "2c7b3111701b",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "published_at": "2027-01-01T12:00:17Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Firecrawl知识基础设施",
+      "reply_hook": "可补充Firecrawl在分布式环境下的扩展性实测",
+      "score": 80
+    },
+    {
+      "id": "e0c5c7df4a62",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "这个比喻太扎心了，现在的大模型就像一个没上过一天班、光靠做课后题长大的学生，直接空降干大厂高级工程师的活，居然还真顶住了😂 等哪天 AI 学会在真实工作里边干边复盘，职场才算真正大洗牌。 https:",
+      "url": "https://x.com/wangdefou/status/2138966465990811655",
+      "published_at": "2027-01-01T11:52:00Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "大模型像没工作经验的学生",
+      "reply_hook": "可补充大模型在实际项目中的失败案例与改进路径",
+      "score": 80
+    },
+    {
+      "id": "077385ecdcb1",
+      "source": "x",
+      "author": "@Jiaxi_Cui",
+      "title": "如果你有幸在前 AI 时代学过基础的算法课，就知道现在的 RSI（Recursive Self-Improvement） 其实只是 ISI（Iterative Self-Improvement）",
+      "url": "https://x.com/Jiaxi_Cui/status/2138964859425612054",
+      "published_at": "2027-01-01T11:45:37Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "RSI 其实是 ISI",
+      "reply_hook": "可补充 RSI 与 ISI 在不同复杂度任务中的性能对比",
+      "score": 80
+    },
+    {
+      "id": "820c0723c009",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "以前用 AI 剪视频最头疼的就是「黑盒抽卡」，生成完不满意连微调都没地方下手，Flova AI 12 月 28 日发了桌面端剪辑工作台 Flova Koda，这个思路挺对路🐂🍺 它没有只吐一条改不了的",
+      "url": "https://x.com/wangdefou/status/2138960426297631166",
+      "published_at": "2027-01-01T11:28:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Flova AI 发布桌面端剪辑工作台 Flova Koda",
+      "reply_hook": "可补充 Flova Koda 在不同硬件配置下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "00020648d29c",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！打开18🔞 🤯 1400个人体姿势模版，终于不用再为人物摆什么姿势绞尽脑汁了！！ Muse给我挖到一个 GitHub 开源项目：AI Pose Gallery，直接给你的 Muse 配备了一套",
+      "url": "https://x.com/Jerry8erur/status/2138956711528726939",
+      "published_at": "2027-01-01T11:13:14Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI Pose Gallery 开源项目提供人体姿势模板",
+      "reply_hook": "可补充 AI Pose Gallery 在不同绘画软件中的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "1b22c10df322",
+      "source": "x",
+      "author": "@huangyun_122",
+      "title": "哈，爱死 QWen 这款破甲模型了 老牌破甲玩家 AtomicChat 放出了 Qwen4-35B-A3B-Uncensored-GGUF 权重，量化 AD-IQ4_X5 只有 35G 1/ 全世界都",
+      "url": "https://x.com/huangyun_122/status/2138954724317732917",
+      "published_at": "2027-01-01T11:05:20Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "QWen破甲模型权重发布",
+      "reply_hook": "可补充QWen在不同硬件下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "8a2a42c54ae0",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "一人做动画片最劝退的从来不是没想法，而是把脑海中的想法具象化地展现为视觉上的内容。 海外创作者 DeRonin_ 直接搭了一套自动化 AI 动画工厂。以前做一条 4 分钟、120 多个镜头的打斗短片，",
+      "url": "https://x.com/wangdefou/status/2138954639655551038",
+      "published_at": "2027-01-01T11:05:00Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI动画工厂提高动画制作效率",
+      "reply_hook": "可补充AI动画工厂在不同硬件配置下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "952827d7df71",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "很多人看 Groq 免费 API 额度（每天 100 次请求）觉得太鸡肋，拿去跟顶流闭源模型硬刚肯定没戏。 但如果你换个思路，不把它当主模型，而是当成本地工作流的“免费极速外挂”，能玩出不少邪修用法👇",
+      "url": "https://x.com/wangdefou/status/2138949856911639005",
+      "published_at": "2027-01-01T10:46:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Groq免费API额度可用作工作流外挂",
+      "reply_hook": "可补充Groq与闭源模型在特定任务上的准确率和延迟对比",
+      "score": 80
+    },
+    {
+      "id": "da6c85b9ee0b",
+      "source": "x",
+      "author": "@RisingSayak",
+      "title": "Woke up in the new year and chose ~violence~ a new release 💥 Releasing Inkling-2-Mini-shader-adapter",
+      "url": "https://x.com/RisingSayak/status/2138946011263652113",
+      "published_at": "2027-01-01T10:30:43Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Inkling-2-Mini-shader-adapter 通过 RL 生成渲染",
+      "reply_hook": "可补充 Inkling-2-Mini-shader-adapter 在不同视频复杂度下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "ce4f00bef761",
+      "source": "x",
+      "author": "@airjyz",
+      "title": "每日硬核技术论文拆解，今天拆解的论文是《Semi-Privileged Critics for Real-World RL》 作者与发布时间：Himanshu Gaurav Singh、Fazal M",
+      "url": "https://x.com/airjyz/status/2138945633008365884",
+      "published_at": "2027-01-01T10:29:13Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "拆解《Semi-Privileged Critics for Real-Worl",
+      "reply_hook": "可补充实测Semi-Privileged Critics在不同RL场景下的性能对比",
+      "score": 80
     },
     {
       "id": "e0f906740cde",
@@ -105,6 +315,21 @@
       ],
       "summary": "FounderOS 2.0：开源的AI辅助商业指挥中心",
       "reply_hook": "可补充FounderOS在不同硬件配置下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "08e75ffb3450",
+      "source": "x",
+      "author": "@wuyi_ai",
+      "title": "兄弟们，建议收藏，但不建议转发到公司群……🤫 用好了是下班神器，被老板发现了就是加班神器。 一口气整理了 GitHub 上 9 大领域、95 个宝藏 AI 项目！！！ 写文章、做 PPT、剪视频、搞设",
+      "url": "https://x.com/wuyi_ai/status/2138936267085869499",
+      "published_at": "2027-01-01T09:52:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "GitHub 上 95 个宝藏 AI 项目",
+      "reply_hook": "可补充这些 AI 项目在实际工作中的应用场景和效率提升实例",
       "score": 80
     },
     {
@@ -543,6 +768,21 @@
       "score": 80
     },
     {
+      "id": "7bcf72120dec",
+      "source": "x",
+      "author": "@loveCDaily",
+      "title": "VLA、WAM、RUA、HL 还没吵明白，亚马逊又带着 ROMA 杀进来了。😂 最近翻了一下 Amazon FAR 团队发布的 Ora，感觉这条技术路线还真值得关注。 一个基于 Qwen3.5-9B ",
+      "url": "https://x.com/loveCDaily/status/2138819077556899944",
+      "published_at": "2027-01-01T02:06:20Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "亚马逊发布Ora具身模型",
+      "reply_hook": "可补充Ora在低配环境下的性能实测",
+      "score": 80
+    },
+    {
       "id": "46ef7cd5c133",
       "source": "rss",
       "author": "swyx .ai",
@@ -558,93 +798,19 @@
       "score": 80
     },
     {
-      "id": "eb72d83d2f24",
-      "source": "hn",
-      "author": "off-by-some",
-      "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
-      "url": "https://news.ycombinator.com/item?id=51141609",
-      "published_at": "2027-01-01T01:48:44Z",
+      "id": "8db2c68ba3f4",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "Grok 5 横空出世！！ 计划有变， 准备夺冠🏆 https://t.co/4gqmr6SZRK",
+      "url": "https://x.com/Jerry8erur/status/2138966513277341940",
+      "published_at": "2027-01-01T11:52:11Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "VectorRabbit实现浏览器内栅格图转SVG",
-      "reply_hook": "可补充VectorRabbit在不同图像复杂度下的转换准确率实测",
-      "score": 80
-    },
-    {
-      "id": "7c89a9b28ab5",
-      "source": "hn",
-      "author": "AnotherGoodName",
-      "title": "Show HN: Creating lean proofs for more minor theories with public agents",
-      "url": "https://news.ycombinator.com/item?id=51141439",
-      "published_at": "2027-01-01T01:32:26Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "创建精简证明用于小理论",
-      "reply_hook": "可补充不同证明算法在大规模数据集上的性能对比",
-      "score": 80
-    },
-    {
-      "id": "148a50ec16e5",
-      "source": "hn",
-      "author": "gmays",
-      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-      "url": "https://news.ycombinator.com/item?id=51141363",
-      "published_at": "2027-01-01T01:24:45Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "vLLM-Router 中的 Agent-Aware 调度",
-      "reply_hook": "可补充 vLLM-Router 在大规模并发请求下的性能实测",
-      "score": 80
-    },
-    {
-      "id": "89d21443e7e2",
-      "source": "hn",
-      "author": "illegalbyte2",
-      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-      "url": "https://news.ycombinator.com/item?id=51141341",
-      "published_at": "2027-01-01T01:22:38Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Open Game Master 自建 D&D 服务器带 AI 游戏主持",
-      "reply_hook": "可补充 AI 主持在复杂场景下的决策延迟与玩家体验对比",
-      "score": 80
-    },
-    {
-      "id": "fa35ced1d3e0",
-      "source": "hn",
-      "author": "HotGarbage",
-      "title": "AI isn't out of control. Its CEOs are",
-      "url": "https://news.ycombinator.com/item?id=51141318",
-      "published_at": "2027-01-01T01:20:18Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "AI发展失控的责任在CEO",
-      "reply_hook": "可补充CEO决策对AI安全的实测影响",
-      "score": 80
-    },
-    {
-      "id": "dd407b706275",
-      "source": "hn",
-      "author": "stephenwil",
-      "title": "Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser",
-      "url": "https://news.ycombinator.com/item?id=51141279",
-      "published_at": "2027-01-01T01:17:38Z",
-      "tags": [
-        "开源项目",
-        "独立开发"
-      ],
-      "summary": "Voxel Viewer浏览器中查看3D打印和G-code",
-      "reply_hook": "可补充不同浏览器环境下的性能对比",
-      "score": 80
+      "summary": "Grok 5横空出世",
+      "reply_hook": "可补充Grok 5性能与现有AI工具的对比实测",
+      "score": 60
     },
     {
       "id": "ea10602b0163",
@@ -747,18 +913,88 @@
       "score": 60
     },
     {
-      "id": "c530fce9a48a",
-      "source": "rss",
-      "author": "Simon Willison's Weblog",
-      "title": "Quoting Ben Collins",
-      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-      "published_at": "2027-01-01T01:39:12Z",
+      "id": "b75fd96cc58b",
+      "source": "x",
+      "author": "@abskoop",
+      "title": "Apple官网购买礼品卡的唯一缺点就是 慢 不是即时的 https://t.co/nIKYLKh17c",
+      "url": "https://x.com/abskoop/status/2138964406264631437",
+      "published_at": "2027-01-01T11:43:49Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Apple官网礼品卡购买慢",
+      "reply_hook": "可补充礼品卡购买延迟与其他平台对比",
+      "score": 20
+    },
+    {
+      "id": "bda78a3ff3f0",
+      "source": "x",
+      "author": "@gefei55",
+      "title": "来着尼日利亚朋友的新年祝福🧨 https://t.co/eia6MGHD6S",
+      "url": "https://x.com/gefei55/status/2138963981813612938",
+      "published_at": "2027-01-01T11:42:07Z",
       "tags": [
         "独立开发"
       ],
-      "summary": "Simon Willison 讨论新年愿望",
-      "reply_hook": "可补充实测对不同创作者的反馈率",
-      "score": 60
+      "summary": "尼日利亚朋友的新年祝福",
+      "reply_hook": "可补充跨文化交流在社交媒体上的实例分析",
+      "score": 20
+    },
+    {
+      "id": "6fd0741b444b",
+      "source": "x",
+      "author": "@wjianbo",
+      "title": "我肯定是所有全马完赛选手中跑量最少的 https://t.co/lm6o4UIdMu",
+      "url": "https://x.com/wjianbo/status/2138953391829356739",
+      "published_at": "2027-01-01T11:00:03Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "全马完赛选手跑量最少",
+      "reply_hook": "可补充不同跑量对完赛成绩的影响实测",
+      "score": 20
+    },
+    {
+      "id": "249e559107cd",
+      "source": "hn",
+      "author": "anchit555",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://news.ycombinator.com/item?id=51145206",
+      "published_at": "2027-01-01T10:46:35Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "Plan 12个月日历",
+      "reply_hook": "可补充不同屏幕尺寸下的显示效果实测",
+      "score": 20
+    },
+    {
+      "id": "9283cfa352c4",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "这不是吊打所有30一个月的机场吗✈️ 1000➕的IP随便抽！！ 真有100%纯净家宽，就看你运气怎么样了🤔🤔🤔 最重要的是一句话就可以让muse去抽 大全免费🎉🎉 https://t.co/MKyK",
+      "url": "https://x.com/Jerry8erur/status/2138934971935178837",
+      "published_at": "2027-01-01T09:46:51Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "muse抽取IP",
+      "reply_hook": "可补充muse抽取IP在不同网络环境下的成功率实测",
+      "score": 20
+    },
+    {
+      "id": "92cb8856e3c6",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "这不是碾压所有30元以下一个月的机场吗？✈️ 而且觉得不喜欢可以直接换就完事了！！！ 免费的不香吗 https://t.co/NTyLybq9wQ",
+      "url": "https://x.com/Jerry8erur/status/2138931222370025849",
+      "published_at": "2027-01-01T09:31:57Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "机场服务免费",
+      "reply_hook": "可补充不同机场服务质量和延迟对比",
+      "score": 20
     },
     {
       "id": "7ede2e2a6375",
@@ -796,7 +1032,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-01T08:30:00Z",
-  "x_last_fetch_failed": true,
-  "x_last_error": "Apify actor returned 0 usable tweets"
+  "x_last_success_at": "2027-01-01T12:00:18Z",
+  "x_last_fetch_failed": false,
+  "x_last_error": ""
 }
