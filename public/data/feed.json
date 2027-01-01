@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T01:00:21Z",
-  "total": 20,
+  "updated_at": "2027-01-01T02:00:27Z",
+  "total": 25,
   "items": [
     {
       "id": "90f724a692a3",
@@ -16,6 +16,65 @@
       "summary": "River-1-Base：2.66T参数开源模型",
       "reply_hook": "可补充大模型在特定任务下的准确率与小模型对比",
       "score": 85
+    },
+    {
+      "id": "148a50ec16e5",
+      "source": "hn",
+      "author": "gmays",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://news.ycombinator.com/item?id=51141363",
+      "published_at": "2027-01-01T01:24:45Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "vLLM-Router 中的 Agent-Aware 调度",
+      "reply_hook": "可补充 vLLM-Router 在大规模并发请求下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "89d21443e7e2",
+      "source": "hn",
+      "author": "illegalbyte2",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "url": "https://news.ycombinator.com/item?id=51141341",
+      "published_at": "2027-01-01T01:22:38Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Open Game Master 自建 D&D 服务器带 AI 游戏主持",
+      "reply_hook": "可补充 AI 主持在复杂场景下的决策延迟与玩家体验对比",
+      "score": 80
+    },
+    {
+      "id": "fa35ced1d3e0",
+      "source": "hn",
+      "author": "HotGarbage",
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://news.ycombinator.com/item?id=51141318",
+      "published_at": "2027-01-01T01:20:18Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "AI发展失控的责任在CEO",
+      "reply_hook": "可补充CEO决策对AI安全的实测影响",
+      "score": 80
+    },
+    {
+      "id": "e6a76574fcc8",
+      "source": "hn",
+      "author": "theanonymousone",
+      "title": "Coding Agents Are State-of-the-Art Computer Vision Models",
+      "url": "https://news.ycombinator.com/item?id=51140863",
+      "published_at": "2027-01-01T00:36:57Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Coding Agents 是最先进的计算机视觉模型",
+      "reply_hook": "可补充 Coding Agents 在特定任务中的准确率与传统模型对比",
+      "score": 80
     },
     {
       "id": "89c956ab1bb3",
@@ -153,6 +212,21 @@
       "score": 80
     },
     {
+      "id": "1ca08ffd73c5",
+      "source": "hn",
+      "author": "BenHelfand",
+      "title": "AI prevents racism by erasing races",
+      "url": "https://news.ycombinator.com/item?id=51140384",
+      "published_at": "2026-12-31T23:46:35Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "AI工具防止种族歧视",
+      "reply_hook": "可补充不同模型在种族识别上的准确率与偏见对比",
+      "score": 80
+    },
+    {
       "id": "3c8da843a2a4",
       "source": "rss",
       "author": "Simon Willison's Weblog",
@@ -213,19 +287,18 @@
       "score": 80
     },
     {
-      "id": "4ec137916908",
-      "source": "hn",
-      "author": "ff00rr",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://news.ycombinator.com/item?id=51133672",
-      "published_at": "2026-12-31T15:01:25Z",
+      "id": "c530fce9a48a",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "published_at": "2027-01-01T01:39:12Z",
       "tags": [
-        "AI工具",
         "独立开发"
       ],
-      "summary": "ChatGPT Desktop 本地代码上传",
-      "reply_hook": "可补充本地代码上传在不同网络环境下的延迟实测",
-      "score": 80
+      "summary": "Simon Willison 讨论新年愿望",
+      "reply_hook": "可补充实测对不同创作者的反馈率",
+      "score": 60
     },
     {
       "id": "289ee55cfadf",
