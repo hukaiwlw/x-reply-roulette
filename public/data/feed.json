@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01T08:30:26Z",
-  "total": 59,
+  "updated_at": "2027-01-01T10:00:24Z",
+  "total": 61,
   "items": [
+    {
+      "id": "8b9c66e00bd0",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "published_at": "2027-01-01T10:00:14Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Render Anything Engine：AI生成视频、3D和游戏",
+      "reply_hook": "可补充不同GPU环境下的渲染速度和质量对比",
+      "score": 85
+    },
     {
       "id": "6eb7115aa2a5",
       "source": "arxiv",
@@ -31,6 +46,66 @@
       "summary": "大语言模型中推理过程与问题相关性研究",
       "reply_hook": "可补充不同规模模型在特定任务上的推理准确率与时间复杂度对比",
       "score": 85
+    },
+    {
+      "id": "e0f906740cde",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "published_at": "2027-01-01T10:00:14Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Maigret 开源项目收集用户名信息",
+      "reply_hook": "可补充 Maigret 在不同网络环境下的数据收集速度与准确率实测",
+      "score": 80
+    },
+    {
+      "id": "ab15f474a276",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "published_at": "2027-01-01T10:00:14Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Bytedance 开源长期 SuperAgent 框架 Deer-Flow",
+      "reply_hook": "可补充 Deer-Flow 在大规模任务中的性能和资源占用实测",
+      "score": 80
+    },
+    {
+      "id": "1a01afe6b15e",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "published_at": "2027-01-01T10:00:14Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Shannon：AI 网络安全测试工具",
+      "reply_hook": "可补充 Shannon 在不同编程语言项目中的漏洞检测准确率实测",
+      "score": 80
+    },
+    {
+      "id": "a3c4ce3df00d",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "Bennettxai/FounderOS",
+      "url": "https://github.com/Bennettxai/FounderOS",
+      "published_at": "2027-01-01T10:00:14Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "FounderOS 2.0：开源的AI辅助商业指挥中心",
+      "reply_hook": "可补充FounderOS在不同硬件配置下的性能对比实测",
+      "score": 80
     },
     {
       "id": "4fb164094e81",
@@ -707,51 +782,6 @@
       "score": 80
     },
     {
-      "id": "7e12399281ec",
-      "source": "rss",
-      "author": "Simon Willison's Weblog",
-      "title": "unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "published_at": "2026-12-31T23:47:39Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "unkernel 项目将 Linux 内核编译为 WebAssembly",
-      "reply_hook": "可补充 unkernel 与 v86 性能差异实测",
-      "score": 80
-    },
-    {
-      "id": "1ca08ffd73c5",
-      "source": "hn",
-      "author": "BenHelfand",
-      "title": "AI prevents racism by erasing races",
-      "url": "https://news.ycombinator.com/item?id=51140384",
-      "published_at": "2026-12-31T23:46:35Z",
-      "tags": [
-        "AI工具",
-        "行业争议"
-      ],
-      "summary": "AI工具防止种族歧视",
-      "reply_hook": "可补充不同模型在种族识别上的准确率与偏见对比",
-      "score": 80
-    },
-    {
-      "id": "3c8da843a2a4",
-      "source": "rss",
-      "author": "Simon Willison's Weblog",
-      "title": "Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "published_at": "2026-12-31T23:33:36Z",
-      "tags": [
-        "AI工具",
-        "科研算力"
-      ],
-      "summary": "SpaceX发布Grok 5模型",
-      "reply_hook": "可补充Grok 5与River-1-Base在特定任务上的性能对比",
-      "score": 80
-    },
-    {
       "id": "a9d5af60a9f3",
       "source": "x",
       "author": "@Jackywine",
@@ -823,6 +853,21 @@
       "score": 60
     },
     {
+      "id": "758f14e7b1b3",
+      "source": "hn",
+      "author": "frostbyte64",
+      "title": "Gemini Neon Nerfed",
+      "url": "https://news.ycombinator.com/item?id=51143400",
+      "published_at": "2027-01-01T05:53:23Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "Gemini Neon Nerfed",
+      "reply_hook": "可补充Gemini Neon性能削弱前后的对比实测",
+      "score": 60
+    },
+    {
       "id": "c530fce9a48a",
       "source": "rss",
       "author": "Simon Willison's Weblog",
@@ -834,20 +879,6 @@
       ],
       "summary": "Simon Willison 讨论新年愿望",
       "reply_hook": "可补充实测对不同创作者的反馈率",
-      "score": 60
-    },
-    {
-      "id": "289ee55cfadf",
-      "source": "hn",
-      "author": "george_max",
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "published_at": "2026-12-31T23:58:38Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "Anthropic 近期争议决策",
-      "reply_hook": "可补充 Anthropic 决策对开源社区的影响实例",
       "score": 60
     },
     {
@@ -887,6 +918,6 @@
     }
   ],
   "x_last_success_at": "2027-01-01T08:30:00Z",
-  "x_last_fetch_failed": false,
-  "x_last_error": ""
+  "x_last_fetch_failed": true,
+  "x_last_error": "Apify actor returned 0 usable tweets"
 }
