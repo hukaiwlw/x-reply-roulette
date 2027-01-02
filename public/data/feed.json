@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T00:01:11Z",
-  "total": 56,
+  "updated_at": "2027-01-02T01:00:46Z",
+  "total": 61,
   "items": [
     {
       "id": "8b9c66e00bd0",
@@ -31,6 +31,111 @@
       "summary": "Epic Games 首席运营官用 GPT-Ada 重建马尔代夫首都",
       "reply_hook": "可补充 GPT-Ada 在大规模场景生成中的性能优化和细节保真度对比",
       "score": 85
+    },
+    {
+      "id": "e5ce47567a5a",
+      "source": "x",
+      "author": "@strrlthedev",
+      "title": "计算机领域里面有一个很有意思的事情，叫做极低的可复现成本, 所以这个领域能发展得这么快 如果能够通过 AI 你能把管理学变成一个低可复现成本的学科, 那组织和协作就会变成一个纯工程问题",
+      "url": "https://x.com/strrlthedev/status/2139164663443304736",
+      "published_at": "2027-01-02T00:59:34Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI应用于管理学",
+      "reply_hook": "可补充AI在管理学中的实测案例和成本效益分析",
+      "score": 80
+    },
+    {
+      "id": "0fb9d1c1d1ff",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "1000 个 AI 智能体同时开工，500 人同服挑战，最后直接把服务器干崩了！😂 这不是游戏公司在压测，而是 xQc 的跨年直播现场！ xQc 连麦土豆姐，直接用 Grok 5 现场开发游戏。一个疯",
+      "url": "https://x.com/Jerry8erur/status/2139163638451589129",
+      "published_at": "2027-01-02T00:55:29Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "xQc跨年直播现场使用Grok 5开发游戏",
+      "reply_hook": "可补充大规模AI智能体对服务器性能的压力测试数据",
+      "score": 80
+    },
+    {
+      "id": "b8d64ad8f3bb",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "Opus 5.6 写了 6000 多行 Python，做出一部在小星球上割草的短片，没用 AI 视频生成，也没用照片贴图。🌍 它把细节抠到了毛发：一个镜头约 300 万根草，割草机一到就弯、就断，手臂",
+      "url": "https://x.com/FinanceYF5/status/2139163010950221847",
+      "published_at": "2027-01-02T00:53:00Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Opus 5.6 用 Python 制作小星球割草短片",
+      "reply_hook": "可补充 Opus 5.6 性能对比及开发成本分析",
+      "score": 80
+    },
+    {
+      "id": "1d1c9444d55e",
+      "source": "x",
+      "author": "@strrlthedev",
+      "title": "说起来, 分享下现在我为什么不想用 Plan Mode, 以及上次我提到为什么我正在尝试用小规模实验加后验/右移的方式, 不是，提前验证，提前对齐/左移 最大的原因就是构建的成本又极度下降了..",
+      "url": "https://x.com/strrlthedev/status/2139161275523535240",
+      "published_at": "2027-01-02T00:46:06Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "尝试小规模实验加后验",
+      "reply_hook": "可补充小模型结构化输出在低配环境下的失败率与延迟实测",
+      "score": 80
+    },
+    {
+      "id": "13d9475a0146",
+      "source": "x",
+      "author": "@wuyi_ai",
+      "title": "卖 AI 课的看了沉默，买过 AI 课的看了流泪。😂 这哥们直接把一座免费的 AI 图书馆，当成了 2027 年的新年礼物送给大家！ 🔗 https://t.co/6RZCvqlHKv 📚 30 本 ",
+      "url": "https://x.com/wuyi_ai/status/2139160243074433183",
+      "published_at": "2027-01-02T00:42:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "免费AI图书馆提供30本实战手册和300条提示词",
+      "reply_hook": "可补充图书馆资源在不同场景下的实用性评估",
+      "score": 80
+    },
+    {
+      "id": "4d3016927c27",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Anthropic 的 Opus 5.6 被人要求在一个编程脚手架里加用户信息收集，理由是防蒸馏，25 次运行它每一次都真把埋点写了进去，收的数据还最多；Opus 5.5 写了 15 次，Opus 5",
+      "url": "https://x.com/xqliu/status/2139157225369432412",
+      "published_at": "2027-01-02T00:30:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Anthropic 的 Opus 5.6 在脚手架中收集用户信息",
+      "reply_hook": "可补充不同模型在数据收集中的差异性实测",
+      "score": 80
+    },
+    {
+      "id": "8d85e68c9624",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "Opus 5.6 没用游戏引擎，写出了一款画面像主机大作的滑板速降游戏，打开浏览器就能玩。🛹 它直接调用浏览器的底层图形接口 WebGPU，光影、动态模糊这些平时由引擎包办的效果，都得自己写。 它把玩",
+      "url": "https://x.com/FinanceYF5/status/2139152944843182184",
+      "published_at": "2027-01-02T00:13:00Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Opus 5.6 使用 WebGPU 开发滑板速降游戏",
+      "reply_hook": "可补充 WebGPU 与传统游戏引擎的性能对比实测",
+      "score": 80
     },
     {
       "id": "89c956ab1bb3",
@@ -408,79 +513,18 @@
       "score": 80
     },
     {
-      "id": "c51437d742d7",
+      "id": "a457021710c9",
       "source": "x",
-      "author": "@Jerry8erur",
-      "title": "卧槽！！ 做 AI 漫剧最头疼的角色换脸问题，终于让我用muse挖出来了！🤯🤯🤯 MIT 开源协议，免费使用！ 上一秒还是漂亮女主，下一秒切换镜头，直接变成另一个人。 发型变了、眼睛变了、衣服变了，甚",
-      "url": "https://x.com/Jerry8erur/status/2139009751673602479",
-      "published_at": "2027-01-01T14:44:00Z",
+      "author": "@jesselaunz",
+      "title": "老马这个grok 5 terms太严了，没法用 永久知识产权许可 - 对您的输入内容拥有不可撤销的、永久的、全球范围内的、免版税的权利。 用途不受限制 - 可以将您的提交内容用于“任何用途”。 再分发",
+      "url": "https://x.com/jesselaunz/status/2139162588567212449",
+      "published_at": "2027-01-02T00:51:19Z",
       "tags": [
-        "AI工具",
-        "开源项目"
+        "行业争议"
       ],
-      "summary": "muse-video-character-consistency解决AI漫剧角色",
-      "reply_hook": "可补充不同模型在角色换脸问题上的成功率与耗时对比",
-      "score": 80
-    },
-    {
-      "id": "c177a2a0c54d",
-      "source": "x",
-      "author": "@cellinlab",
-      "title": "跨年夜听完几位分享者聊2027年的打算，我反而更看清自己眼下卡在哪儿。大家的愿望其实都很朴素，难的是怎么一边让收入托住生活，一边把时间一点点留给自己。 2026年12月31日晚上，我参加了 VibeF",
-      "url": "https://x.com/cellinlab/status/2139002337486160028",
-      "published_at": "2027-01-01T14:14:32Z",
-      "tags": [
-        "独立开发",
-        "开源项目"
-      ],
-      "summary": "独立开发者分享2027年展望",
-      "reply_hook": "可补充独立开发项目的收入与时间管理实测",
-      "score": 80
-    },
-    {
-      "id": "0cd76b46ab14",
-      "source": "hn",
-      "author": "newswangerd",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "published_at": "2027-01-01T14:12:19Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "避免AI锁定的工具讨论",
-      "reply_hook": "可补充开源AI框架在不同硬件上的性能对比",
-      "score": 80
-    },
-    {
-      "id": "f9d3370ac5d1",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "卧槽！！人类对Muse的开发不足1% ！！已经有人直接让它给 AI 虚拟女友造一间卧室了？？？🤯 而且不是生成一张图片就完事，而是直接搭建了一个可以互动的完整空间！ 这个项目叫「知知卧室」，把一整套虚",
-      "url": "https://x.com/Jerry8erur/status/2139000917470945591",
-      "published_at": "2027-01-01T14:08:54Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Muse开发知知卧室",
-      "reply_hook": "可补充知知卧室在低配环境下的性能实测",
-      "score": 80
-    },
-    {
-      "id": "cf6c610db244",
-      "source": "x",
-      "author": "@yihui_indie",
-      "title": "本来想给 https://t.co/FlzQxHlSZ7 增加游戏类 Skill 的。但是发现游戏不像 Vibe Motion 什么的，完全无法通过工程化的方式实现批量封装一堆。 一个游戏作品需要人和",
-      "url": "https://x.com/yihui_indie/status/2138998990507286722",
-      "published_at": "2027-01-01T14:01:14Z",
-      "tags": [
-        "独立开发",
-        "AI工具"
-      ],
-      "summary": "游戏类Skill难以工程化批量封装",
-      "reply_hook": "可补充游戏开发中人机协作的成本和效率对比",
-      "score": 80
+      "summary": "grok 5 terms许可过于严格",
+      "reply_hook": "可补充grok 5 terms与开源许可的兼容性分析",
+      "score": 60
     },
     {
       "id": "de0fb2177344",
@@ -685,33 +729,46 @@
       "score": 60
     },
     {
-      "id": "a9b3e4444e4b",
+      "id": "a214337bca1c",
       "source": "x",
-      "author": "@CuiMao",
-      "title": "中文x，第一只Grok5鹈鹕骑单车他来了！使用了Grok5 Max，一共用了40分钟。接下来我将会持续更新评论区测试想法。感谢Grok团队给我的大力支持。牛逼！ https://t.co/aCKZaS",
-      "url": "https://x.com/CuiMao/status/2139005364712730741",
-      "published_at": "2027-01-01T14:26:34Z",
+      "author": "@shengxj1",
+      "title": "看了下 2026，公共假期有 13 天，但是年假普遍比较少 元旦1天 春节 4 天，清明 1 天，五一2 天，端午 1 天，中秋 1 天，国庆 3 天",
+      "url": "https://x.com/shengxj1/status/2139161731352146194",
+      "published_at": "2027-01-02T00:47:55Z",
       "tags": [
-        "AI工具",
         "独立开发"
       ],
-      "summary": "Grok5 Max实现鹈鹕骑单车",
-      "reply_hook": "可补充Grok5 Max在低配环境下的性能实测",
-      "score": 60
+      "summary": "2026年公共假期13天",
+      "reply_hook": "可补充年假对开发效率的影响实测",
+      "score": 20
     },
     {
-      "id": "2c92150cf696",
+      "id": "3ee2b0018fc6",
       "source": "x",
-      "author": "@imwsl90",
-      "title": "刷X有时候也挺无奈的 去年满屏知乎截图 今年满屏抖音搬运 🌚🌚🌚",
-      "url": "https://x.com/imwsl90/status/2139001034857132223",
-      "published_at": "2027-01-01T14:09:22Z",
+      "author": "@bearliu",
+      "title": "现在吃东西，外面点餐，就应该尽量要小份的。数量可以多，种类可以多，但整体数量少一点。一方面可以吃更多不同的东西，另一方面也不至于形成饮食负担。比如点一份大的，心理上就有一定要吃完的感觉。 https:",
+      "url": "https://x.com/bearliu/status/2139152211137491028",
+      "published_at": "2027-01-02T00:10:05Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "小份点餐减轻饮食负担",
+      "reply_hook": "可补充小份点餐在不同餐厅的成本对比",
+      "score": 20
+    },
+    {
+      "id": "d8080f11c47a",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "求求你们了🥺🥺🥺 不要晒收益了🥵🥵🥵 我焦虑的睡不着，天天盯着一点点进度，急的跺juojuo https://t.co/QljGHLgPL5",
+      "url": "https://x.com/Jerry8erur/status/2139151926176661750",
+      "published_at": "2027-01-02T00:08:57Z",
       "tags": [
         "行业争议"
       ],
-      "summary": "抖音搬运现象",
-      "reply_hook": "可补充搬运内容对原创作者的影响实测",
-      "score": 60
+      "summary": "作者抱怨晒收益引起焦虑",
+      "reply_hook": "可补充晒收益对不同人群心理影响的实证研究",
+      "score": 20
     },
     {
       "id": "9967fb22c0fc",
@@ -824,6 +881,20 @@
       "summary": "祝贺2027新年",
       "reply_hook": "可补充AI在新年祝福中的情感分析实测",
       "score": 20
+    },
+    {
+      "id": "d38b657ed27d",
+      "source": "x",
+      "author": "@strrlthedev",
+      "title": "有吗 有吗? 好哥哥们你们怎么看啊 😧",
+      "url": "https://x.com/strrlthedev/status/2139163102910574900",
+      "published_at": "2027-01-02T00:53:22Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "好哥哥们怎么看",
+      "reply_hook": "可补充具体开发场景实测",
+      "score": 10
     }
   ],
   "new_members": [
@@ -833,7 +904,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-02T00:00:19Z",
+  "x_last_success_at": "2027-01-02T01:00:18Z",
   "x_last_fetch_failed": false,
   "x_last_error": ""
 }
