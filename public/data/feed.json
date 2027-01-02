@@ -1,51 +1,186 @@
 {
-  "updated_at": "2027-01-01T23:01:30Z",
-  "total": 57,
+  "updated_at": "2027-01-02T00:01:11Z",
+  "total": 56,
   "items": [
     {
-      "id": "fd7000602dea",
-      "source": "hn",
-      "author": "mattgodbolt",
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "url": "https://news.ycombinator.com/item?id=51146566",
-      "published_at": "2027-01-01T13:29:19Z",
+      "id": "8b9c66e00bd0",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "published_at": "2027-01-02T00:00:19Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "OoOpsie：乱序流水线模拟器",
-      "reply_hook": "可补充OoOpsie在不同硬件环境下的模拟延迟对比",
+      "summary": "Render Anything Engine：AI生成视频和3D内容",
+      "reply_hook": "可补充不同GPU环境下Render Anything Engine的性能对比",
       "score": 85
     },
     {
-      "id": "a4b09ac8ea2b",
-      "source": "hn",
-      "author": "DGAP",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "published_at": "2027-01-01T13:04:49Z",
+      "id": "6702c2d86af2",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "24 MB，装下一座城。Epic Games 首席运营官 Daniel Vogel 用 GPT-Ada，重建了马尔代夫首都马累和周边小岛。🏝️ 11198 栋建筑、88 万个物件，除了人物全是代码，加",
+      "url": "https://x.com/FinanceYF5/status/2139140110209925630",
+      "published_at": "2027-01-01T23:22:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Epic Games 首席运营官用 GPT-Ada 重建马尔代夫首都",
+      "reply_hook": "可补充 GPT-Ada 在大规模场景生成中的性能优化和细节保真度对比",
+      "score": 85
+    },
+    {
+      "id": "89c956ab1bb3",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "published_at": "2027-01-02T00:00:19Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agent Sprite Forge 生成 2D 游戏艺术",
+      "reply_hook": "可补充不同风格转换的视觉效果对比实测",
+      "score": 80
+    },
+    {
+      "id": "86cd17b5526e",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "published_at": "2027-01-02T00:00:19Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "MinerU 将复杂文档转换为 LLM 可读取的 markdown/JSON",
+      "reply_hook": "可补充 MinerU 在不同文档格式下的解析准确率实测",
+      "score": 80
+    },
+    {
+      "id": "e0f906740cde",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "published_at": "2027-01-02T00:00:19Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Maigret 开源项目收集用户名信息",
+      "reply_hook": "可补充 Maigret 在不同网络环境下的信息收集速度实测",
+      "score": 80
+    },
+    {
+      "id": "ab15f474a276",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "published_at": "2027-01-02T00:00:19Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "开源长期超级智能体框架Deer-Flow",
+      "reply_hook": "可补充Deer-Flow在大规模任务中的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "1a01afe6b15e",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "published_at": "2027-01-02T00:00:19Z",
       "tags": [
         "AI工具",
         "独立开发"
       ],
-      "summary": "开发者讨论AI取代开发者的职业转变",
-      "reply_hook": "可补充不同编程语言的AI自动化程度与开发效率对比",
-      "score": 85
+      "summary": "Shannon：AI 网页应用安全测试工具",
+      "reply_hook": "可补充 Shannon 在不同编程语言项目中的漏洞检测准确率实测",
+      "score": 80
     },
     {
-      "id": "192ca55e248f",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "卧槽！！老马这是直接打响了2027第一炮🎉🎉 刚看完 Grok 5 的综合跑分，本以为已经够猛了，结果再一看 API 定价，直接傻眼！ 同样是 100 万输出 Token，Grok 5 只要 3 美元",
-      "url": "https://x.com/Jerry8erur/status/2138984067131421135",
-      "published_at": "2027-01-01T13:01:56Z",
+      "id": "2c7b3111701b",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "published_at": "2027-01-02T00:00:19Z",
       "tags": [
         "AI工具",
         "开源项目"
       ],
-      "summary": "Grok 5 API 定价仅 3 美元",
-      "reply_hook": "可补充 Grok 5 在低配环境下的性能实测",
-      "score": 85
+      "summary": "Firecrawl知识基础设施",
+      "reply_hook": "可补充Firecrawl在不同网络环境下的连接延迟实测",
+      "score": 80
+    },
+    {
+      "id": "a3c4ce3df00d",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "Bennettxai/FounderOS",
+      "url": "https://github.com/Bennettxai/FounderOS",
+      "published_at": "2027-01-02T00:00:19Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "FounderOS 2.0：开源的单人运营商务指挥中心",
+      "reply_hook": "可补充FounderOS在不同硬件配置下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "768537c64477",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Anthropic 承认，从 2024 年 6 月到 2026 年 12 月，Claude 网页版和桌面版的聊天标题、项目名、artifact 标题都被发给了 Sift，一家做反欺诈和假账号检测的风控",
+      "url": "https://x.com/xqliu/status/2139149675307667665",
+      "published_at": "2027-01-02T00:00:00Z",
+      "tags": [
+        "行业争议",
+        "AI工具"
+      ],
+      "summary": "Anthropic 承认 Claude 数据被发送给 Sift",
+      "reply_hook": "可补充 Claude 用户数据泄露的潜在风险与隐私保护措施",
+      "score": 80
+    },
+    {
+      "id": "b0512ce1f4b0",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "Opus 5.6 被要求解释\"奇点\"，它写代码做出了一部 5 分钟的动画短片。🤯 它很会把抽象概念讲成大白话：奇点，就是下一步轮到比所有人都聪明的东西来走。它还设计了猜词互动，带观众一步步走到这个答案",
+      "url": "https://x.com/FinanceYF5/status/2139145898257244596",
+      "published_at": "2027-01-01T23:45:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Opus 5.6 用动画解释奇点",
+      "reply_hook": "可补充 Opus 5.6 在不同抽象概念下的表现和效率对比",
+      "score": 80
+    },
+    {
+      "id": "7b0330352fb9",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "Grok 5 用几个小时就做完了整个游戏。 还是在直播中完成的。 没有用任何游戏引擎，直接在浏览器里运行， 我无语了 🤯 依稀记得GPT6.3 Astra出来的时候，已经震惊瘫坐 Grok直接亮瞎了我",
+      "url": "https://x.com/Jerry8erur/status/2139145708930207861",
+      "published_at": "2027-01-01T23:44:15Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Grok 5 几小时内完成游戏开发",
+      "reply_hook": "可补充不同AI模型在游戏开发中的性能对比",
+      "score": 80
     },
     {
       "id": "6f4c799c0cac",
@@ -348,49 +483,18 @@
       "score": 80
     },
     {
-      "id": "2e2108b581a7",
+      "id": "de0fb2177344",
       "source": "x",
-      "author": "@HiTw93",
-      "title": "随便聊聊 AI 给工程师学习带来的影响 偶然翻到了十二年前读大学的时候，某一个学期的借书记录，当时非常喜欢泡图书馆，看各种有意思的书籍，把各种代码案例一个一个字母手誊到我那台老戴尔 Windows 机",
-      "url": "https://x.com/HiTw93/status/2138993489451090418",
-      "published_at": "2027-01-01T13:39:23Z",
+      "author": "@ai",
+      "title": "Alpha school parents have anti-vaxxer like energy. Constantly evangelizing.",
+      "url": "https://x.com/ai/status/2139148710865142001",
+      "published_at": "2027-01-01T23:56:10Z",
       "tags": [
-        "AI工具",
-        "独立开发"
+        "行业争议"
       ],
-      "summary": "AI对工程师学习的影响",
-      "reply_hook": "可补充AI自动编程在不同编程语言下的准确率实测",
-      "score": 80
-    },
-    {
-      "id": "4ad306d05a73",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "卧槽！！能把仍子开源到这种境界！！🤯 大小、形状、紧致程度随意调节，线上版： https://t.co/s7igoqKb66 还可以给你的 Muse 接上这个 3D 物理模拟引擎，直接解锁真人角色动态",
-      "url": "https://x.com/Jerry8erur/status/2138990396029972909",
-      "published_at": "2027-01-01T13:27:05Z",
-      "tags": [
-        "开源项目",
-        "AI工具"
-      ],
-      "summary": "开源3D物理模拟引擎",
-      "reply_hook": "可补充不同硬件环境下模拟性能对比",
-      "score": 80
-    },
-    {
-      "id": "8ab07610e4c8",
-      "source": "x",
-      "author": "@vikingmute",
-      "title": "我想知道 为什么很多人已经有 AI 这么强大的工具 还是会愿意私下加各种群花钱去学习所谓的独家秘笈？什么高级的知识可以隐藏那么深一直变成传说中的“武林秘籍”？ 我觉得现在是学习最好的时代 用 AI 可",
-      "url": "https://x.com/vikingmute/status/2138990137375949046",
-      "published_at": "2027-01-01T13:26:03Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "AI工具学习与传统秘笈",
-      "reply_hook": "可补充AI辅助学习在特定领域的实测效果与传统方法的对比",
-      "score": 80
+      "summary": "Alpha 学校家长具有反疫苗接种者般的能量",
+      "reply_hook": "可补充对比其他学校家长群体的疫苗接种态度差异",
+      "score": 60
     },
     {
       "id": "1f66ccd68744",
@@ -610,78 +714,32 @@
       "score": 60
     },
     {
-      "id": "6cd9af2a6b7d",
+      "id": "9967fb22c0fc",
       "source": "x",
-      "author": "@kevinzhow",
-      "title": "有趣的内容依旧屈指可数 这个行业才刚刚开始",
-      "url": "https://x.com/kevinzhow/status/2138991792511201423",
-      "published_at": "2027-01-01T13:32:38Z",
+      "author": "@bearliu",
+      "title": "真正让我们震惊的东西，不会把“震惊”两个字写在标题里。",
+      "url": "https://x.com/bearliu/status/2139147160276914183",
+      "published_at": "2027-01-01T23:50:01Z",
       "tags": [
         "行业争议"
       ],
-      "summary": "AI内容行业发展初期",
-      "reply_hook": "可补充成功案例与失败经验的对比分析",
-      "score": 60
+      "summary": "震惊的东西不会写在标题里",
+      "reply_hook": "可补充标题设计对阅读量的影响实测",
+      "score": 20
     },
     {
-      "id": "5ac29a0c096a",
+      "id": "9e3ff57067e0",
       "source": "x",
-      "author": "@SaitoWu",
-      "title": "Better Rewards now works with @WaffoPancake 🥞 Paste your Merchant ID and key, and partners earn on e",
-      "url": "https://x.com/SaitoWu/status/2138990373775298910",
-      "published_at": "2027-01-01T13:27:00Z",
+      "author": "@dotey",
+      "title": "Antigravity 刚重置了，虽然和我的重置时间几乎重合，但是还是感谢🙏 接下来看 Tibo 的了 😄",
+      "url": "https://x.com/dotey/status/2139141975789977705",
+      "published_at": "2027-01-01T23:29:25Z",
       "tags": [
-        "开源项目",
         "独立开发"
       ],
-      "summary": "Better Rewards 与 WaffoPancake 集成",
-      "reply_hook": "可补充开源代码在不同环境下的兼容性实测",
-      "score": 60
-    },
-    {
-      "id": "9b2a63a6990a",
-      "source": "x",
-      "author": "@AI_Jasonyu",
-      "title": "资产如果没有达到 A9 的朋友，尤其是在互联网圈混的，年入达到百万，甚至年收入达到千万的，我感觉都是一个比一个忙… 如果你没想过提前退休，那大概率现在每天的生活就是工作工作再工作，不是在 vibe c",
-      "url": "https://x.com/AI_Jasonyu/status/2138990003804119304",
-      "published_at": "2027-01-01T13:25:32Z",
-      "tags": [
-        "独立开发",
-        "AI工具"
-      ],
-      "summary": "互联网圈高收入人群忙碌生活",
-      "reply_hook": "可补充高收入人群在时间管理和工作生活平衡方面的实践经验",
-      "score": 60
-    },
-    {
-      "id": "c10c058ba7b3",
-      "source": "x",
-      "author": "@app_sail",
-      "title": "听说 Grok5 很牛逼，怎么能用上啊",
-      "url": "https://x.com/app_sail/status/2138985639463027154",
-      "published_at": "2027-01-01T13:08:11Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Grok5 使用方法",
-      "reply_hook": "可补充 Grok5 在不同硬件上的性能对比",
-      "score": 60
-    },
-    {
-      "id": "c22bcd6b8ec7",
-      "source": "x",
-      "author": "@9hills",
-      "title": "我的3D地图创建 Skill，现在成了我记录第三方库的索引列表了。 https://t.co/8w8CYmNQdV https://t.co/H0O3zusJxq",
-      "url": "https://x.com/9hills/status/2138985213124563352",
-      "published_at": "2027-01-01T13:06:29Z",
-      "tags": [
-        "独立开发",
-        "开源项目"
-      ],
-      "summary": "3D地图创建Skill变成第三方库索引",
-      "reply_hook": "可补充不同库在3D渲染上的性能差异实测",
-      "score": 60
+      "summary": "Antigravity 重置",
+      "reply_hook": "可补充重置后功能变化实测",
+      "score": 20
     },
     {
       "id": "b35b091a957a",
@@ -766,76 +824,6 @@
       "summary": "祝贺2027新年",
       "reply_hook": "可补充AI在新年祝福中的情感分析实测",
       "score": 20
-    },
-    {
-      "id": "d2b3f60d0824",
-      "source": "x",
-      "author": "@wangdefou",
-      "title": "猫老师年底放大招啦，赶紧好好学学怎么做爆款！",
-      "url": "https://x.com/wangdefou/status/2138998657471176854",
-      "published_at": "2027-01-01T13:59:55Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "猫老师教做爆款",
-      "reply_hook": "可补充爆款项目的技术难点和开发成本",
-      "score": 20
-    },
-    {
-      "id": "c9fd26a808ac",
-      "source": "x",
-      "author": "@wangdefou",
-      "title": "我铁柱哥还是实力太强了，27年肯定会站上更大的舞台",
-      "url": "https://x.com/wangdefou/status/2138996187596456420",
-      "published_at": "2027-01-01T13:50:06Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "铁柱哥实力强",
-      "reply_hook": "可补充铁柱哥实力数据对比",
-      "score": 20
-    },
-    {
-      "id": "3ca4e64becac",
-      "source": "x",
-      "author": "@cellinlab",
-      "title": "祝万推 2027 收入增长曲线是这样的 👉 https://t.co/rG9T2WMofO",
-      "url": "https://x.com/cellinlab/status/2138994566099570904",
-      "published_at": "2027-01-01T13:43:39Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "祝万推2027收入增长曲线",
-      "reply_hook": "可补充收入增长曲线与实际业绩对比实测",
-      "score": 20
-    },
-    {
-      "id": "e84311fa5fe3",
-      "source": "x",
-      "author": "@luoleiorg",
-      "title": "来号称广东最大的二代激光 IMAX（只要前缀够多） ，龙华壹方天地 C 区 IMAX cinesky 看沙丘 3，三部终结，就这样拜拜吧。 https://t.co/FKVl2mo6Om",
-      "url": "https://x.com/luoleiorg/status/2138993000051278313",
-      "published_at": "2027-01-01T13:37:26Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "龙华壹方天地 C 区 IMAX cinesky 看沙丘 3",
-      "reply_hook": "可补充影院设备配置对画质的影响实测",
-      "score": 20
-    },
-    {
-      "id": "a2c4750ed0f4",
-      "source": "x",
-      "author": "@kevinzhow",
-      "title": "完了 看得我又想入手 VR 了",
-      "url": "https://x.com/kevinzhow/status/2138986368529260554",
-      "published_at": "2027-01-01T13:11:05Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "VR 设备引发购买欲",
-      "reply_hook": "可补充 VR 设备在低配环境下的性能实测",
-      "score": 20
     }
   ],
   "new_members": [
@@ -845,7 +833,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-01T23:00:24Z",
+  "x_last_success_at": "2027-01-02T00:00:19Z",
   "x_last_fetch_failed": false,
   "x_last_error": ""
 }
