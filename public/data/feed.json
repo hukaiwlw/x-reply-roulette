@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T06:01:35Z",
-  "total": 137,
+  "updated_at": "2027-01-02T08:01:15Z",
+  "total": 131,
   "items": [
     {
       "id": "449ec49bf2cf",
@@ -31,6 +31,51 @@
       "summary": "Assemblium 浏览器仅 896.9 KB",
       "reply_hook": "可补充小型浏览器在低配环境下的性能实测",
       "score": 90
+    },
+    {
+      "id": "2797a263ea38",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Agnes 3.1 Flash 是个 42B 参数、每个 token 只激活 4.4B 的稀疏 MoE，能看图像也能看视频，上下文 100 万 token 出头，模型卡小标题上 agentic cod",
+      "url": "https://x.com/xqliu/status/2139262919518900631",
+      "published_at": "2027-01-02T07:30:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Agnes 3.1 Flash 42B 参数稀疏 MoE 模型",
+      "reply_hook": "可补充 Agnes 3.1 Flash 在低配环境下的性能实测",
+      "score": 85
+    },
+    {
+      "id": "7ed6cc28dd30",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "一个不存在的人，被你的显卡在浏览器里当场画出来，脸上没有贴图，身上没做 3D 扫描，你可以一把拽住他的脸颊往外拉，朝他泼一杯水，打开吹风机，或者让屋里下雪。项目叫 nobody，EddizEge 做的",
+      "url": "https://x.com/xqliu/status/2139247823665480012",
+      "published_at": "2027-01-02T06:30:01Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "nobody 项目：AI 生成人脸",
+      "reply_hook": "可补充 nobody 在不同硬件配置下的性能对比",
+      "score": 85
+    },
+    {
+      "id": "52569d14d182",
+      "source": "x",
+      "author": "@ccllccllcl",
+      "title": "跑同一个安卓 App，官方模拟器吃 2,962 MB，5,400+ 星的 Tinydroid 静置只要 6 MB（运行均值 25 MB），免开虚拟机，拖 APK 就跑 🤯 更狠的是官网藏了 For A",
+      "url": "https://x.com/ccllccllcl/status/2139241200062472477",
+      "published_at": "2027-01-02T06:03:41Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Tinydroid 模拟器内存占用极低",
+      "reply_hook": "可补充 Tinydroid 在不同 App下的内存占用实测",
+      "score": 85
     },
     {
       "id": "06dca4a2c6e1",
@@ -181,6 +226,186 @@
       "summary": "Epic Games 首席运营官用 GPT-Ada 重建马尔代夫首都",
       "reply_hook": "可补充 GPT-Ada 在大规模场景生成中的性能优化和细节保真度对比",
       "score": 85
+    },
+    {
+      "id": "1fb256ce62b7",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "published_at": "2027-01-02T08:00:35Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Cursor 插件规范和官方插件",
+      "reply_hook": "可补充插件在不同开发环境下的兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "cff4856f78e7",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "published_at": "2027-01-02T08:00:34Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "MiniCPM-o 5.5 开源",
+      "reply_hook": "可补充 MiniCPM-o 在不同硬件环境下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "b01295803dfe",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "published_at": "2027-01-02T08:00:34Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Unsloth 桌面应用支持本地运行和训练 LLMs 和扩散模型",
+      "reply_hook": "可补充 Unsloth 在不同硬件配置下的性能和资源占用对比",
+      "score": 80
+    },
+    {
+      "id": "3e5eebb5cae4",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "published_at": "2027-01-02T08:00:34Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "huggingface开源语音转语音模型",
+      "reply_hook": "可补充低延迟语音转语音模型在不同硬件上的性能对比",
+      "score": 80
+    },
+    {
+      "id": "408f972ade55",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Hacker News 上发帖展示自己做的东西，估计是越来越没人捧场了，写这篇的人顺手把自己那个个人站也一起改了：原来那页不开 JavaScript 就看不到 posts 和 profile，现在帖子",
+      "url": "https://x.com/xqliu/status/2139270483983884553",
+      "published_at": "2027-01-02T08:00:03Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Hacker News 发帖展示个人项目",
+      "reply_hook": "可补充静态博客在搜索引擎排名中的优势实测",
+      "score": 80
+    },
+    {
+      "id": "9b6ea5d6bba3",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "刷抖音看到，上海还有上门 root 阿童木特斯拉刷 FSD14 的服务…我的 AMD 特斯拉是不是也可以自己搞？ https://t.co/449jgUjiQw",
+      "url": "https://x.com/tualatrix/status/2139263619259081210",
+      "published_at": "2027-01-02T07:32:47Z",
+      "tags": [
+        "独立开发",
+        "科研算力"
+      ],
+      "summary": "特斯拉 FSD14 刷机服务",
+      "reply_hook": "可补充不同硬件配置下 FSD14 刷机成功率与稳定性对比",
+      "score": 80
+    },
+    {
+      "id": "93d2eda4b55e",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "把网页动画导成视频这件事，现在的路子基本都是机器上装一个 Chrome，用 Puppeteer 一帧一帧截下来再拼成片子，bloodmotion 换了个做法，它自己写了一套 HTML 和 CSS 引擎",
+      "url": "https://x.com/xqliu/status/2139255371910820202",
+      "published_at": "2027-01-02T07:00:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "bloodmotion 将网页动画导成视频",
+      "reply_hook": "可补充 bloodmotion 与 Puppeteer 在渲染速度和资源占用上的对比",
+      "score": 80
+    },
+    {
+      "id": "944b25b5359b",
+      "source": "x",
+      "author": "@vikingmute",
+      "title": "看完了这个对各种技术大 V 都可以祛魅，DHH 团队开发环境和生产环境用了同一把密钥，直接上传到公开 repo 中，一个月前扫描器已经发现异常，直接加注释忽略，而且这个密钥权限极大，不限制 IP，不限",
+      "url": "https://x.com/vikingmute/status/2139253772237046135",
+      "published_at": "2027-01-02T06:53:39Z",
+      "tags": [
+        "独立开发",
+        "行业争议"
+      ],
+      "summary": "DHH团队密钥管理失误",
+      "reply_hook": "可补充类似密钥泄露事件在不同规模项目中的影响差异",
+      "score": 80
+    },
+    {
+      "id": "c30edc085344",
+      "source": "x",
+      "author": "@oran_ge",
+      "title": "现在测试模型的 bar 已经提高到做一个游戏世界了。。 但也确实很有说服力了。。",
+      "url": "https://x.com/oran_ge/status/2139248137642647874",
+      "published_at": "2027-01-02T06:31:15Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "测试模型做游戏世界",
+      "reply_hook": "可补充游戏世界生成的算力消耗与传统手动设计的对比",
+      "score": 80
+    },
+    {
+      "id": "d351b4fce5a1",
+      "source": "x",
+      "author": "@geekbb",
+      "title": "Anthropic 的神操作，我觉得百度都要甘拜下风了。 https://t.co/eF5yIMkncG",
+      "url": "https://x.com/geekbb/status/2139247602743009638",
+      "published_at": "2027-01-02T06:29:08Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Anthropic 的新技术",
+      "reply_hook": "可补充 Anthropic 与百度技术的性能对比",
+      "score": 80
+    },
+    {
+      "id": "756fdad0a9d1",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "不是 大佬！！ 墙内最底999起步的素材库就直接开源免费了🤯🤯🤯 在线素材库：https://t.co/iL9ntcxjcS 14022 张姿势、服装、人像素材全部免费开放， 这个素材库到底有多猛？ ",
+      "url": "https://x.com/Jerry8erur/status/2139246015202930778",
+      "published_at": "2027-01-02T06:22:49Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "在线素材库免费开放",
+      "reply_hook": "可补充在线素材库在低配环境下的加载速度实测",
+      "score": 80
+    },
+    {
+      "id": "c34140baf613",
+      "source": "x",
+      "author": "@9hills",
+      "title": "我的 gemini-dock 老是卡住，一怒之下试了下： 「对你的gemini 状态机从第一性原理出发，进行形式化验证。」 发现了四五个问题，修复了。也不知道管不管用。 https://t.co/AM",
+      "url": "https://x.com/9hills/status/2139241864712896743",
+      "published_at": "2027-01-02T06:06:20Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Gemini-dock 卡住，进行形式化验证修复",
+      "reply_hook": "可补充验证前后性能对比与卡住率实测",
+      "score": 80
     },
     {
       "id": "fc2b946f07e5",
@@ -1232,64 +1457,106 @@
       "score": 80
     },
     {
-      "id": "a8e6a0222ecb",
+      "id": "06e816ac0c9f",
       "source": "x",
-      "author": "@FinanceYF5",
-      "title": "这段日食短片，画面全靠代码做出来，用的是 OpenAI 的 GPT-Ada。🌒 最见功夫的是光。日食时，树叶间的缝隙像一个个小孔，会把缺了一块的太阳投到墙上。片子里的光斑从圆慢慢变弯，最后满墙都是小月",
-      "url": "https://x.com/FinanceYF5/status/2139116454335389984",
-      "published_at": "2027-01-01T21:48:00Z",
+      "author": "@yihui_indie",
+      "title": "我本来是去学营销的，结果看上了 Greg 的手绘动画 😂 他前阵子讲 Marketing Engineering 的那期视频，真心推荐大家看看！ 我花了一整天，把这种「边讲边画」的风格封装成了一个 S",
+      "url": "https://x.com/yihui_indie/status/2139268878957965507",
+      "published_at": "2027-01-02T07:53:41Z",
       "tags": [
-        "AI工具",
+        "独立开发",
         "开源项目"
       ],
-      "summary": "OpenAI GPT-Ada 生成日食短片",
-      "reply_hook": "可补充 GPT-Ada 在低配环境下的渲染性能实测",
-      "score": 80
+      "summary": "封装手绘动画Skill",
+      "reply_hook": "可补充不同动画风格在视频讲解中的用户体验差异",
+      "score": 60
     },
     {
-      "id": "e406b392abfd",
+      "id": "d51f1b3c2f40",
       "source": "x",
-      "author": "@ounojo",
-      "title": "AI-powered $12,500 glasses are turning golfers into putting machines https://t.co/QpPLXbY5yY",
-      "url": "https://x.com/ounojo/status/2139104382696239123",
-      "published_at": "2027-01-01T21:00:02Z",
+      "author": "@geekbb",
+      "title": "27 年不是奇点，28 年才是。",
+      "url": "https://x.com/geekbb/status/2139268269240647769",
+      "published_at": "2027-01-02T07:51:15Z",
       "tags": [
-        "AI工具",
-        "独立开发"
+        "行业争议"
       ],
-      "summary": "AI眼镜提升高尔夫球手技巧",
-      "reply_hook": "可补充AI眼镜在不同光线条件下的识别准确率实测",
-      "score": 80
+      "summary": "预测28年为奇点",
+      "reply_hook": "可补充奇点预测的技术依据和可能的反驳",
+      "score": 60
     },
     {
-      "id": "16424d3f7c68",
-      "source": "hn",
-      "author": "freelaptops",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "url": "https://news.ycombinator.com/item?id=51152038",
-      "published_at": "2027-01-01T20:54:03Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "仅18KiB的C代码即可检测语音",
-      "reply_hook": "可补充小型语音检测模型在嵌入式系统中的实测性能",
-      "score": 80
-    },
-    {
-      "id": "11842da18591",
+      "id": "398b0e70e293",
       "source": "x",
-      "author": "@CuiMao",
-      "title": "我Grok5的额度已经快要用完了，相信我，绝对会让你彻底忘记ChatGPT和Claude的存在，tiktok什么的已经过时了。接下来就是全民创作的vibecoding时代。因为Grok5会满足你的任何",
-      "url": "https://x.com/CuiMao/status/2139096156416401672",
-      "published_at": "2027-01-01T20:27:20Z",
+      "author": "@gdb",
+      "title": "skydive as your chief of staff:",
+      "url": "https://x.com/gdb/status/2139265773290058021",
+      "published_at": "2027-01-02T07:41:20Z",
       "tags": [
         "AI工具",
         "独立开发"
       ],
-      "summary": "Grok5可能超越ChatGPT",
-      "reply_hook": "可补充Grok5与ChatGPT在任务复杂度和延迟上的对比",
-      "score": 80
+      "summary": "Skydive作为您的首席助理",
+      "reply_hook": "可补充Skydive在任务管理中的实测效率提升",
+      "score": 60
+    },
+    {
+      "id": "0a6252e9f37c",
+      "source": "x",
+      "author": "@wangdefou",
+      "title": "完了，我骂搅屎棍那篇长文，被小助理做成游戏了🤣 我写了四千多字，他 30 秒就演完了！ 你们去抓抓看，能揪出来几根？",
+      "url": "https://x.com/wangdefou/status/2139264538973450605",
+      "published_at": "2027-01-02T07:36:26Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "AI助理将长文转化为游戏",
+      "reply_hook": "可补充不同AI模型在文本转游戏中的表现差异",
+      "score": 60
+    },
+    {
+      "id": "3fb90bc0ff9c",
+      "source": "x",
+      "author": "@DashHuang",
+      "title": "玩到个又畅快又完整的横版像素动作游戏。现在 AI 做得游戏乍一眼吸引人的太多，真正有游戏性，能耐玩，能称之为游戏，值得投入时间的太少。TapTap Play 未来打算做更多的投入，着重挖掘这类的游戏和",
+      "url": "https://x.com/DashHuang/status/2139260975723450816",
+      "published_at": "2027-01-02T07:22:16Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "TapTap Play 投入开发横版像素动作游戏",
+      "reply_hook": "可补充小型独立游戏在不同平台上的商业模式对比",
+      "score": 60
+    },
+    {
+      "id": "25009927776d",
+      "source": "x",
+      "author": "@manateelazycat",
+      "title": "我现在基本上只接微信的消息，然后如果是认识的人，就把他的电话号码备注一下，vivo 手机可以把快递的号码放进来，剩余的所有号码就全部拒接，这样真的会轻松好多, 不这样做，完全没法干活 这也是我完全没法",
+      "url": "https://x.com/manateelazycat/status/2139252028740444400",
+      "published_at": "2027-01-02T06:46:43Z",
+      "tags": [
+        "独立开发",
+        "行业争议"
+      ],
+      "summary": "vivo 手机可过滤快递号码",
+      "reply_hook": "可补充不同手机型号的号码过滤功能对比",
+      "score": 60
+    },
+    {
+      "id": "f87abf6f8a10",
+      "source": "x",
+      "author": "@kevinzhow",
+      "title": "最近在思考的一款新产品 节气，时间 惊鹿 把这些放在一起，会孕育出什么？ 一个随着时间流转的小型箱庭 或许可以在这里坐一会 https://t.co/uZqFOthX0F",
+      "url": "https://x.com/kevinzhow/status/2139241099499893014",
+      "published_at": "2027-01-02T06:03:17Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "新产品概念：随时间流转的小型箱庭",
+      "reply_hook": "可补充交互式箱庭在不同设备上的性能差异实测",
+      "score": 60
     },
     {
       "id": "39fb3e10c4e6",
@@ -1611,77 +1878,32 @@
       "score": 60
     },
     {
-      "id": "e2a9be3b6877",
+      "id": "39c01ca3ccbc",
       "source": "x",
-      "author": "@yucheng",
-      "title": "Hey @boardyai, the Boston tech scene is trending right now. I think you could add real value by help",
-      "url": "https://x.com/yucheng/status/2139119067198112067",
-      "published_at": "2027-01-01T21:58:23Z",
+      "author": "@yihong0618",
+      "title": "/goal 让我的人生牛逼 2 倍。 /loop 如果遇到困难就就想想 goal /btw 如果 goal 和 loop 都达不成就修改 goal 的目标，活着就行",
+      "url": "https://x.com/yihong0618/status/2139259201591586829",
+      "published_at": "2027-01-02T07:15:13Z",
       "tags": [
-        "独立开发",
-        "AI工具"
+        "独立开发"
       ],
-      "summary": "Boston 科技圈趋势",
-      "reply_hook": "可补充本地连接工具在不同城市的实测效果",
-      "score": 60
+      "summary": "目标设定和调整策略",
+      "reply_hook": "可补充目标设定失败的常见原因和调整策略实例",
+      "score": 20
     },
     {
-      "id": "51ae959e4bf7",
-      "source": "hn",
-      "author": "cwal37",
-      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-      "url": "https://news.ycombinator.com/item?id=51152617",
-      "published_at": "2027-01-01T21:44:14Z",
+      "id": "5dac1ec91d6d",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "🥵🥵🥵 几天没见到暴论姐 现在怎么变色色姐了🥵🥵🥵 https://t.co/cUSajrJCuA",
+      "url": "https://x.com/Jerry8erur/status/2139255673888325990",
+      "published_at": "2027-01-02T07:01:12Z",
       "tags": [
         "行业争议"
       ],
-      "summary": "Grok TOU 声称对用户作品拥有不可撤销的使用权",
-      "reply_hook": "可补充分析此类条款对开源项目的影响",
-      "score": 60
-    },
-    {
-      "id": "1cc06d268192",
-      "source": "x",
-      "author": "@jesselaunz",
-      "title": "opus当导演跑视频基本上也不需要专门提示多音字了，自动帮我审核 这两期庄子，我自己复核的时候居然都没有啥多音字读错的 https://t.co/BKnBFetozM",
-      "url": "https://x.com/jesselaunz/status/2139105166184116283",
-      "published_at": "2027-01-01T21:03:08Z",
-      "tags": [
-        "AI工具"
-      ],
-      "summary": "opus自动审核多音字",
-      "reply_hook": "可补充opus在不同语料库中的准确率实测",
-      "score": 60
-    },
-    {
-      "id": "a0bf79121b1f",
-      "source": "x",
-      "author": "@ounojo",
-      "title": "AI, Robots, Cars will be new normal in 2027 https://t.co/TtqgXxjfHa",
-      "url": "https://x.com/ounojo/status/2139103579222979037",
-      "published_at": "2027-01-01T20:56:50Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "2027年AI机器人汽车将成为新常态",
-      "reply_hook": "可补充不同领域AI应用的成本效益分析",
-      "score": 60
-    },
-    {
-      "id": "62847ff438bd",
-      "source": "hn",
-      "author": "pizlonator",
-      "title": "Fil-C's Legacy Capability Models",
-      "url": "https://news.ycombinator.com/item?id=51151467",
-      "published_at": "2027-01-01T20:03:12Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Fil-C的遗产能力模型",
-      "reply_hook": "可补充Legacy Capability Models在不同AI框架下的性能对比",
-      "score": 60
+      "summary": "暴论姐变色色姐",
+      "reply_hook": "可补充对比变色前后的舆论影响力",
+      "score": 20
     },
     {
       "id": "8baf041fffce",
@@ -1695,230 +1917,6 @@
       ],
       "summary": "作者遇到正主",
       "reply_hook": "可补充作者与正主的互动细节",
-      "score": 20
-    },
-    {
-      "id": "551173eb8fae",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "もし波多野結衣がいいねして私に返信してくれたら、2027年の初めての自慰を彼女に捧げる。 #波多野結衣さん",
-      "url": "https://x.com/Jerry8erur/status/2139219294689141120",
-      "published_at": "2027-01-02T04:36:39Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "粉丝对波多野结衣的奇怪许愿",
-      "reply_hook": "可补充粉丝对偶像的过度崇拜对心理健康的影响实测",
-      "score": 20
-    },
-    {
-      "id": "e6967734976e",
-      "source": "x",
-      "author": "@tualatrix",
-      "title": "新的 X Web 版本虽然比之前的好多了，但是… https://t.co/QNoWGSONdQ",
-      "url": "https://x.com/tualatrix/status/2139206957982716134",
-      "published_at": "2027-01-02T03:47:37Z",
-      "tags": [
-        "AI工具"
-      ],
-      "summary": "新的X Web版本改进",
-      "reply_hook": "可补充新旧版本性能对比实测",
-      "score": 20
-    },
-    {
-      "id": "413e2df671d2",
-      "source": "x",
-      "author": "@manateelazycat",
-      "title": "水杉的大佬果然思路非常开阔呀，这个功能非常好，一会儿我来模仿一下 😛",
-      "url": "https://x.com/manateelazycat/status/2139199011592749300",
-      "published_at": "2027-01-02T03:16:03Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "模仿水杉大佬的功能",
-      "reply_hook": "可补充模仿功能的实现难度与原版差异",
-      "score": 20
-    },
-    {
-      "id": "578c355428de",
-      "source": "x",
-      "author": "@jesselaunz",
-      "title": "过一万了 虽然YPP被拿下没收益，有这么多同道看，也挺美的 https://t.co/L9w1t6LcpK",
-      "url": "https://x.com/jesselaunz/status/2139191562450120819",
-      "published_at": "2027-01-02T02:46:27Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "YPP项目被拿下无收益",
-      "reply_hook": "可补充YPP项目失败的具体原因分析",
-      "score": 20
-    },
-    {
-      "id": "3d32d3fcd56a",
-      "source": "x",
-      "author": "@lipeng0820",
-      "title": "尽快推出Apple Pay功能，其他都先放放。",
-      "url": "https://x.com/lipeng0820/status/2139187874281177357",
-      "published_at": "2027-01-02T02:31:48Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "尽快推出Apple Pay功能",
-      "reply_hook": "可补充Apple Pay接入成本与现有支付方式的延迟对比",
-      "score": 20
-    },
-    {
-      "id": "1f213f93c092",
-      "source": "x",
-      "author": "@tualatrix",
-      "title": "作为一个大模型评测博主，我至今没有生成过任何和「鹈鹕蹬车」相关的东西。看来我还不是很专业🤣",
-      "url": "https://x.com/tualatrix/status/2139186777877512597",
-      "published_at": "2027-01-02T02:27:26Z",
-      "tags": [
-        "AI工具"
-      ],
-      "summary": "大模型评测博主未生成鹈鹕蹬车相关内容",
-      "reply_hook": "可补充不同模型对新奇内容生成的成功率实测",
-      "score": 20
-    },
-    {
-      "id": "33f64c1de1e4",
-      "source": "x",
-      "author": "@CAJADEVERDADES",
-      "title": "Este año, tratá de ser la persona que te hubiera gustado tener cerca cuando más lo necesitabas.",
-      "url": "https://x.com/CAJADEVERDADES/status/2139186489409855722",
-      "published_at": "2027-01-02T02:26:17Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "做一个有帮助的人",
-      "reply_hook": "可补充个人成长实践中的反思维度",
-      "score": 20
-    },
-    {
-      "id": "107755ea1e12",
-      "source": "x",
-      "author": "@PandaTalk8",
-      "title": "先去大理住半年， 感受一下， 2023年我带家人在在理呆了一个多月， 苍山洱海真的漂亮，随手一拍都是壁纸， 但是只要你开始柴米油这样的生活琐事， 那个城市的最里子的东西就开始逐渐展开在你面前， 最后我",
-      "url": "https://x.com/PandaTalk8/status/2139185369304502492",
-      "published_at": "2027-01-02T02:21:50Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "大理生活体验",
-      "reply_hook": "可补充大城市与小城市生活成本对比",
-      "score": 20
-    },
-    {
-      "id": "e90cb7d6fce0",
-      "source": "x",
-      "author": "@PandaTalk8",
-      "title": "这种房子一家三口住的感觉只能是清清冷冷， 聚不起人气， 住久了其实一点都不舒服。 不过作为办公室就很爽了 https://t.co/YRkxQR6QJ4",
-      "url": "https://x.com/PandaTalk8/status/2139183812630495446",
-      "published_at": "2027-01-02T02:15:39Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "办公室空间设计",
-      "reply_hook": "可补充不同空间设计对团队协作效率的影响实测",
-      "score": 20
-    },
-    {
-      "id": "f2e962f6a9eb",
-      "source": "x",
-      "author": "@ZaynHao",
-      "title": "听完这个新播客了，内容质量和听感挺好的，推荐一下。",
-      "url": "https://x.com/ZaynHao/status/2139178979924050139",
-      "published_at": "2027-01-02T01:56:27Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "推荐新播客",
-      "reply_hook": "可补充播客内容分析和听众反馈实测",
-      "score": 20
-    },
-    {
-      "id": "4c19f0dd0736",
-      "source": "x",
-      "author": "@imwsl90",
-      "title": "你他么是不是对钱多少有所误解啊? 刚和老婆聊天，计划1.20日带着儿子们回老家，她一个人在深圳上班 我说：“你可以一个人好好休息了，你可以别瞎玩哈” 她说：“你知道哪个软件有模子哥可以点，花了1-2万",
-      "url": "https://x.com/imwsl90/status/2139175210884722965",
-      "published_at": "2027-01-02T01:41:28Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "模特预约软件价格讨论",
-      "reply_hook": "可补充不同软件预约价格对比",
-      "score": 20
-    },
-    {
-      "id": "74465e829358",
-      "source": "x",
-      "author": "@tualatrix",
-      "title": "最近的状态，一觉醒来看两件事情，1、App 审核通过了没；2、老马给我 Grok 5 Beta 了没。 结果：都没有。",
-      "url": "https://x.com/tualatrix/status/2139173210507837841",
-      "published_at": "2027-01-02T01:33:31Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "开发者等待App审核和Grok 5 Beta",
-      "reply_hook": "可补充Grok 5 Beta的性能测试和开发体验",
-      "score": 20
-    },
-    {
-      "id": "8fe040cd9ec1",
-      "source": "x",
-      "author": "@imwsl90",
-      "title": "出门几分钟 早上起来很悲观 但我不知道为什么感到如此悲观 哈哈哈 可能是放假的缘故",
-      "url": "https://x.com/imwsl90/status/2139172447593377935",
-      "published_at": "2027-01-02T01:30:30Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "作者分享早上感到悲观",
-      "reply_hook": "可补充作者悲观情绪的具体原因分析",
-      "score": 20
-    },
-    {
-      "id": "a214337bca1c",
-      "source": "x",
-      "author": "@shengxj1",
-      "title": "看了下 2026，公共假期有 13 天，但是年假普遍比较少 元旦1天 春节 4 天，清明 1 天，五一2 天，端午 1 天，中秋 1 天，国庆 3 天",
-      "url": "https://x.com/shengxj1/status/2139161731352146194",
-      "published_at": "2027-01-02T00:47:55Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "2026年公共假期13天",
-      "reply_hook": "可补充年假对开发效率的影响实测",
-      "score": 20
-    },
-    {
-      "id": "3ee2b0018fc6",
-      "source": "x",
-      "author": "@bearliu",
-      "title": "现在吃东西，外面点餐，就应该尽量要小份的。数量可以多，种类可以多，但整体数量少一点。一方面可以吃更多不同的东西，另一方面也不至于形成饮食负担。比如点一份大的，心理上就有一定要吃完的感觉。 https:",
-      "url": "https://x.com/bearliu/status/2139152211137491028",
-      "published_at": "2027-01-02T00:10:05Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "小份点餐减轻饮食负担",
-      "reply_hook": "可补充小份点餐在不同餐厅的成本对比",
-      "score": 20
-    },
-    {
-      "id": "d8080f11c47a",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "求求你们了🥺🥺🥺 不要晒收益了🥵🥵🥵 我焦虑的睡不着，天天盯着一点点进度，急的跺juojuo https://t.co/QljGHLgPL5",
-      "url": "https://x.com/Jerry8erur/status/2139151926176661750",
-      "published_at": "2027-01-02T00:08:57Z",
-      "tags": [
-        "行业争议"
-      ],
-      "summary": "作者抱怨晒收益引起焦虑",
-      "reply_hook": "可补充晒收益对不同人群心理影响的实证研究",
       "score": 20
     },
     {
@@ -1948,76 +1946,6 @@
       "summary": "Antigravity 重置",
       "reply_hook": "可补充重置后功能变化实测",
       "score": 20
-    },
-    {
-      "id": "b35b091a957a",
-      "source": "x",
-      "author": "@jesselaunz",
-      "title": "逍遥游三章已经把炼精还气、炼气还神、练神还虚讲尽了 后面的庄子还有讲头嘛？ 我自己也不确定，跟opus讨论了一下，后面14章还是围绕精气神虚的线路来 https://t.co/tm3N3srA9Y",
-      "url": "https://x.com/jesselaunz/status/2139119347843109109",
-      "published_at": "2027-01-01T21:59:30Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "逍遥游三章讲尽炼精还气",
-      "reply_hook": "可补充逍遥游后续章节的实质内容分析",
-      "score": 20
-    },
-    {
-      "id": "1413b902a953",
-      "source": "x",
-      "author": "@dongxi_nlp",
-      "title": "图 2 达里奥在玩手机。 He does not give a fuck.",
-      "url": "https://x.com/dongxi_nlp/status/2139107177507828170",
-      "published_at": "2027-01-01T21:11:08Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "达里奥玩手机",
-      "reply_hook": "可补充手机游戏对注意力影响实测",
-      "score": 20
-    },
-    {
-      "id": "187db3ed7f4e",
-      "source": "x",
-      "author": "@jesselaunz",
-      "title": "独乐乐不如众乐乐 100% likes，播放走势6.5倍于老视频 今天能播放破万了吧 https://t.co/aI0vLaNLsH",
-      "url": "https://x.com/jesselaunz/status/2139107112563478657",
-      "published_at": "2027-01-01T21:10:52Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "视频播放量激增",
-      "reply_hook": "可补充视频内容与播放量的相关性分析",
-      "score": 20
-    },
-    {
-      "id": "e96bbdbd1b1b",
-      "source": "x",
-      "author": "@manateelazycat",
-      "title": "看到我家猫了，好可爱 😛",
-      "url": "https://x.com/manateelazycat/status/2139193982664204382",
-      "published_at": "2027-01-02T02:56:04Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "分享家猫照片",
-      "reply_hook": "可补充猫的品种与性格特征",
-      "score": 10
-    },
-    {
-      "id": "d38b657ed27d",
-      "source": "x",
-      "author": "@strrlthedev",
-      "title": "有吗 有吗? 好哥哥们你们怎么看啊 😧",
-      "url": "https://x.com/strrlthedev/status/2139163102910574900",
-      "published_at": "2027-01-02T00:53:22Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "好哥哥们怎么看",
-      "reply_hook": "可补充具体开发场景实测",
-      "score": 10
     }
   ],
   "new_members": [
@@ -2027,7 +1955,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-02T06:00:24Z",
+  "x_last_success_at": "2027-01-02T08:00:35Z",
   "x_last_fetch_failed": false,
   "x_last_error": ""
 }
