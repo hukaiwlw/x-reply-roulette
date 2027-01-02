@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T02:01:14Z",
-  "total": 81,
+  "updated_at": "2027-01-02T03:00:39Z",
+  "total": 94,
   "items": [
     {
       "id": "af063b8555ff",
@@ -16,6 +16,21 @@
       "summary": "Assemblium 浏览器仅 896.9 KB",
       "reply_hook": "可补充小型浏览器在低配环境下的性能实测",
       "score": 90
+    },
+    {
+      "id": "2042ea89af3d",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "Armin Ronacher 最新分享：Agent 不会「幻觉」 很喜欢的开源框架 Flask 作者 Armin Ronacher 针对「LLM 不擅长某某事」的常见论调提出了一个更准确的判断：LLM",
+      "url": "https://x.com/shao__meng/status/2139189152419877122",
+      "published_at": "2027-01-02T02:36:52Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Armin Ronacher 认为 LLM 擅长上下文学习任务",
+      "reply_hook": "可补充 LLM 在特定领域逆向编译的准确率与传统方法对比",
+      "score": 85
     },
     {
       "id": "92c31344c127",
@@ -76,6 +91,126 @@
       "summary": "Epic Games 首席运营官用 GPT-Ada 重建马尔代夫首都",
       "reply_hook": "可补充 GPT-Ada 在大规模场景生成中的性能优化和细节保真度对比",
       "score": 85
+    },
+    {
+      "id": "e436ed85adf1",
+      "source": "x",
+      "author": "@lipeng0820",
+      "title": "在 WorkBuddy 和 GPT 6.3 Astra / Gemini 4 Neon的联合帮助下，把家里的网络完全搭建好，并且建立了页面更美感的图纸。 - 外网远程唤醒+内外网 WoL - 各设备间",
+      "url": "https://x.com/lipeng0820/status/2139190028802949529",
+      "published_at": "2027-01-02T02:40:21Z",
+      "tags": [
+        "独立开发",
+        "AI工具"
+      ],
+      "summary": "WorkBuddy和GPT6.3联合搭建家庭网络",
+      "reply_hook": "可补充不同AI模型在网络搭建中的延迟对比",
+      "score": 80
+    },
+    {
+      "id": "caa4a33f424a",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "MapLibre GL JS 是从 mapbox-gl-js fork 出来的开源那份，起因是 Mapbox 2020 年底把许可证改了，矢量瓦片走 GPU 渲染，网页和 webview 里都能直接挂",
+      "url": "https://x.com/xqliu/status/2139187425242996864",
+      "published_at": "2027-01-02T02:30:01Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "MapLibre GL JS 开源项目",
+      "reply_hook": "可补充 MapLibre GL JS 与 Mapbox 性能差异实测",
+      "score": 80
+    },
+    {
+      "id": "177715232d23",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "说一句爆论，已经算上不爆论了 AI 时代最好的编程语言就是中文和英文。 如果在今天你还想去学编程语言或者有人要教你编程语言， 你立马停止，一定不要这样浪费时间。 你应该做的是好好学习一下如何更好的运用",
+      "url": "https://x.com/PandaTalk8/status/2139186599359566245",
+      "published_at": "2027-01-02T02:26:44Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI时代最好的编程语言是母语",
+      "reply_hook": "可补充母语描述能力与AI理解率的实测对比",
+      "score": 80
+    },
+    {
+      "id": "787d4f03c010",
+      "source": "x",
+      "author": "@vista8",
+      "title": "Voco 语音输入开发好了， Mac 第一版上线！ 我最喜欢语音标注功能，让 AI 剪辑功能介绍 下载地址： https://t.co/keH4kuCW1n 开源地址： https://t.co/b9",
+      "url": "https://x.com/vista8/status/2139185082942587086",
+      "published_at": "2027-01-02T02:20:42Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Voco 语音输入开发完成",
+      "reply_hook": "可补充Voco语音输入在不同环境下的延迟实测",
+      "score": 80
+    },
+    {
+      "id": "b73f8a874d07",
+      "source": "x",
+      "author": "@indigox",
+      "title": "人类自制科教视频的时代基本结束 你好 2027！by Grok 5",
+      "url": "https://x.com/indigox/status/2139183786407649748",
+      "published_at": "2027-01-02T02:15:33Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "AI生成科教视频时代来临",
+      "reply_hook": "可补充AI生成视频在不同领域的准确率实测",
+      "score": 80
+    },
+    {
+      "id": "a6c3192c2b7b",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "如果现在的 通用人工智能这么强， 还能完全实现RSI 递归自我改进， 那么大模型公司为何还要花巨额的资金来养一个科研团队，这些钱不应该都拿去买更大规模的算力吗",
+      "url": "https://x.com/PandaTalk8/status/2139182504804552904",
+      "published_at": "2027-01-02T02:10:27Z",
+      "tags": [
+        "AI工具",
+        "科研算力"
+      ],
+      "summary": "通用人工智能强大化与RSI递归自我改进",
+      "reply_hook": "可补充算力成本与团队研发投入的边际效用对比",
+      "score": 80
+    },
+    {
+      "id": "5300ea0b8af9",
+      "source": "x",
+      "author": "@wshuyi",
+      "title": "不用从头啃完长视频，怎样让 AI 按你的兴趣自动剪出精华音频？, by @wshuyi https://t.co/SMp1FRNLUp",
+      "url": "https://x.com/wshuyi/status/2139182290769268931",
+      "published_at": "2027-01-02T02:09:36Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI自动剪出视频精华音频",
+      "reply_hook": "可补充不同AI模型在音频剪辑准确率和处理速度上的对比",
+      "score": 80
+    },
+    {
+      "id": "a9eb19f0f7bc",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "如果国产的模型能达到今天 如 gpt-6.3-astra 这样的能力，他们还会开源吗， 会像今天这样人畜无害吗， 勇者斗恶龙， 但恶龙其实也是曾经的勇者。 我们这些普通小老百姓总喜欢勇者斗恶龙的故事 ",
+      "url": "https://x.com/PandaTalk8/status/2139182136204919061",
+      "published_at": "2027-01-02T02:09:00Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "国产模型开源与能力提升",
+      "reply_hook": "可补充国产模型在商业应用中的实测延迟与成本对比",
+      "score": 80
     },
     {
       "id": "f53a580587d9",
@@ -692,34 +827,19 @@
       "score": 80
     },
     {
-      "id": "b81fc9d30569",
+      "id": "fffcba7921f0",
       "source": "x",
-      "author": "@ounojo",
-      "title": "Tesla shows off two Optimus Robots going head to head in soccer https://t.co/dTMibRjVKK",
-      "url": "https://x.com/ounojo/status/2139040227591438749",
-      "published_at": "2027-01-01T16:45:06Z",
+      "author": "@tualatrix",
+      "title": "更新一下这件事情近况：我已经停止用 Grok Bot 来拉黑 AI 回复了，因为 AI 回复太多了，我的 Bot 已经处理不过来了。现在基本都人工拉黑了。",
+      "url": "https://x.com/tualatrix/status/2139194109088948583",
+      "published_at": "2027-01-02T02:56:34Z",
       "tags": [
         "AI工具",
-        "科研算力"
+        "独立开发"
       ],
-      "summary": "特斯拉Optimus机器人对战足球",
-      "reply_hook": "可补充机器人足球实战中的决策延迟与传统算法对比",
-      "score": 80
-    },
-    {
-      "id": "511a81fa11bc",
-      "source": "hn",
-      "author": "ModelForge",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "url": "https://news.ycombinator.com/item?id=51148557",
-      "published_at": "2027-01-01T16:38:30Z",
-      "tags": [
-        "AI工具",
-        "行业争议"
-      ],
-      "summary": "Claude 新版增加用户追踪功能",
-      "reply_hook": "可补充用户追踪对隐私的影响实测",
-      "score": 80
+      "summary": "停止使用Grok Bot拉黑AI回复",
+      "reply_hook": "可补充Grok Bot处理不过来的具体瓶颈和人工拉黑的成本对比",
+      "score": 60
     },
     {
       "id": "758f14e7b1b3",
@@ -951,19 +1071,74 @@
       "score": 60
     },
     {
-      "id": "9ab886c81166",
+      "id": "578c355428de",
       "source": "x",
-      "author": "@NVIDIAAI",
-      "title": "Bringing this energy into 2027. 🔥 https://t.co/EqVGNp63ST",
-      "url": "https://x.com/NVIDIAAI/status/2139040597667389831",
-      "published_at": "2027-01-01T16:46:34Z",
+      "author": "@jesselaunz",
+      "title": "过一万了 虽然YPP被拿下没收益，有这么多同道看，也挺美的 https://t.co/L9w1t6LcpK",
+      "url": "https://x.com/jesselaunz/status/2139191562450120819",
+      "published_at": "2027-01-02T02:46:27Z",
       "tags": [
-        "AI工具",
-        "科研算力"
+        "独立开发"
       ],
-      "summary": "NVIDIA AI 带来 2027 能量",
-      "reply_hook": "可补充 NVIDIA AI 在低配环境下的性能实测",
-      "score": 60
+      "summary": "YPP项目被拿下无收益",
+      "reply_hook": "可补充YPP项目失败的具体原因分析",
+      "score": 20
+    },
+    {
+      "id": "3d32d3fcd56a",
+      "source": "x",
+      "author": "@lipeng0820",
+      "title": "尽快推出Apple Pay功能，其他都先放放。",
+      "url": "https://x.com/lipeng0820/status/2139187874281177357",
+      "published_at": "2027-01-02T02:31:48Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "尽快推出Apple Pay功能",
+      "reply_hook": "可补充Apple Pay接入成本与现有支付方式的延迟对比",
+      "score": 20
+    },
+    {
+      "id": "1f213f93c092",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "作为一个大模型评测博主，我至今没有生成过任何和「鹈鹕蹬车」相关的东西。看来我还不是很专业🤣",
+      "url": "https://x.com/tualatrix/status/2139186777877512597",
+      "published_at": "2027-01-02T02:27:26Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "大模型评测博主未生成鹈鹕蹬车相关内容",
+      "reply_hook": "可补充不同模型对新奇内容生成的成功率实测",
+      "score": 20
+    },
+    {
+      "id": "107755ea1e12",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "先去大理住半年， 感受一下， 2023年我带家人在在理呆了一个多月， 苍山洱海真的漂亮，随手一拍都是壁纸， 但是只要你开始柴米油这样的生活琐事， 那个城市的最里子的东西就开始逐渐展开在你面前， 最后我",
+      "url": "https://x.com/PandaTalk8/status/2139185369304502492",
+      "published_at": "2027-01-02T02:21:50Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "大理生活体验",
+      "reply_hook": "可补充大城市与小城市生活成本对比",
+      "score": 20
+    },
+    {
+      "id": "e90cb7d6fce0",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "这种房子一家三口住的感觉只能是清清冷冷， 聚不起人气， 住久了其实一点都不舒服。 不过作为办公室就很爽了 https://t.co/YRkxQR6QJ4",
+      "url": "https://x.com/PandaTalk8/status/2139183812630495446",
+      "published_at": "2027-01-02T02:15:39Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "办公室空间设计",
+      "reply_hook": "可补充不同空间设计对团队协作效率的影响实测",
+      "score": 20
     },
     {
       "id": "f2e962f6a9eb",
@@ -1176,6 +1351,20 @@
       "score": 20
     },
     {
+      "id": "e96bbdbd1b1b",
+      "source": "x",
+      "author": "@manateelazycat",
+      "title": "看到我家猫了，好可爱 😛",
+      "url": "https://x.com/manateelazycat/status/2139193982664204382",
+      "published_at": "2027-01-02T02:56:04Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "分享家猫照片",
+      "reply_hook": "可补充猫的品种与性格特征",
+      "score": 10
+    },
+    {
       "id": "d38b657ed27d",
       "source": "x",
       "author": "@strrlthedev",
@@ -1197,7 +1386,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-02T02:00:20Z",
+  "x_last_success_at": "2027-01-02T03:00:16Z",
   "x_last_fetch_failed": false,
   "x_last_error": ""
 }
