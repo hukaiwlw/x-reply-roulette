@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02T03:00:39Z",
-  "total": 94,
+  "updated_at": "2027-01-02T04:01:12Z",
+  "total": 113,
   "items": [
+    {
+      "id": "449ec49bf2cf",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！这个网站直接整理了 2.2 万多条 AI 视频生成案例，覆盖 30 个模型、26 种内容分类！🤯🤯🤯 这简直就是给 AI 视频创作者准备的作弊素材库啊！！🔗 网站：https://t.co/O",
+      "url": "https://x.com/Jerry8erur/status/2139205290134577206",
+      "published_at": "2027-01-02T03:41:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "AI 视频生成案例库",
+      "reply_hook": "可补充不同模型在大规模数据集上的生成速度和质量对比",
+      "score": 90
+    },
     {
       "id": "af063b8555ff",
       "source": "x",
@@ -18,6 +33,21 @@
       "score": 90
     },
     {
+      "id": "7fc57f765737",
+      "source": "x",
+      "author": "@ccllccllcl",
+      "title": "以前让 AI 做 3D，最多捏个能看不能动的空心手办。 现在 @wesbos 用 Grok 5 让 25 个 Agent 并行干了一夜，造出 25 款全机械可动玩具，486 个零件，111 盘零支撑。",
+      "url": "https://x.com/ccllccllcl/status/2139193149113385141",
+      "published_at": "2027-01-02T02:52:45Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Grok 5 并行生成 25 款机械玩具",
+      "reply_hook": "可补充不同 AI 工具在并行生成中的性能对比",
+      "score": 85
+    },
+    {
       "id": "2042ea89af3d",
       "source": "x",
       "author": "@shao__meng",
@@ -30,6 +60,21 @@
       ],
       "summary": "Armin Ronacher 认为 LLM 擅长上下文学习任务",
       "reply_hook": "可补充 LLM 在特定领域逆向编译的准确率与传统方法对比",
+      "score": 85
+    },
+    {
+      "id": "833f8fb9e4f8",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "我这是又挖到了什么😧！ Cloudflare 这是准备给 AI Agent 造一台永远不会丢文件的云电脑吗？？？🤯 GitHub 又冒出来一个狠项目：cloudflare/computer，MIT 协",
+      "url": "https://x.com/Jerry8erur/status/2139184887638720885",
+      "published_at": "2027-01-02T02:19:56Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Cloudflare 开源 cloudflare/computer 项目",
+      "reply_hook": "可补充 cloudflare/computer 在大规模并发任务下的性能和成本对比实测",
       "score": 85
     },
     {
@@ -91,6 +136,111 @@
       "summary": "Epic Games 首席运营官用 GPT-Ada 重建马尔代夫首都",
       "reply_hook": "可补充 GPT-Ada 在大规模场景生成中的性能优化和细节保真度对比",
       "score": 85
+    },
+    {
+      "id": "775b1d7540d1",
+      "source": "x",
+      "author": "@manateelazycat",
+      "title": "AI 时代，token 是非常廉价的，但是原创的想法确实是常稀缺的 水杉输入法的这个原创功能非常好。非常有创意，向他们学习，做得非常好的一款输入法👍 AI 时代，原创的想法是非常稀缺的。如果你借鉴了别",
+      "url": "https://x.com/manateelazycat/status/2139206616545419456",
+      "published_at": "2027-01-02T03:46:16Z",
+      "tags": [
+        "开源项目",
+        "行业争议"
+      ],
+      "summary": "水杉输入法原创功能获赞",
+      "reply_hook": "可补充原创性评价指标与抄袭检测实例",
+      "score": 80
+    },
+    {
+      "id": "a10015a99027",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "X 这个平台可能也是所有的主流平台都难以解决的问题， 就是搬运的内容有流量，他们分走了大多数人原创作者的奖励， 这样的对于坚持原创内容的博主来说不公平， 最终是劣币驱逐良币， 我开始考虑自己搭建内容分",
+      "url": "https://x.com/PandaTalk8/status/2139206134846324920",
+      "published_at": "2027-01-02T03:44:21Z",
+      "tags": [
+        "行业争议",
+        "独立开发"
+      ],
+      "summary": "原创作者收入不公平",
+      "reply_hook": "可补充自建渠道的成本与收益实测",
+      "score": 80
+    },
+    {
+      "id": "42fdfbf3bdf1",
+      "source": "x",
+      "author": "@zhufengme",
+      "title": "透过 Agent 编排做相对自动化的编码，其实也并不是啥高级技术了啊，很多创业团队都有自己的这套东西。其实现在的根本矛盾早就不是编码效率问题了，而是需求供给和商业化问题。你烧了几十亿 Token ，那",
+      "url": "https://x.com/zhufengme/status/2139203216151892042",
+      "published_at": "2027-01-02T03:32:45Z",
+      "tags": [
+        "独立开发",
+        "行业争议"
+      ],
+      "summary": "Agent编排实现相对自动化编码",
+      "reply_hook": "可补充Agent编排在不同项目中的成本和效率对比",
+      "score": 80
+    },
+    {
+      "id": "c2a5dcda4a61",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "自己记的笔记想让 AI agent 也能直接进去改的，可以看看 Quiet，一个 Rust 写的本地笔记，macOS、Windows、Linux 都是原生界面，你的笔记就是摆在自己电脑上的一堆纯文本文",
+      "url": "https://x.com/xqliu/status/2139202524833853651",
+      "published_at": "2027-01-02T03:30:01Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Quiet：本地笔记工具支持AI编辑",
+      "reply_hook": "可补充Quiet在不同操作系统下的性能对比",
+      "score": 80
+    },
+    {
+      "id": "16cb642b7369",
+      "source": "x",
+      "author": "@yihui_indie",
+      "title": "@elonmusk 的 Grok 5 到底有多强？我让收集全球开发者用 Grok 5 做出来的优秀作品赛车游戏、3D 世界、物理模拟、交互动效、太空探索…… 挑了一些我最喜欢的作品，做成了这条 4K ",
+      "url": "https://x.com/yihui_indie/status/2139201137257669054",
+      "published_at": "2027-01-02T03:24:30Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Grok 5 AI 编程实现优秀作品",
+      "reply_hook": "可补充 Grok 5 在低配环境下的性能实测",
+      "score": 80
+    },
+    {
+      "id": "07a17d52d53e",
+      "source": "x",
+      "author": "@gefei55",
+      "title": "AI 能力提升带来的副作用之一是会放大坏人做坏事的能力。 昨天升级了引擎安全相关代码，请大家更新引擎到最新版。 另外， https://t.co/2XqDpNErRp 以前可以一键打开引擎，我担心我这",
+      "url": "https://x.com/gefei55/status/2139198327170462061",
+      "published_at": "2027-01-02T03:13:20Z",
+      "tags": [
+        "AI工具",
+        "行业争议"
+      ],
+      "summary": "AI能力提升带来安全隐患",
+      "reply_hook": "可补充引擎升级前后的安全漏洞对比实测",
+      "score": 80
+    },
+    {
+      "id": "4a51b4cc8552",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "震惊瘫坐😰😰 原来我们每天花钱订阅的那么多软件，早就有开源替代品了！🤯 Notion、Google Drive、Zapier、ChatGPT……这些常用工具，很多都能在开源世界里找到替代方案。 今天挖",
+      "url": "https://x.com/Jerry8erur/status/2139192455446618285",
+      "published_at": "2027-01-02T02:50:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "开源替代品涵盖Notion、Google Drive等",
+      "reply_hook": "可补充开源SaaS项目在资源占用上的差异实测",
+      "score": 80
     },
     {
       "id": "e436ed85adf1",
@@ -797,34 +947,122 @@
       "score": 80
     },
     {
-      "id": "b60e189ac641",
+      "id": "480d5abe2b7b",
       "source": "x",
-      "author": "@manateelazycat",
-      "title": "今天看到马斯克 C++ 怼的 Grok 5 很猛呀 其实 C++ 也许是 AI 时代最好的语言 1. AI 时代之前，要考虑抽象和易懂，会用语法比较好的语言， 比如 Python 和 Ruby， 方便",
-      "url": "https://x.com/manateelazycat/status/2139057507868045451",
-      "published_at": "2027-01-01T17:53:46Z",
+      "author": "@yihui_indie",
+      "title": "@elonmusk 新年第二天，作为 Grok Ultra 会员，一觉醒来发现还是没有 Grok 5 的体验权限😭 答应我，让我在新年元旦假期的这三天能够好好地玩一下 Grok 5，好吗？",
+      "url": "https://x.com/yihui_indie/status/2139208268715381202",
+      "published_at": "2027-01-02T03:52:50Z",
       "tags": [
         "AI工具",
         "独立开发"
       ],
-      "summary": "C++可能是AI时代最好的语言",
-      "reply_hook": "可补充C++与Rust在内存安全上的实测对比",
-      "score": 80
+      "summary": "Grok Ultra 会员无Grok 5权限",
+      "reply_hook": "可补充Grok 5体验权限的获取条件和时间表",
+      "score": 60
     },
     {
-      "id": "81e63edaaf15",
-      "source": "hn",
-      "author": "calebj0seph",
-      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
-      "url": "https://news.ycombinator.com/item?id=51148930",
-      "published_at": "2027-01-01T17:07:50Z",
+      "id": "05eb4580fbda",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "今天开始使用gpui写 UI https://t.co/TLTVJnX6oD",
+      "url": "https://x.com/imwsl90/status/2139206818752802840",
+      "published_at": "2027-01-02T03:47:04Z",
       "tags": [
         "独立开发",
         "开源项目"
       ],
-      "summary": "Yonder实现SSH远程开发代码实时同步",
-      "reply_hook": "可补充Yonder在不同网络环境下的同步延迟对比",
-      "score": 80
+      "summary": "使用gpui写UI",
+      "reply_hook": "可补充gpui在不同硬件环境下的性能对比",
+      "score": 60
+    },
+    {
+      "id": "9428069a80f4",
+      "source": "x",
+      "author": "@interjc",
+      "title": "看了下，英推单位流量的奖励大概是中推的 10X",
+      "url": "https://x.com/interjc/status/2139206353419997248",
+      "published_at": "2027-01-02T03:45:13Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "英推流量奖励是中推的10倍",
+      "reply_hook": "可补充不同平台流量奖励对比实测",
+      "score": 60
+    },
+    {
+      "id": "4a102b08ef62",
+      "source": "x",
+      "author": "@yucheng",
+      "title": "The list is at 200 people and 66 followers now! Going through the bios, 89 are in AI and software, w",
+      "url": "https://x.com/yucheng/status/2139205233784029368",
+      "published_at": "2027-01-02T03:40:46Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Boston 人工智能从业者占比高",
+      "reply_hook": "可补充不同地区人工智能从业者分布差异实测",
+      "score": 60
+    },
+    {
+      "id": "2d97d8a81c74",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "刚刚难得手动去执行了一下 brew update，发现 blood 这门语言已经有安装包了。 https://t.co/gzIT18RXZS",
+      "url": "https://x.com/tualatrix/status/2139204481934074291",
+      "published_at": "2027-01-02T03:37:47Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Blood语言有安装包",
+      "reply_hook": "可补充Blood语言在不同环境下的安装成功率实测",
+      "score": 60
+    },
+    {
+      "id": "56f502a97978",
+      "source": "x",
+      "author": "@PandaTalk8",
+      "title": "X 给的收益越来越少了， 连AI 订阅的费用都不够用了， 果然还是不能依赖这种平台过活， 2027年向全平台发布视频、音频、文字内容， 把鸡蛋放进多个篮子。",
+      "url": "https://x.com/PandaTalk8/status/2139202729662878098",
+      "published_at": "2027-01-02T03:30:49Z",
+      "tags": [
+        "独立开发",
+        "行业争议"
+      ],
+      "summary": "X平台收益减少",
+      "reply_hook": "可补充多平台发布内容的成本对比",
+      "score": 60
+    },
+    {
+      "id": "8e464e39b40b",
+      "source": "x",
+      "author": "@mranti",
+      "title": "阿赫迈特·塔沙伊尔教授本身学术是扎实的，但做传播的土耳其网红基本上是历史盲，一个帖子有三处大错。1）是南北朝的北周，不是西周，突厥汉国没3000年前。2）是卷50、不是卷27。3）P的图贴的字条的地方",
+      "url": "https://x.com/mranti/status/2139199094560276838",
+      "published_at": "2027-01-02T03:16:23Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "阿赫迈特·塔沙伊尔教授历史知识错误",
+      "reply_hook": "可补充历史知识错误对学术传播的影响实例",
+      "score": 60
+    },
+    {
+      "id": "02ede204780a",
+      "source": "x",
+      "author": "@yihui_indie",
+      "title": "🎉恭喜！AllenLei 贡献的 Skill 作品质量都非常高。 欢迎更多创作者加入 Skillry Creator 计划，一起用 Skill 赚美金！https://t.co/CcYiFYqXTR",
+      "url": "https://x.com/yihui_indie/status/2139197889054433395",
+      "published_at": "2027-01-02T03:11:35Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Skillry Creator 计划吸引创作者",
+      "reply_hook": "可补充 Skillry Creator 计划的盈利模式与其他平台的对比",
+      "score": 60
     },
     {
       "id": "fffcba7921f0",
@@ -1071,6 +1309,34 @@
       "score": 60
     },
     {
+      "id": "e6967734976e",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "新的 X Web 版本虽然比之前的好多了，但是… https://t.co/QNoWGSONdQ",
+      "url": "https://x.com/tualatrix/status/2139206957982716134",
+      "published_at": "2027-01-02T03:47:37Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "新的X Web版本改进",
+      "reply_hook": "可补充新旧版本性能对比实测",
+      "score": 20
+    },
+    {
+      "id": "413e2df671d2",
+      "source": "x",
+      "author": "@manateelazycat",
+      "title": "水杉的大佬果然思路非常开阔呀，这个功能非常好，一会儿我来模仿一下 😛",
+      "url": "https://x.com/manateelazycat/status/2139199011592749300",
+      "published_at": "2027-01-02T03:16:03Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "模仿水杉大佬的功能",
+      "reply_hook": "可补充模仿功能的实现难度与原版差异",
+      "score": 20
+    },
+    {
       "id": "578c355428de",
       "source": "x",
       "author": "@jesselaunz",
@@ -1110,6 +1376,20 @@
       ],
       "summary": "大模型评测博主未生成鹈鹕蹬车相关内容",
       "reply_hook": "可补充不同模型对新奇内容生成的成功率实测",
+      "score": 20
+    },
+    {
+      "id": "33f64c1de1e4",
+      "source": "x",
+      "author": "@CAJADEVERDADES",
+      "title": "Este año, tratá de ser la persona que te hubiera gustado tener cerca cuando más lo necesitabas.",
+      "url": "https://x.com/CAJADEVERDADES/status/2139186489409855722",
+      "published_at": "2027-01-02T02:26:17Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "做一个有帮助的人",
+      "reply_hook": "可补充个人成长实践中的反思维度",
       "score": 20
     },
     {
@@ -1386,7 +1666,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-02T03:00:16Z",
+  "x_last_success_at": "2027-01-02T04:00:20Z",
   "x_last_fetch_failed": false,
   "x_last_error": ""
 }
