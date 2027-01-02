@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-02T01:00:46Z",
-  "total": 61,
+  "updated_at": "2027-01-02T02:01:14Z",
+  "total": 81,
   "items": [
+    {
+      "id": "af063b8555ff",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "一个不到 1 MB 的浏览器跑起来是什么样子，Assemblium 给了个答案：896.9 KB 的静态二进制，全部用 x86-64 NASM 汇编手写，零 libc、零 C/C++/Rust、零外部",
+      "url": "https://x.com/xqliu/status/2139172325992067397",
+      "published_at": "2027-01-02T01:30:01Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Assemblium 浏览器仅 896.9 KB",
+      "reply_hook": "可补充小型浏览器在低配环境下的性能实测",
+      "score": 90
+    },
+    {
+      "id": "92c31344c127",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "FFmpeg 正常解码一段 H.264 的时候，顺手就把分割、相对深度和目标跟踪都跑出来了。dimentary 的 dino-mp4 干的事就是把一个很小的视觉模型编译进 H.264 的视频指令里，解",
+      "url": "https://x.com/xqliu/status/2139179880755429794",
+      "published_at": "2027-01-02T02:00:02Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "dino-mp4 将视觉模型编译进 H.264 视频指令",
+      "reply_hook": "可补充不同硬件环境下 dino-mp4 的解码性能和延迟对比",
+      "score": 85
+    },
     {
       "id": "8b9c66e00bd0",
       "source": "github",
@@ -18,6 +48,21 @@
       "score": 85
     },
     {
+      "id": "e95e6495008e",
+      "source": "rss",
+      "author": "Simon Willison's Weblog",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published_at": "2027-01-01T23:58:18Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "2026年LLMs取得重大进展",
+      "reply_hook": "可补充LLMs在实际项目中的代码质量评估",
+      "score": 85
+    },
+    {
       "id": "6702c2d86af2",
       "source": "x",
       "author": "@FinanceYF5",
@@ -31,6 +76,185 @@
       "summary": "Epic Games 首席运营官用 GPT-Ada 重建马尔代夫首都",
       "reply_hook": "可补充 GPT-Ada 在大规模场景生成中的性能优化和细节保真度对比",
       "score": 85
+    },
+    {
+      "id": "f53a580587d9",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "AI时代 ​ ​程序员的生产力大爆发，以一当百稀松平常 ​ ​为什么大家都很开心？ ​ ​🤣🤣🤣",
+      "url": "https://x.com/imwsl90/status/2139179351581376844",
+      "published_at": "2027-01-02T01:57:56Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "AI时代程序员生产力大爆发",
+      "reply_hook": "可补充不同AI工具在项目中的成本和延迟对比",
+      "score": 80
+    },
+    {
+      "id": "8e00a81ddb89",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "CEO 沟通教练总结 5 步对话法：放下预设脚本，像顶尖 0.01% 的人一样和任何人聊起来 @MichaelHewitt23 曾在肯尼迪中心华盛顿国家歌剧院担任主角，如今专门辅导 CEO、创始人和投",
+      "url": "https://x.com/shao__meng/status/2139177968274714742",
+      "published_at": "2027-01-02T01:52:26Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "CEO 沟通教练总结 5 步对话法",
+      "reply_hook": "可补充不同场景下 Drop 步骤的失败率与效果实测",
+      "score": 80
+    },
+    {
+      "id": "80522ae65525",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "David Senra 对话 a16z 创始人 Marc Andreessen：世界比想象中更容易改变，创始人要兼顾创新与管理 @davidsenra 与 Netscape、a16z 联合创始人 @p",
+      "url": "https://x.com/shao__meng/status/2139175784770384031",
+      "published_at": "2027-01-02T01:43:45Z",
+      "tags": [
+        "独立开发",
+        "行业争议"
+      ],
+      "summary": "Marc Andreessen 认为创始人需兼顾创新与管理",
+      "reply_hook": "可补充 Andreessen 管理方式在不同行业的实测效果",
+      "score": 80
+    },
+    {
+      "id": "fc72b4bfd9f2",
+      "source": "x",
+      "author": "@vista8",
+      "title": "AI 时代开发三件套，终于还是入坑了：语音输入法。 原因是我不怎么用语音输入。 昨天入坑，用新出的 Blood 语言开发，发现真香。 和豆包、Typeless 比，有些很不一样的小功能。 让你 AI ",
+      "url": "https://x.com/vista8/status/2139174448502841534",
+      "published_at": "2027-01-02T01:38:27Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "语音输入法提升AI Coding效率",
+      "reply_hook": "可补充Blood语言开发在不同语音环境下的识别准确率实测",
+      "score": 80
+    },
+    {
+      "id": "1abd06b4888f",
+      "source": "x",
+      "author": "@FinanceYF5",
+      "title": "GPT-6.3 Astra 用 Blender 搭出了一段雪天火车视频，看着就像有人把手机伸出车窗拍的。🚂 它做的是完整的 3D 场景：先用灰色模型搭好铁轨、石桥、车厢和积雪，再加上颜色、光线和飘雪。",
+      "url": "https://x.com/FinanceYF5/status/2139173832288047411",
+      "published_at": "2027-01-02T01:36:00Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "GPT-6.3 Astra 用 Blender 搭建雪天火车 3D 场景",
+      "reply_hook": "可补充不同模型在低配环境下的渲染速度与画质对比",
+      "score": 80
+    },
+    {
+      "id": "cf46fe194509",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "Rust程序设计语言 计划下周把这份教程看完 虽说现在都用AI写了，但不懂得Rust到底是什么就不应该了 哈哈哈 https://t.co/s7cH66AFNi https://t.co/kVcwsU",
+      "url": "https://x.com/imwsl90/status/2139173425059131620",
+      "published_at": "2027-01-02T01:34:23Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "学习Rust程序设计语言",
+      "reply_hook": "可补充Rust在高性能场景下的优势实测",
+      "score": 80
+    },
+    {
+      "id": "6cc7d3058782",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "我真服了！不会还有人不知道吧🥵🥵都2027年了，还有人每个月老老实实给 VPN 服务商交几十块钱？！ 不是我说，AI 都发展到这个程度了，你还在为 VPN 每个月续费？ 自己注册一个甲骨文 Cloud",
+      "url": "https://x.com/Jerry8erur/status/2139172550571692515",
+      "published_at": "2027-01-02T01:30:54Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "利用AI搭建VPN服务",
+      "reply_hook": "可补充甲骨文Cloud与Cloudflare的费用与传统VPN服务商的对比",
+      "score": 80
+    },
+    {
+      "id": "fbe31ea1f435",
+      "source": "x",
+      "author": "@vista8",
+      "title": "昨晚第一次用最火的 Blood 编程语言！ 开发了个语音输入法：Voco 一个超方便功能，让你 Vibe Coding 效率提升一个等级。 待会真人录屏介绍，先看 AI 宣传演示 https://t.",
+      "url": "https://x.com/vista8/status/2139172504719831216",
+      "published_at": "2027-01-02T01:30:43Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Blood编程语言开发语音输入法Voco",
+      "reply_hook": "可补充Voco在不同语音环境下的识别准确率实测",
+      "score": 80
+    },
+    {
+      "id": "2d5a08762852",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "越来越多的工具都在用rust写了 感觉 2027年我的编程语言会是rust... https://t.co/XvbwCkYXCE",
+      "url": "https://x.com/imwsl90/status/2139171721269899513",
+      "published_at": "2027-01-02T01:27:36Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Rust 编程语言被广泛应用",
+      "reply_hook": "可补充 Rust 与其他语言在性能和安全上的对比实测",
+      "score": 80
+    },
+    {
+      "id": "99fe68b87c9f",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "lauren 分享两条最爱用的 Grok 5 性能优化提示词：拒绝绕路修根因，按硬件物理极限逼近热路径 btw... 我们什么时候能用上 Grok 5 啊？ 1. 拒绝权宜之计，直面根因 Do the",
+      "url": "https://x.com/shao__meng/status/2139169249788887260",
+      "published_at": "2027-01-02T01:17:47Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Grok 5 性能优化提示词",
+      "reply_hook": "可补充 Grok 5 在不同硬件环境下的性能优化实测",
+      "score": 80
+    },
+    {
+      "id": "e95e6495008e",
+      "source": "hn",
+      "author": "simonw",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://news.ycombinator.com/item?id=51154827",
+      "published_at": "2027-01-02T01:14:47Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "2026年LLM工具发展",
+      "reply_hook": "可补充工具集成后性能损失实测",
+      "score": 80
+    },
+    {
+      "id": "76380817e099",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "Cloudflare 开源了 Computer，一个住在 Durable Object 里的虚拟文件系统：状态就存在 SQLite 里，还能挂成沙箱容器里的一块真 FUSE 盘，进去是完整 Linux",
+      "url": "https://x.com/xqliu/status/2139164774575620451",
+      "published_at": "2027-01-02T01:00:00Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Cloudflare 开源 Computer 虚拟文件系统",
+      "reply_hook": "可补充 Computer 在不同容器环境下的性能对比实测",
+      "score": 80
     },
     {
       "id": "e5ce47567a5a",
@@ -498,19 +722,47 @@
       "score": 80
     },
     {
-      "id": "0d418c92aa20",
+      "id": "758f14e7b1b3",
       "source": "hn",
-      "author": "tjansen",
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://news.ycombinator.com/item?id=51147905",
-      "published_at": "2027-01-01T15:42:20Z",
+      "author": "ksec",
+      "title": "Gemini 4 Neon is in a sustained nerf",
+      "url": "https://news.ycombinator.com/item?id=51155017",
+      "published_at": "2027-01-02T01:39:18Z",
       "tags": [
         "AI工具",
         "行业争议"
       ],
-      "summary": "Show HN 在 AI 时代的挫败感",
-      "reply_hook": "可补充 AI 生成内容在 Show HN 中的识别率与处理方式",
-      "score": 80
+      "summary": "Gemini 4 Neon 持续削弱",
+      "reply_hook": "可补充削弱前后性能对比实测",
+      "score": 60
+    },
+    {
+      "id": "c0abfe7f87b4",
+      "source": "x",
+      "author": "@interjc",
+      "title": "要做到这个程度估计得西部世界那个型号 https://t.co/YF1WKc9RFg",
+      "url": "https://x.com/interjc/status/2139173084154482690",
+      "published_at": "2027-01-02T01:33:01Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "西部世界型号AI",
+      "reply_hook": "可补充西部世界AI技术现状与伦理讨论",
+      "score": 60
+    },
+    {
+      "id": "257d6c5a76d1",
+      "source": "x",
+      "author": "@AI_Jasonyu",
+      "title": "国内 1 万粉敢报近 1 万，为什么全球最开放、能直接挂链接导流的 X，反而几万粉都“给钱就接”？我真有点想不通了～ 兄弟，你今天 10 美金就能发一个商单，明天所有人都别想吃肉！！😡 我憋了很久，决",
+      "url": "https://x.com/AI_Jasonyu/status/2139169638873518495",
+      "published_at": "2027-01-02T01:19:20Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "全球最开放平台X商单报价问题",
+      "reply_hook": "可补充不同平台商单价格与粉丝数量对比实测",
+      "score": 60
     },
     {
       "id": "a457021710c9",
@@ -567,6 +819,20 @@
       ],
       "summary": "Boston 科技圈趋势",
       "reply_hook": "可补充本地连接工具在不同城市的实测效果",
+      "score": 60
+    },
+    {
+      "id": "51ae959e4bf7",
+      "source": "hn",
+      "author": "cwal37",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://news.ycombinator.com/item?id=51152617",
+      "published_at": "2027-01-01T21:44:14Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "Grok TOU 声称对用户作品拥有不可撤销的使用权",
+      "reply_hook": "可补充分析此类条款对开源项目的影响",
       "score": 60
     },
     {
@@ -700,33 +966,60 @@
       "score": 60
     },
     {
-      "id": "5177961731d2",
-      "source": "hn",
-      "author": "zhengmingw",
-      "title": "Show HN: Big Dill – Pickleball in the browser",
-      "url": "https://news.ycombinator.com/item?id=51148106",
-      "published_at": "2027-01-01T16:00:33Z",
+      "id": "f2e962f6a9eb",
+      "source": "x",
+      "author": "@ZaynHao",
+      "title": "听完这个新播客了，内容质量和听感挺好的，推荐一下。",
+      "url": "https://x.com/ZaynHao/status/2139178979924050139",
+      "published_at": "2027-01-02T01:56:27Z",
       "tags": [
-        "独立开发",
-        "开源项目"
+        "独立开发"
       ],
-      "summary": "Big Dill：浏览器中的pickleball游戏",
-      "reply_hook": "可补充Big Dill在不同浏览器下的性能对比",
-      "score": 60
+      "summary": "推荐新播客",
+      "reply_hook": "可补充播客内容分析和听众反馈实测",
+      "score": 20
     },
     {
-      "id": "5ffcdbc4e948",
-      "source": "hn",
-      "author": "contact9879",
-      "title": "Public Domain Day 2027 in Literature",
-      "url": "https://news.ycombinator.com/item?id=51147592",
-      "published_at": "2027-01-01T15:09:29Z",
+      "id": "4c19f0dd0736",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "你他么是不是对钱多少有所误解啊? 刚和老婆聊天，计划1.20日带着儿子们回老家，她一个人在深圳上班 我说：“你可以一个人好好休息了，你可以别瞎玩哈” 她说：“你知道哪个软件有模子哥可以点，花了1-2万",
+      "url": "https://x.com/imwsl90/status/2139175210884722965",
+      "published_at": "2027-01-02T01:41:28Z",
       "tags": [
-        "行业争议"
+        "独立开发"
       ],
-      "summary": "2027公共领域日文学讨论",
-      "reply_hook": "可补充对版权到期作品数字化的成本与延迟对比",
-      "score": 60
+      "summary": "模特预约软件价格讨论",
+      "reply_hook": "可补充不同软件预约价格对比",
+      "score": 20
+    },
+    {
+      "id": "74465e829358",
+      "source": "x",
+      "author": "@tualatrix",
+      "title": "最近的状态，一觉醒来看两件事情，1、App 审核通过了没；2、老马给我 Grok 5 Beta 了没。 结果：都没有。",
+      "url": "https://x.com/tualatrix/status/2139173210507837841",
+      "published_at": "2027-01-02T01:33:31Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "开发者等待App审核和Grok 5 Beta",
+      "reply_hook": "可补充Grok 5 Beta的性能测试和开发体验",
+      "score": 20
+    },
+    {
+      "id": "8fe040cd9ec1",
+      "source": "x",
+      "author": "@imwsl90",
+      "title": "出门几分钟 早上起来很悲观 但我不知道为什么感到如此悲观 哈哈哈 可能是放假的缘故",
+      "url": "https://x.com/imwsl90/status/2139172447593377935",
+      "published_at": "2027-01-02T01:30:30Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "作者分享早上感到悲观",
+      "reply_hook": "可补充作者悲观情绪的具体原因分析",
+      "score": 20
     },
     {
       "id": "a214337bca1c",
@@ -904,7 +1197,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-02T01:00:18Z",
+  "x_last_success_at": "2027-01-02T02:00:20Z",
   "x_last_fetch_failed": false,
   "x_last_error": ""
 }
