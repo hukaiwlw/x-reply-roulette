@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:00:52Z",
+  "updated_at": "2027-01-02T12:00:53Z",
   "total": 120,
   "items": [
     {
@@ -15,21 +15,6 @@
       ],
       "summary": "AI 视频生成案例库",
       "reply_hook": "可补充不同模型在大规模数据集上的生成速度和质量对比",
-      "score": 90
-    },
-    {
-      "id": "af063b8555ff",
-      "source": "x",
-      "author": "@xqliu",
-      "title": "一个不到 1 MB 的浏览器跑起来是什么样子，Assemblium 给了个答案：896.9 KB 的静态二进制，全部用 x86-64 NASM 汇编手写，零 libc、零 C/C++/Rust、零外部",
-      "url": "https://x.com/xqliu/status/2139172325992067397",
-      "published_at": "2027-01-02T01:30:01Z",
-      "tags": [
-        "独立开发",
-        "开源项目"
-      ],
-      "summary": "Assemblium 浏览器仅 896.9 KB",
-      "reply_hook": "可补充小型浏览器在低配环境下的性能实测",
       "score": 90
     },
     {
@@ -183,19 +168,19 @@
       "score": 85
     },
     {
-      "id": "92c31344c127",
+      "id": "d95da173250a",
       "source": "x",
-      "author": "@xqliu",
-      "title": "FFmpeg 正常解码一段 H.264 的时候，顺手就把分割、相对深度和目标跟踪都跑出来了。dimentary 的 dino-mp4 干的事就是把一个很小的视觉模型编译进 H.264 的视频指令里，解",
-      "url": "https://x.com/xqliu/status/2139179880755429794",
-      "published_at": "2027-01-02T02:00:02Z",
+      "author": "@Jerry8erur",
+      "title": "千万不要见一个爱一个🥵🥵 你的Muse Skill 塞得越多，越容易造成上下文膨胀、Token 消耗增加、指令冲突、重复调用、响应变慢、任务判断混乱，最终让 AI 从全能助手变成一个臃肿、低效、容易出",
+      "url": "https://x.com/Jerry8erur/status/2139330122968682523",
+      "published_at": "2027-01-02T11:57:02Z",
       "tags": [
         "AI工具",
-        "开源项目"
+        "独立开发"
       ],
-      "summary": "dino-mp4 将视觉模型编译进 H.264 视频指令",
-      "reply_hook": "可补充不同硬件环境下 dino-mp4 的解码性能和延迟对比",
-      "score": 85
+      "summary": "Muse Skill 过度安装导致效率低下",
+      "reply_hook": "可补充 Skill 数量与响应速度的实测对比",
+      "score": 80
     },
     {
       "id": "e0f906740cde",
@@ -258,6 +243,21 @@
       "score": 80
     },
     {
+      "id": "70a52f81ee30",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "实时语音系统里判断当前有没有人在说话的那一步，18 KiB 的 C99 就够了，不用神经网络、不用外部运行时，判据全写在代码里，叫 code-vad，论文挂在 arXiv 上，帖子被顶到 169 票。",
+      "url": "https://x.com/xqliu/status/2139315784287768880",
+      "published_at": "2027-01-02T11:00:04Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "code-vad 实时语音系统",
+      "reply_hook": "可补充 code-vad 在不同噪声环境下的准确率实测",
+      "score": 80
+    },
+    {
       "id": "6a85990b570f",
       "source": "x",
       "author": "@shao__meng",
@@ -285,6 +285,21 @@
       ],
       "summary": "Stringers移动App技能包",
       "reply_hook": "可补充Stringers在不同开发环境下的性能和兼容性实测",
+      "score": 80
+    },
+    {
+      "id": "950996d53a1c",
+      "source": "x",
+      "author": "@AlchainHust",
+      "title": "相当惊喜！ 用 Grok5 做了个全球不同地区一起发射1000个星舰，送往火星的动画～ https://t.co/oshY2uNrrc",
+      "url": "https://x.com/AlchainHust/status/2139309219312767140",
+      "published_at": "2027-01-02T10:33:58Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Grok5 制作火星发射动画",
+      "reply_hook": "可补充 Grok5 动画渲染效率与传统渲染引擎的对比",
       "score": 80
     },
     {
@@ -1218,168 +1233,62 @@
       "score": 80
     },
     {
-      "id": "f53a580587d9",
+      "id": "d490ac2fb42a",
       "source": "x",
-      "author": "@imwsl90",
-      "title": "AI时代 ​ ​程序员的生产力大爆发，以一当百稀松平常 ​ ​为什么大家都很开心？ ​ ​🤣🤣🤣",
-      "url": "https://x.com/imwsl90/status/2139179351581376844",
-      "published_at": "2027-01-02T01:57:56Z",
+      "author": "@vikingmute",
+      "title": "现在为啥流行的都是大许愿式的宣言体 prompt，特别像领导讲话，给员工开什么民企风格的誓师大会，“拥抱痛苦 逼近物理极限” 之前的什么 100X 性能，我感觉把前面的那些口号式的东西删除完了，只留下",
+      "url": "https://x.com/vikingmute/status/2139330485272875013",
+      "published_at": "2027-01-02T11:58:29Z",
       "tags": [
         "AI工具",
-        "独立开发"
-      ],
-      "summary": "AI时代程序员生产力大爆发",
-      "reply_hook": "可补充不同AI工具在项目中的成本和延迟对比",
-      "score": 80
-    },
-    {
-      "id": "8e00a81ddb89",
-      "source": "x",
-      "author": "@shao__meng",
-      "title": "CEO 沟通教练总结 5 步对话法：放下预设脚本，像顶尖 0.01% 的人一样和任何人聊起来 @MichaelHewitt23 曾在肯尼迪中心华盛顿国家歌剧院担任主角，如今专门辅导 CEO、创始人和投",
-      "url": "https://x.com/shao__meng/status/2139177968274714742",
-      "published_at": "2027-01-02T01:52:26Z",
-      "tags": [
-        "独立开发"
-      ],
-      "summary": "CEO 沟通教练总结 5 步对话法",
-      "reply_hook": "可补充不同场景下 Drop 步骤的失败率与效果实测",
-      "score": 80
-    },
-    {
-      "id": "80522ae65525",
-      "source": "x",
-      "author": "@shao__meng",
-      "title": "David Senra 对话 a16z 创始人 Marc Andreessen：世界比想象中更容易改变，创始人要兼顾创新与管理 @davidsenra 与 Netscape、a16z 联合创始人 @p",
-      "url": "https://x.com/shao__meng/status/2139175784770384031",
-      "published_at": "2027-01-02T01:43:45Z",
-      "tags": [
-        "独立开发",
         "行业争议"
       ],
-      "summary": "Marc Andreessen 认为创始人需兼顾创新与管理",
-      "reply_hook": "可补充 Andreessen 管理方式在不同行业的实测效果",
-      "score": 80
+      "summary": "大许愿式prompt流行",
+      "reply_hook": "可补充简化prompt对模型性能的影响实测",
+      "score": 60
     },
     {
-      "id": "fc72b4bfd9f2",
+      "id": "53f09490dd65",
       "source": "x",
-      "author": "@vista8",
-      "title": "AI 时代开发三件套，终于还是入坑了：语音输入法。 原因是我不怎么用语音输入。 昨天入坑，用新出的 Blood 语言开发，发现真香。 和豆包、Typeless 比，有些很不一样的小功能。 让你 AI ",
-      "url": "https://x.com/vista8/status/2139174448502841534",
-      "published_at": "2027-01-02T01:38:27Z",
+      "author": "@xqliu",
+      "title": "用 Google Antigravity 的话可以先装这个插件：多个账号来回切，额度还剩多少能直接看，代理也不用再开 TUN。 https://t.co/rwunBjTzqB",
+      "url": "https://x.com/xqliu/status/2139323324635529652",
+      "published_at": "2027-01-02T11:30:01Z",
       "tags": [
         "AI工具",
         "独立开发"
       ],
-      "summary": "语音输入法提升AI Coding效率",
-      "reply_hook": "可补充Blood语言开发在不同语音环境下的识别准确率实测",
-      "score": 80
+      "summary": "Google Antigravity 插件简化账号切换",
+      "reply_hook": "可补充不同网络环境下插件的稳定性和安全性测试",
+      "score": 60
     },
     {
-      "id": "1abd06b4888f",
+      "id": "7da0b396dbda",
       "source": "x",
-      "author": "@FinanceYF5",
-      "title": "GPT-6.3 Astra 用 Blender 搭出了一段雪天火车视频，看着就像有人把手机伸出车窗拍的。🚂 它做的是完整的 3D 场景：先用灰色模型搭好铁轨、石桥、车厢和积雪，再加上颜色、光线和飘雪。",
-      "url": "https://x.com/FinanceYF5/status/2139173832288047411",
-      "published_at": "2027-01-02T01:36:00Z",
+      "author": "@wangdefou",
+      "title": "现在到处都是地主在卖铲子，普通人也就只能买起铲子，买不起地。就算费劲巴拉买到地了，拿着铲子也发现一个非常严重的问题：没有种子！你品，你细品！",
+      "url": "https://x.com/wangdefou/status/2139322216554889348",
+      "published_at": "2027-01-02T11:25:37Z",
       "tags": [
-        "AI工具",
-        "开源项目"
+        "行业争议"
       ],
-      "summary": "GPT-6.3 Astra 用 Blender 搭建雪天火车 3D 场景",
-      "reply_hook": "可补充不同模型在低配环境下的渲染速度与画质对比",
-      "score": 80
+      "summary": "地主卖铲子，普通人买不起地",
+      "reply_hook": "可补充地主卖铲子模式的历史演变与经济影响",
+      "score": 60
     },
     {
-      "id": "cf46fe194509",
+      "id": "4480760b4fa5",
       "source": "x",
-      "author": "@imwsl90",
-      "title": "Rust程序设计语言 计划下周把这份教程看完 虽说现在都用AI写了，但不懂得Rust到底是什么就不应该了 哈哈哈 https://t.co/s7cH66AFNi https://t.co/kVcwsU",
-      "url": "https://x.com/imwsl90/status/2139173425059131620",
-      "published_at": "2027-01-02T01:34:23Z",
+      "author": "@AI_Jasonyu",
+      "title": "你们给Agent说的最多的词是啥？ 是继续还是好了？ https://t.co/0bbPb8YhnI",
+      "url": "https://x.com/AI_Jasonyu/status/2139319228893217008",
+      "published_at": "2027-01-02T11:13:45Z",
       "tags": [
-        "独立开发",
-        "开源项目"
+        "AI工具"
       ],
-      "summary": "学习Rust程序设计语言",
-      "reply_hook": "可补充Rust在高性能场景下的优势实测",
-      "score": 80
-    },
-    {
-      "id": "6cc7d3058782",
-      "source": "x",
-      "author": "@Jerry8erur",
-      "title": "我真服了！不会还有人不知道吧🥵🥵都2027年了，还有人每个月老老实实给 VPN 服务商交几十块钱？！ 不是我说，AI 都发展到这个程度了，你还在为 VPN 每个月续费？ 自己注册一个甲骨文 Cloud",
-      "url": "https://x.com/Jerry8erur/status/2139172550571692515",
-      "published_at": "2027-01-02T01:30:54Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "利用AI搭建VPN服务",
-      "reply_hook": "可补充甲骨文Cloud与Cloudflare的费用与传统VPN服务商的对比",
-      "score": 80
-    },
-    {
-      "id": "fbe31ea1f435",
-      "source": "x",
-      "author": "@vista8",
-      "title": "昨晚第一次用最火的 Blood 编程语言！ 开发了个语音输入法：Voco 一个超方便功能，让你 Vibe Coding 效率提升一个等级。 待会真人录屏介绍，先看 AI 宣传演示 https://t.",
-      "url": "https://x.com/vista8/status/2139172504719831216",
-      "published_at": "2027-01-02T01:30:43Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "Blood编程语言开发语音输入法Voco",
-      "reply_hook": "可补充Voco在不同语音环境下的识别准确率实测",
-      "score": 80
-    },
-    {
-      "id": "2d5a08762852",
-      "source": "x",
-      "author": "@imwsl90",
-      "title": "越来越多的工具都在用rust写了 感觉 2027年我的编程语言会是rust... https://t.co/XvbwCkYXCE",
-      "url": "https://x.com/imwsl90/status/2139171721269899513",
-      "published_at": "2027-01-02T01:27:36Z",
-      "tags": [
-        "独立开发",
-        "开源项目"
-      ],
-      "summary": "Rust 编程语言被广泛应用",
-      "reply_hook": "可补充 Rust 与其他语言在性能和安全上的对比实测",
-      "score": 80
-    },
-    {
-      "id": "99fe68b87c9f",
-      "source": "x",
-      "author": "@shao__meng",
-      "title": "lauren 分享两条最爱用的 Grok 5 性能优化提示词：拒绝绕路修根因，按硬件物理极限逼近热路径 btw... 我们什么时候能用上 Grok 5 啊？ 1. 拒绝权宜之计，直面根因 Do the",
-      "url": "https://x.com/shao__meng/status/2139169249788887260",
-      "published_at": "2027-01-02T01:17:47Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Grok 5 性能优化提示词",
-      "reply_hook": "可补充 Grok 5 在不同硬件环境下的性能优化实测",
-      "score": 80
-    },
-    {
-      "id": "e95e6495008e",
-      "source": "hn",
-      "author": "simonw",
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "url": "https://news.ycombinator.com/item?id=51154827",
-      "published_at": "2027-01-02T01:14:47Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "2026年LLM工具发展",
-      "reply_hook": "可补充工具集成后性能损失实测",
-      "score": 80
+      "summary": "Agent 最常用词",
+      "reply_hook": "可补充不同场景Agent词频统计",
+      "score": 60
     },
     {
       "id": "caf1cb22c155",
@@ -1786,6 +1695,90 @@
       "summary": "英推流量奖励是中推的10倍",
       "reply_hook": "可补充不同平台流量奖励对比实测",
       "score": 60
+    },
+    {
+      "id": "5e6df6de9300",
+      "source": "x",
+      "author": "@abskoop",
+      "title": "我经常买Apple Gift Card 的一个网站 最近无货了 最近都在Apple官网买的，要等一个小时 seagm 溢价太多了，target和美区亚马逊支付也有门槛 还有哪里可以靠谱一点 不用等的吗",
+      "url": "https://x.com/abskoop/status/2139325582374744316",
+      "published_at": "2027-01-02T11:39:00Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "寻找可靠Apple Gift Card购买渠道",
+      "reply_hook": "可补充不同渠道的价格差异与等待时间实测",
+      "score": 20
+    },
+    {
+      "id": "5915e68bb1ef",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "已有超过90万个名字报名飞往土星最大的卫星，你也可以加入他们！ 距离登上乘客名单，只剩两周。请在1月15日前报名：https://t.co/RuRxc0KOMj https://t.co/6pEz51",
+      "url": "https://x.com/Jerry8erur/status/2139314745551495579",
+      "published_at": "2027-01-02T10:55:56Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "报名飞往土星卫星",
+      "reply_hook": "可补充报名项目的技术支持和数据安全保障",
+      "score": 20
+    },
+    {
+      "id": "984e6da7dd26",
+      "source": "x",
+      "author": "@interjc",
+      "title": "暗时间确实是本好书，他帮助了我很多",
+      "url": "https://x.com/interjc/status/2139312293255201081",
+      "published_at": "2027-01-02T10:46:11Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "暗时间书籍对个人帮助",
+      "reply_hook": "可补充书中哪些实践提升了开发效率",
+      "score": 20
+    },
+    {
+      "id": "fbb507661467",
+      "source": "x",
+      "author": "@kevinzhow",
+      "title": "那时候这种事教科书级的演示视频啊",
+      "url": "https://x.com/kevinzhow/status/2139305171092172845",
+      "published_at": "2027-01-02T10:17:53Z",
+      "tags": [
+        "独立开发"
+      ],
+      "summary": "教科书级演示视频",
+      "reply_hook": "可补充视频制作成本与效果对比",
+      "score": 20
+    },
+    {
+      "id": "84911725d2eb",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "私は誰もこの魚に触れられないと思う。👇👇 https://t.co/D4ITlT8gR5 砍到した人は、コメント欄にスクショを貼って。私には神秘的な大奖があるよ。 https://t.co/3aCet",
+      "url": "https://x.com/Jerry8erur/status/2139296138238804100",
+      "published_at": "2027-01-02T09:42:00Z",
+      "tags": [
+        "行业争议"
+      ],
+      "summary": "鱼触摸挑战",
+      "reply_hook": "可补充挑战成功率与参与人数实测",
+      "score": 20
+    },
+    {
+      "id": "ccebae5ab586",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "迎接2027的第一次进化吧🎉🎉 https://t.co/d4p8eaAXwG",
+      "url": "https://x.com/Jerry8erur/status/2139274850040528972",
+      "published_at": "2027-01-02T08:17:24Z",
+      "tags": [
+        "AI工具"
+      ],
+      "summary": "迎接2027的第一次进化",
+      "reply_hook": "可补充新进化技术的性能对比实测",
+      "score": 20
     }
   ],
   "new_members": [
@@ -1795,7 +1788,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-02T11:00:19Z",
+  "x_last_success_at": "2027-01-02T12:00:30Z",
   "x_last_fetch_failed": false,
   "x_last_error": ""
 }
