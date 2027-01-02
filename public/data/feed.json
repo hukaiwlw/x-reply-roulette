@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:01:11Z",
+  "updated_at": "2027-01-02T11:00:52Z",
   "total": 120,
   "items": [
     {
@@ -31,6 +31,21 @@
       "summary": "Assemblium 浏览器仅 896.9 KB",
       "reply_hook": "可补充小型浏览器在低配环境下的性能实测",
       "score": 90
+    },
+    {
+      "id": "5e71808c16fc",
+      "source": "x",
+      "author": "@xqliu",
+      "title": "AnyDesk 和 RustDesk 这类远程桌面，有人用 Blood 语言整套重写了一遍，叫 blooddesk，桌面端一个二进制 1.36 MiB，跑起来占 5.4 MiB 内存，浏览器里打开个网",
+      "url": "https://x.com/xqliu/status/2139308222137925925",
+      "published_at": "2027-01-02T10:30:01Z",
+      "tags": [
+        "开源项目",
+        "独立开发"
+      ],
+      "summary": "Blood 语言重写远程桌面 blooddesk",
+      "reply_hook": "可补充 blooddesk 在不同网络环境下的延迟和画质实测",
+      "score": 85
     },
     {
       "id": "2797a263ea38",
@@ -181,6 +196,96 @@
       "summary": "dino-mp4 将视觉模型编译进 H.264 视频指令",
       "reply_hook": "可补充不同硬件环境下 dino-mp4 的解码性能和延迟对比",
       "score": 85
+    },
+    {
+      "id": "e0f906740cde",
+      "source": "github",
+      "author": "GitHub Trending Python (mshibanami RSS)",
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "published_at": "2027-01-02T11:00:19Z",
+      "tags": [
+        "开源项目",
+        "AI工具"
+      ],
+      "summary": "Maigret 开源项目收集用户名信息",
+      "reply_hook": "可补充 Maigret 在不同网络环境下的查询延迟实测",
+      "score": 80
+    },
+    {
+      "id": "2c7b3111701b",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "published_at": "2027-01-02T11:00:19Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Firecrawl知识基础设施使智能体更智能",
+      "reply_hook": "可补充Firecrawl在不同网络环境下的性能对比实测",
+      "score": 80
+    },
+    {
+      "id": "1a01afe6b15e",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "published_at": "2027-01-02T11:00:19Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "Shannon：AI 网络安全测试工具",
+      "reply_hook": "可补充 Shannon 在不同编程语言项目中的漏洞检测准确率对比",
+      "score": 80
+    },
+    {
+      "id": "8b9c66e00bd0",
+      "source": "github",
+      "author": "GitHub Trending TypeScript (mshibanami RSS)",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "published_at": "2027-01-02T11:00:19Z",
+      "tags": [
+        "AI工具",
+        "开源项目"
+      ],
+      "summary": "Render Anything Engine：AI渲染视频和3D图形",
+      "reply_hook": "可补充不同硬件环境下渲染速度和质量对比",
+      "score": 80
+    },
+    {
+      "id": "6a85990b570f",
+      "source": "x",
+      "author": "@shao__meng",
+      "title": "对话 IBM Fellow Aaron Baughman：2027 年 8 大趋势让 Agent 独立完成长任务 IBM Technology 频道主持人 Martin Keen 和 IBM Fell",
+      "url": "https://x.com/shao__meng/status/2139315120933356012",
+      "published_at": "2027-01-02T10:57:26Z",
+      "tags": [
+        "AI工具",
+        "独立开发"
+      ],
+      "summary": "IBM Fellow 预测 2027 年 AI 趋势",
+      "reply_hook": "可补充 Agent 在长任务中的失败率与延迟实测",
+      "score": 80
+    },
+    {
+      "id": "9ea2d4087dbe",
+      "source": "x",
+      "author": "@Jerry8erur",
+      "title": "卧槽！！ 这就是想要的高级感嘛🤯🤯 GitHub 上的 Stringers，是给独立开发者的移动 App 技能包，选品、设计、过审、推广都能帮上忙。 在线审视：https://t.co/XiAytfB",
+      "url": "https://x.com/Jerry8erur/status/2139309338518822995",
+      "published_at": "2027-01-02T10:34:27Z",
+      "tags": [
+        "独立开发",
+        "开源项目"
+      ],
+      "summary": "Stringers移动App技能包",
+      "reply_hook": "可补充Stringers在不同开发环境下的性能和兼容性实测",
+      "score": 80
     },
     {
       "id": "78348ebf2727",
@@ -1277,124 +1382,62 @@
       "score": 80
     },
     {
-      "id": "76380817e099",
+      "id": "caf1cb22c155",
       "source": "x",
-      "author": "@xqliu",
-      "title": "Cloudflare 开源了 Computer，一个住在 Durable Object 里的虚拟文件系统：状态就存在 SQLite 里，还能挂成沙箱容器里的一块真 FUSE 盘，进去是完整 Linux",
-      "url": "https://x.com/xqliu/status/2139164774575620451",
-      "published_at": "2027-01-02T01:00:00Z",
+      "author": "@gefei55",
+      "title": "是的，这是很多没有做过社群生意的人理解不了的，他们以为收钱了，服务交付就结束了，其实他们不知道，收钱只是服务的开始，接下来365都得服务交付到位，才能让大家满意。 所以我说，如履薄冰战战兢兢，不敢不服",
+      "url": "https://x.com/gefei55/status/2139307137633558587",
+      "published_at": "2027-01-02T10:25:42Z",
       "tags": [
-        "开源项目",
-        "AI工具"
+        "行业争议"
       ],
-      "summary": "Cloudflare 开源 Computer 虚拟文件系统",
-      "reply_hook": "可补充 Computer 在不同容器环境下的性能对比实测",
-      "score": 80
+      "summary": "社群运营服务交付的重要性",
+      "reply_hook": "可补充长期运营成本与客户满意度实测对比",
+      "score": 60
     },
     {
-      "id": "e5ce47567a5a",
+      "id": "e2710d446ac0",
       "source": "x",
-      "author": "@strrlthedev",
-      "title": "计算机领域里面有一个很有意思的事情，叫做极低的可复现成本, 所以这个领域能发展得这么快 如果能够通过 AI 你能把管理学变成一个低可复现成本的学科, 那组织和协作就会变成一个纯工程问题",
-      "url": "https://x.com/strrlthedev/status/2139164663443304736",
-      "published_at": "2027-01-02T00:59:34Z",
+      "author": "@yihui_indie",
+      "title": "今天喝下午茶的时候，又重新看一下 YC 的这期视频：How to get your first 10 customers。 如果你 2027 年还在犹豫要不要做自媒体，不要犹豫，当然得做！必须做！ 自",
+      "url": "https://x.com/yihui_indie/status/2139306839993102659",
+      "published_at": "2027-01-02T10:24:31Z",
       "tags": [
-        "AI工具",
         "独立开发"
       ],
-      "summary": "AI应用于管理学",
-      "reply_hook": "可补充AI在管理学中的实测案例和成本效益分析",
-      "score": 80
+      "summary": "YC视频：获取前10位客户",
+      "reply_hook": "可补充自媒体营销成本与传统广告对比实测",
+      "score": 60
     },
     {
-      "id": "0fb9d1c1d1ff",
+      "id": "0f7ad66e3d86",
       "source": "x",
-      "author": "@Jerry8erur",
-      "title": "1000 个 AI 智能体同时开工，500 人同服挑战，最后直接把服务器干崩了！😂 这不是游戏公司在压测，而是 xQc 的跨年直播现场！ xQc 连麦土豆姐，直接用 Grok 5 现场开发游戏。一个疯",
-      "url": "https://x.com/Jerry8erur/status/2139163638451589129",
-      "published_at": "2027-01-02T00:55:29Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "xQc跨年直播现场使用Grok 5开发游戏",
-      "reply_hook": "可补充大规模AI智能体对服务器性能的压力测试数据",
-      "score": 80
-    },
-    {
-      "id": "b8d64ad8f3bb",
-      "source": "x",
-      "author": "@FinanceYF5",
-      "title": "Opus 5.6 写了 6000 多行 Python，做出一部在小星球上割草的短片，没用 AI 视频生成，也没用照片贴图。🌍 它把细节抠到了毛发：一个镜头约 300 万根草，割草机一到就弯、就断，手臂",
-      "url": "https://x.com/FinanceYF5/status/2139163010950221847",
-      "published_at": "2027-01-02T00:53:00Z",
+      "author": "@abskoop",
+      "title": "如果使用 Chrome + iCloud Passwords 你会发现iCloud的密码填充设计不太适配Chrome 默认会关闭 Chrome 自带的自动填充功能，导致Chrome保存的银行卡、账单地",
+      "url": "https://x.com/abskoop/status/2139306023940943881",
+      "published_at": "2027-01-02T10:21:17Z",
       "tags": [
         "独立开发",
         "开源项目"
       ],
-      "summary": "Opus 5.6 用 Python 制作小星球割草短片",
-      "reply_hook": "可补充 Opus 5.6 性能对比及开发成本分析",
-      "score": 80
+      "summary": "iCloud Passwords 填充设计不适配 Chrome",
+      "reply_hook": "可补充不同浏览器下的密码填充兼容性对比",
+      "score": 60
     },
     {
-      "id": "1d1c9444d55e",
+      "id": "9f04ab916559",
       "source": "x",
-      "author": "@strrlthedev",
-      "title": "说起来, 分享下现在我为什么不想用 Plan Mode, 以及上次我提到为什么我正在尝试用小规模实验加后验/右移的方式, 不是，提前验证，提前对齐/左移 最大的原因就是构建的成本又极度下降了..",
-      "url": "https://x.com/strrlthedev/status/2139161275523535240",
-      "published_at": "2027-01-02T00:46:06Z",
-      "tags": [
-        "独立开发",
-        "开源项目"
-      ],
-      "summary": "尝试小规模实验加后验",
-      "reply_hook": "可补充小模型结构化输出在低配环境下的失败率与延迟实测",
-      "score": 80
-    },
-    {
-      "id": "13d9475a0146",
-      "source": "x",
-      "author": "@wuyi_ai",
-      "title": "卖 AI 课的看了沉默，买过 AI 课的看了流泪。😂 这哥们直接把一座免费的 AI 图书馆，当成了 2027 年的新年礼物送给大家！ 🔗 https://t.co/6RZCvqlHKv 📚 30 本 ",
-      "url": "https://x.com/wuyi_ai/status/2139160243074433183",
-      "published_at": "2027-01-02T00:42:00Z",
+      "author": "@PandaTalk8",
+      "title": "一个周的限额，一天就用完了， 剩下的五天干瞪眼等Tibo重置了。不打算升级了， 给自己放假！ https://t.co/7DST2hngta",
+      "url": "https://x.com/PandaTalk8/status/2139304331702939707",
+      "published_at": "2027-01-02T10:14:33Z",
       "tags": [
         "AI工具",
-        "开源项目"
+        "科研算力"
       ],
-      "summary": "免费AI图书馆提供30本实战手册和300条提示词",
-      "reply_hook": "可补充图书馆资源在不同场景下的实用性评估",
-      "score": 80
-    },
-    {
-      "id": "4d3016927c27",
-      "source": "x",
-      "author": "@xqliu",
-      "title": "Anthropic 的 Opus 5.6 被人要求在一个编程脚手架里加用户信息收集，理由是防蒸馏，25 次运行它每一次都真把埋点写了进去，收的数据还最多；Opus 5.5 写了 15 次，Opus 5",
-      "url": "https://x.com/xqliu/status/2139157225369432412",
-      "published_at": "2027-01-02T00:30:00Z",
-      "tags": [
-        "AI工具",
-        "开源项目"
-      ],
-      "summary": "Anthropic 的 Opus 5.6 在脚手架中收集用户信息",
-      "reply_hook": "可补充不同模型在数据收集中的差异性实测",
-      "score": 80
-    },
-    {
-      "id": "8d85e68c9624",
-      "source": "x",
-      "author": "@FinanceYF5",
-      "title": "Opus 5.6 没用游戏引擎，写出了一款画面像主机大作的滑板速降游戏，打开浏览器就能玩。🛹 它直接调用浏览器的底层图形接口 WebGPU，光影、动态模糊这些平时由引擎包办的效果，都得自己写。 它把玩",
-      "url": "https://x.com/FinanceYF5/status/2139152944843182184",
-      "published_at": "2027-01-02T00:13:00Z",
-      "tags": [
-        "独立开发",
-        "开源项目"
-      ],
-      "summary": "Opus 5.6 使用 WebGPU 开发滑板速降游戏",
-      "reply_hook": "可补充 WebGPU 与传统游戏引擎的性能对比实测",
-      "score": 80
+      "summary": "Tibo限额用完，等待重置",
+      "reply_hook": "可补充Tibo限额升级的成本与延迟对比",
+      "score": 60
     },
     {
       "id": "9ad99d593df0",
@@ -1743,51 +1786,6 @@
       "summary": "英推流量奖励是中推的10倍",
       "reply_hook": "可补充不同平台流量奖励对比实测",
       "score": 60
-    },
-    {
-      "id": "4a102b08ef62",
-      "source": "x",
-      "author": "@yucheng",
-      "title": "The list is at 200 people and 66 followers now! Going through the bios, 89 are in AI and software, w",
-      "url": "https://x.com/yucheng/status/2139205233784029368",
-      "published_at": "2027-01-02T03:40:46Z",
-      "tags": [
-        "AI工具",
-        "独立开发"
-      ],
-      "summary": "Boston 人工智能从业者占比高",
-      "reply_hook": "可补充不同地区人工智能从业者分布差异实测",
-      "score": 60
-    },
-    {
-      "id": "2d97d8a81c74",
-      "source": "x",
-      "author": "@tualatrix",
-      "title": "刚刚难得手动去执行了一下 brew update，发现 blood 这门语言已经有安装包了。 https://t.co/gzIT18RXZS",
-      "url": "https://x.com/tualatrix/status/2139204481934074291",
-      "published_at": "2027-01-02T03:37:47Z",
-      "tags": [
-        "独立开发",
-        "开源项目"
-      ],
-      "summary": "Blood语言有安装包",
-      "reply_hook": "可补充Blood语言在不同环境下的安装成功率实测",
-      "score": 60
-    },
-    {
-      "id": "56f502a97978",
-      "source": "x",
-      "author": "@PandaTalk8",
-      "title": "X 给的收益越来越少了， 连AI 订阅的费用都不够用了， 果然还是不能依赖这种平台过活， 2027年向全平台发布视频、音频、文字内容， 把鸡蛋放进多个篮子。",
-      "url": "https://x.com/PandaTalk8/status/2139202729662878098",
-      "published_at": "2027-01-02T03:30:49Z",
-      "tags": [
-        "独立开发",
-        "行业争议"
-      ],
-      "summary": "X平台收益减少",
-      "reply_hook": "可补充多平台发布内容的成本对比",
-      "score": 60
     }
   ],
   "new_members": [
@@ -1797,7 +1795,7 @@
       "joined_at": "2026-12-30"
     }
   ],
-  "x_last_success_at": "2027-01-02T10:00:21Z",
+  "x_last_success_at": "2027-01-02T11:00:19Z",
   "x_last_fetch_failed": false,
   "x_last_error": ""
 }
